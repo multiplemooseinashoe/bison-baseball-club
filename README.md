@@ -1,0 +1,23 @@
+# Bison Baseball Club website
+
+Plain HTML and CSS. No build step, no server, no cost. Hosted on GitHub Pages.
+
+## Files
+- `index.html` - all page content, one section per part of the site.
+- `styles.css` - colors, type, layout. Brand colors are at the top as CSS variables.
+- `assets/` - the bison patch (used as-is), favicons, jersey image, social share image.
+
+## Common edits
+- **Roster:** near the bottom of `index.html`, edit the `roster` list. Leave `num: ""` to show TBD.
+- **Schedule:** in the `#season` section, add one `<tr>` per game. Replace each `<span class="tbd">TBD</span>` as dates are confirmed.
+- **Sponsors:** tiers live in the `#sponsors` section. Do not list sponsors until they are secured.
+- **Photos:** drop images in `assets/` and add an `<img>` where you want them. Real team photos beat graphics.
+
+## Preview locally
+```
+python3 -m http.server 8000
+```
+Then open http://localhost:8000.
+
+## Publish
+Push to `main`. GitHub Pages serves the repo root (Settings > Pages > Deploy from branch > main / root).

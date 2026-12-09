@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bison Baseball Club</title>
+<meta name="claude:search" content="Team website for an adult baseball club in Denver, Colorado. Visitors read the club story, see the 2027 season, roster and uniform, and find sponsorship levels. Clean retro baseball look with a charcoal background, cream cards, copper rules and an embroidered bison patch, like a vintage baseball card.">
+<meta name="description" content="Bison Baseball Club. Adult baseball in Denver, Colorado. Denver NABA 25A. Est. 2027, formerly the Benchwarmers.">
+<meta property="og:title" content="Bison Baseball Club">
+<meta property="og:description" content="Denver, Colorado. Denver NABA 25A. Est. 2027.">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta name="theme-color" content="#1F282F">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Open+Sans:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="stripes" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Bison Baseball Club, back to top">
+    <img src="assets/bison-patch-sm.webp" alt="" width="56" height="37">
+    <span>Bison Baseball Club</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#season">2027 Season</a>
+    <a href="#roster">Roster</a>
+    <a href="#look">The Look</a>
+    <a href="#sponsors">Sponsors</a>
+    <a href="#follow">Follow</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HOME -->
+  <section class="hero band">
+    <img class="hero-patch" src="assets/bison-patch.webp" alt="Bison Baseball Club patch: a cream bison with navy shading and a copper stitched outline" width="900" height="589">
+    <svg class="wordmark" viewBox="0 0 640 190" role="img" aria-label="Bison">
+      <path id="arch" d="M40 175 Q320 30 600 175" fill="none"/>
+      <text><textPath href="#arch" startOffset="50%" text-anchor="middle">BISON</textPath></text>
+    </svg>
+    <h1 class="club">Bison Baseball Club</h1>
+    <p class="place">Denver, Colorado.</p>
+    <div class="divider" aria-hidden="true"><span></span></div>
+    <ul class="meta">
+      <li>Denver NABA</li>
+      <li>25A</li>
+      <li>Est. 2027</li>
+    </ul>
+    <p class="formerly">Formerly the Benchwarmers.</p>
+    <div class="actions">
+      <a class="btn btn-copper" href="https://www.instagram.com/denverbisonbaseball/" rel="noopener">@denverbisonbaseball</a>
+      <a class="btn btn-line" href="#sponsors">Sponsor the Bison</a>
+    </div>
+  </section>
+
+  <div class="stripes" aria-hidden="true"></div>
+
+  <!-- ABOUT -->
+  <section id="about" class="band">
+    <div class="card card-narrow">
+      <p class="label">About</p>
+      <h2>New name. Same work.</h2>
+      <p>Bison Baseball Club is an adult baseball team in Denver, Colorado, playing in the Denver NABA 25A division.</p>
+      <p>For years we played as the Benchwarmers. For 2027 we rebranded as the Bison, and spring 2027 is our first season under the new name.</p>
+      <p>25A is competitive ball. We practice, we put in the work, and we are building toward the playoffs. We are also a Denver team first: players, their families, and the local businesses who back us.</p>
+    </div>
+  </section>
+
+  <!-- SEASON -->
+  <section id="season" class="band band-slate">
+    <div class="wrap">
+      <p class="label label-light">2027 Season</p>
+      <h2 class="h-light">Spring 2027. Our first as the Bison.</h2>
+      <div class="stats">
+        <div class="stat"><span class="stat-num">16</span><span class="stat-txt">Regular-season games</span></div>
+        <div class="stat"><span class="stat-num">APR 4</span><span class="stat-txt">Opening day, 2027</span></div>
+        <div class="stat"><span class="stat-num">25A</span><span class="stat-txt">Denver NABA division</span></div>
+      </div>
+
+      <div class="card schedule">
+        <h3>Schedule</h3>
+        <table>
+          <thead><tr><th>Game</th><th>Date</th><th>Opponent</th><th>Field</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="nowrap">Sun, Apr 4, 2027</td><td><span class="tbd">TBD</span></td><td><span class="tbd">TBD</span></td></tr>
+            <tr><td class="nowrap">2 to 16</td><td><span class="tbd">TBD</span></td><td><span class="tbd">TBD</span></td><td><span class="tbd">TBD</span></td></tr>
+          </tbody>
+        </table>
+        <p class="note">Placeholder. Dates, opponents and fields will be posted once the league confirms the schedule. Follow <a href="https://www.instagram.com/denverbisonbaseball/" rel="noopener">@denverbisonbaseball</a> for updates.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROSTER -->
+  <section id="roster" class="band">
+    <div class="wrap">
+      <p class="label label-light">Roster</p>
+      <h2 class="h-light">The 2027 Bison.</h2>
+      <p class="sub">Fifteen players. Ten returning, five new.</p>
+      <ul class="roster" id="roster-list"></ul>
+    </div>
+  </section>
+
+  <div class="stripes" aria-hidden="true"></div>
+
+  <!-- THE LOOK -->
+  <section id="look" class="band">
+    <div class="wrap look">
+      <div class="card look-card">
+        <img src="assets/jersey-2027.jpg" alt="The 2027 Bison jersey, front and back: slate body, cream BISON lettering and number 24 with copper outline, copper and cream striped sleeves, bison patch on the sleeve" width="1503" height="730" loading="lazy">
+      </div>
+      <div class="look-copy">
+        <p class="label label-light">The Look</p>
+        <h2 class="h-light">This is the look for 2027.</h2>
+        <p class="lede">Cream letters, copper trim, bison on the sleeve.</p>
+        <p>A slate jersey with cream lettering and numbers, outlined in copper. Copper and cream stripes on the sleeves. The team voted on it. The team has spoken.</p>
+        <p>The bison patch is the club's primary mark. It is stitched on the sleeve, and it is the same patch you see at the top of this page.</p>
+        <ul class="swatches">
+          <li><span style="background:#4D596F"></span>Slate</li>
+          <li><span style="background:#F5F1E8"></span>Cream</li>
+          <li><span style="background:#C86A2C"></span>Copper</li>
+          <li><span style="background:#36475F"></span>Patch navy</li>
+          <li><span style="background:#F4D8B3"></span>Patch tan</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPONSORS -->
+  <section id="sponsors" class="band band-slate">
+    <div class="wrap">
+      <p class="label label-light center">2027 Season</p>
+      <h2 class="h-light center">Sponsor the Bison.</h2>
+      <p class="sub center">Sponsorship inquiries are open. Back a Denver team for all 16 games.</p>
+      <div class="tiers">
+        <article class="card tier">
+          <p class="price">$1,000</p>
+          <h3>Sewn-on arm patch</h3>
+          <p>Your logo on our jerseys all season.</p>
+        </article>
+        <article class="card tier">
+          <p class="price">$350</p>
+          <h3>Dugout banner</h3>
+          <p>Large logo on the 3x6 dugout banner at all 16 games.</p>
+        </article>
+        <article class="card tier">
+          <p class="price">$100</p>
+          <h3>Supporter</h3>
+          <p>Small logo or name on the banner supporter line.</p>
+        </article>
+      </div>
+      <p class="includes center">Every level includes social shout-outs and a framed team photo.</p>
+      <p class="sub center">Have a different idea? We are flexible.</p>
+      <div class="actions">
+        <a class="btn btn-copper" href="https://ig.me/m/denverbisonbaseball" rel="noopener">DM @denverbisonbaseball to get started</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOLLOW -->
+  <section id="follow" class="band">
+    <div class="card card-narrow center">
+      <p class="label">Follow</p>
+      <h2>Follow the Bison.</h2>
+      <p><a class="ig" href="https://www.instagram.com/denverbisonbaseball/" rel="noopener">@denverbisonbaseball</a></p>
+      <p class="note">Instagram is the best way to reach us. Send a DM.</p>
+      <ul class="tags">
+        <li>#DenverBaseball</li><li>#NABA</li><li>#AdultBaseball</li><li>#BisonBaseball</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<div class="stripes" aria-hidden="true"></div>
+
+<footer class="site-footer">
+  <img src="assets/bison-patch-sm.webp" alt="" width="90" height="59" loading="lazy">
+  <p class="club small">Bison Baseball Club</p>
+  <p>Denver, Colorado. Denver NABA 25A. Est. 2027.</p>
+  <p class="muted">Formerly the Benchwarmers.</p>
+</footer>
+
+<script>
+{
+  // Edit the roster here. Leave num empty ("") for "TBD".
+  const roster = [
+    { name: "Randy Smith",        num: "7",  role: "Manager" },
+    { name: "Eric Soullier",      num: "3" },
+    { name: "Cameron Sedillos",   num: "13" },
+    { name: "Christian Gutierrez",num: "26" },
+    { name: "Nick Leisge",        num: "27" },
+    { name: "Ethan Leisge",       num: "28" },
+    { name: "Ari Kenney",         num: "30" },
+    { name: "Jorge Delgado",      num: "33" },
+    { name: "Wes Vaughn",         num: "44" },
+    { name: "Ray Forrest",        num: "56" },
+    { name: "Jeff Johnson",       num: "", role: "New for 2027" },
+    { name: "Andrew Mott",        num: "", role: "New for 2027" },
+    { name: "Alex Mackie",        num: "", role: "New for 2027" },
+    { name: "Whitney Boykin",     num: "", role: "New for 2027" },
+    { name: "Adam Job",           num: "", role: "New for 2027" }
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  document.getElementById("roster-list").innerHTML = roster.map(p => `
+    <li class="player${p.num ? "" : " is-new"}">
+      <span class="num">${p.num ? esc(p.num) : "TBD"}</span>
+      <span class="name">${esc(p.name)}</span>
+      <span class="role">${p.role ? esc(p.role) : "Returning"}</span>
+    </li>`).join("");
+}
+</script>
+</body>
+</html>
