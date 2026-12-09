@@ -23,3 +23,9 @@ Then open http://localhost:8000.
 
 ## Publish
 Push to `main`. GitHub Pages serves the repo root (Settings > Pages > Deploy from branch > main / root).
+
+## SEO
+- `robots.txt` allows all crawlers and points to `sitemap.xml`.
+- `sitemap.xml` lists the home page. Update `<lastmod>` when you make a big content change, and add a `<url>` entry if you ever add a page.
+- Team details for search engines are in the `application/ld+json` block in the `<head>` of `index.html`. Keep it in sync if the email, Instagram or league changes.
+- `404.html` is shown for any missing page.
