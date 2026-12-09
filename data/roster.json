@@ -1,0 +1,17 @@
+[
+  { "name": "Randy Smith",         "number": "7",  "role": "Manager" },
+  { "name": "Eric Soullier",       "number": "3",  "role": "Returning" },
+  { "name": "Cameron Sedillos",    "number": "13", "role": "Returning" },
+  { "name": "Christian Gutierrez", "number": "26", "role": "Returning" },
+  { "name": "Nick Leisge",         "number": "27", "role": "Returning" },
+  { "name": "Ethan Leisge",        "number": "28", "role": "Returning" },
+  { "name": "Ari Kenney",          "number": "30", "role": "Returning" },
+  { "name": "Jorge Delgado",       "number": "33", "role": "Returning" },
+  { "name": "Wes Vaughn",          "number": "44", "role": "Returning" },
+  { "name": "Ray Forrest",         "number": "56", "role": "Returning" },
+  { "name": "Jeff Johnson",        "number": "",   "role": "New for 2027" },
+  { "name": "Andrew Mott",         "number": "",   "role": "New for 2027" },
+  { "name": "Alex Mackie",         "number": "",   "role": "New for 2027" },
+  { "name": "Whitney Boykin",      "number": "",   "role": "New for 2027" },
+  { "name": "Adam Job",            "number": "",   "role": "New for 2027" }
+]

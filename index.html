@@ -88,13 +88,10 @@
       <div class="card schedule">
         <h3>Schedule</h3>
         <table>
-          <thead><tr><th>Game</th><th>Date</th><th>Opponent</th><th>Field</th></tr></thead>
-          <tbody>
-            <tr><td>1</td><td class="nowrap">Sun, Apr 4, 2027</td><td><span class="tbd">TBD</span></td><td><span class="tbd">TBD</span></td></tr>
-            <tr><td class="nowrap">2 to 16</td><td><span class="tbd">TBD</span></td><td><span class="tbd">TBD</span></td><td><span class="tbd">TBD</span></td></tr>
-          </tbody>
+          <thead><tr><th>Game</th><th>Date</th><th>Time</th><th>Opponent</th><th>Field</th></tr></thead>
+          <tbody id="schedule-body"><tr><td colspan="5">Loading schedule…</td></tr></tbody>
         </table>
-        <p class="note">Placeholder. Dates, opponents and fields will be posted once the league confirms the schedule. Follow <a href="https://www.instagram.com/denverbisonbaseball/" rel="noopener">@denverbisonbaseball</a> for updates.</p>
+        <p class="note" id="schedule-note">Placeholder. Dates, opponents and fields will be posted once the league confirms the schedule. Follow <a href="https://www.instagram.com/denverbisonbaseball/" rel="noopener">@denverbisonbaseball</a> for updates.</p>
       </div>
     </div>
   </section>
@@ -191,31 +188,31 @@
 
 <script>
 {
-  // Edit the roster here. Leave num empty ("") for "TBD".
-  const roster = [
-    { name: "Randy Smith",        num: "7",  role: "Manager" },
-    { name: "Eric Soullier",      num: "3" },
-    { name: "Cameron Sedillos",   num: "13" },
-    { name: "Christian Gutierrez",num: "26" },
-    { name: "Nick Leisge",        num: "27" },
-    { name: "Ethan Leisge",       num: "28" },
-    { name: "Ari Kenney",         num: "30" },
-    { name: "Jorge Delgado",      num: "33" },
-    { name: "Wes Vaughn",         num: "44" },
-    { name: "Ray Forrest",        num: "56" },
-    { name: "Jeff Johnson",       num: "", role: "New for 2027" },
-    { name: "Andrew Mott",        num: "", role: "New for 2027" },
-    { name: "Alex Mackie",        num: "", role: "New for 2027" },
-    { name: "Whitney Boykin",     num: "", role: "New for 2027" },
-    { name: "Adam Job",           num: "", role: "New for 2027" }
-  ];
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
-  document.getElementById("roster-list").innerHTML = roster.map(p => `
-    <li class="player${p.num ? "" : " is-new"}">
-      <span class="num">${p.num ? esc(p.num) : "TBD"}</span>
-      <span class="name">${esc(p.name)}</span>
-      <span class="role">${p.role ? esc(p.role) : "Returning"}</span>
-    </li>`).join("");
+  // Roster and schedule live in data/roster.json and data/schedule.json.
+  // Edit those files; leave a value as "" to show TBD.
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  const tbd = v => v ? esc(v) : '<span class="tbd">TBD</span>';
+  const load = f => fetch(f, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+
+  load("data/roster.json").then(roster => {
+    document.getElementById("roster-list").innerHTML = roster.map(p => `
+      <li class="player${p.number ? "" : " is-new"}">
+        <span class="num">${p.number ? esc(p.number) : "TBD"}</span>
+        <span class="name">${esc(p.name)}</span>
+        <span class="role">${esc(p.role)}</span>
+      </li>`).join("");
+  }).catch(() => {
+    document.getElementById("roster-list").innerHTML = '<li class="sub">Roster coming soon.</li>';
+  });
+
+  load("data/schedule.json").then(games => {
+    document.getElementById("schedule-body").innerHTML = games.map(g => `
+      <tr><td data-l="Game" class="nowrap">${esc(g.game)}</td><td data-l="Date" class="nowrap">${tbd(g.date)}</td><td data-l="Time" class="nowrap">${tbd(g.time)}</td><td data-l="Opponent">${tbd(g.opponent)}</td><td data-l="Field">${tbd(g.field)}</td></tr>`).join("");
+    const confirmed = games.length && games.every(g => g.date && g.opponent && g.field);
+    if (confirmed) document.getElementById("schedule-note").hidden = true;
+  }).catch(() => {
+    document.getElementById("schedule-body").innerHTML = '<tr><td colspan="5">Schedule coming soon.</td></tr>';
+  });
 }
 </script>
 </body>

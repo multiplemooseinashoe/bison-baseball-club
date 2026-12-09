@@ -226,7 +226,14 @@ h3 {
   .roster { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; }
   .num { font-size: 44px; }
   .meta li { padding: 0 10px; font-size: 13px; }
-  .schedule table { font-size: 14px; }
+  .schedule table { font-size: 15px; }
+  .schedule thead { display: none; }
+  .schedule tr { display: block; padding: 10px 0; border-bottom: 1px solid #ddd5c5; }
+  .schedule td { display: flex; gap: 12px; padding: 3px 0; border: 0; }
+  .schedule td::before {
+    content: attr(data-l); flex: 0 0 6.5em;
+    font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; padding-top: 2px;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

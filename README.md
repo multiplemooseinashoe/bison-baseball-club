@@ -8,8 +8,10 @@ Plain HTML and CSS. No build step, no server, no cost. Hosted on GitHub Pages.
 - `assets/` - the bison patch (used as-is), favicons, jersey image, social share image.
 
 ## Common edits
-- **Roster:** near the bottom of `index.html`, edit the `roster` list. Leave `num: ""` to show TBD.
-- **Schedule:** in the `#season` section, add one `<tr>` per game. Replace each `<span class="tbd">TBD</span>` as dates are confirmed.
+- **Roster:** edit `data/roster.json`. One line per player. Leave `"number": ""` to show TBD.
+- **Schedule:** edit `data/schedule.json`. One line per game. Leave any value as `""` to show TBD. The placeholder note hides itself once every game has a date, opponent and field.
+- **From your phone:** open the file on github.com, tap the pencil, edit, and commit. Pages republishes in about a minute.
+- Keep the commas and quotes intact. If a file breaks, the site shows "coming soon" for that section instead of crashing.
 - **Sponsors:** tiers live in the `#sponsors` section. Do not list sponsors until they are secured.
 - **Photos:** drop images in `assets/` and add an `<img>` where you want them. Real team photos beat graphics.
 
