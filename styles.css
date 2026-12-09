@@ -199,6 +199,10 @@ h3 {
 .tier h3 + p { padding-top: 12px; border-top: 2px solid var(--copper); }
 .includes { margin: 40px 0 6px; font-weight: 800; font-size: 15px; letter-spacing: .16em; text-transform: uppercase; }
 
+.email-line { margin: 18px auto 0; }
+.email-line a { color: var(--cream); font-weight: 700; overflow-wrap: anywhere; }
+.site-footer a { color: var(--tan); }
+
 /* Follow */
 .ig { font-weight: 800; font-size: clamp(22px, 4vw, 34px); text-decoration: none; overflow-wrap: anywhere; }
 .ig:hover { text-decoration: underline; }
