@@ -29,3 +29,9 @@ Push to `main`. GitHub Pages serves the repo root (Settings > Pages > Deploy fro
 - `sitemap.xml` lists the home page. Update `<lastmod>` when you make a big content change, and add a `<url>` entry if you ever add a page.
 - Team details for search engines are in the `application/ld+json` block in the `<head>` of `index.html`. Keep it in sync if the email, Instagram or league changes.
 - `404.html` is shown for any missing page.
+
+## Sponsor page
+- `sponsor/index.html` is the shareable page at denverbisonbaseball.com/sponsor. Send this link to businesses.
+- Set the arm patch deadline by replacing the `TBD` in the "How it works" card.
+- When a sponsor signs, replace the "Your logo here" blocks on the home and sponsor pages with their logo.
+- `sponsor/sheet.html` is the printable one-pager. `assets/bison-sponsor-sheet.pdf` is the PDF version. To regenerate the PDF, open sheet.html in Chrome, print, and save as PDF with margins set to None and background graphics on.

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sponsor sheet | Bison Baseball Club</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Open+Sans:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<style>
+  @page { size: letter; margin: 0; }
+  :root { --charcoal:#1F282F; --cream:#F5F1E8; --copper:#C86A2C; --tan:#F4D8B3; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: "Open Sans", sans-serif; background: #888; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet {
+    width: 8.5in; height: 11in; margin: 0 auto; background: var(--charcoal); color: var(--cream);
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  .stripes { height: .3in; flex: none; background: linear-gradient(var(--copper) 0 .1in, var(--cream) .1in .15in, var(--copper) .15in .25in, transparent .25in); }
+  .stripes.bottom { transform: scaleY(-1); }
+  .inner { flex: 1; padding: .35in .6in .3in; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .patch { width: 2.6in; }
+  h1 { margin: .12in 0 0; font-weight: 800; font-stretch: 87.5%; font-size: 44pt; line-height: 1; letter-spacing: .03em; text-transform: uppercase; }
+  .sub { margin: .1in 0 0; color: var(--copper); font-weight: 800; letter-spacing: .3em; text-transform: uppercase; font-size: 12pt; }
+  .meta { margin: .06in 0 0; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; font-size: 9pt; }
+  .card {
+    margin-top: .3in; width: 100%; background: var(--cream); color: var(--charcoal);
+    border-radius: .14in; box-shadow: .1in .1in 0 var(--copper); padding: .22in .4in;
+  }
+  .tier { padding: .12in 0; }
+  .tier + .tier { border-top: 2px solid var(--copper); }
+  .price { font-weight: 800; font-size: 32pt; line-height: 1; color: var(--copper); }
+  .name { font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 13pt; margin-top: .04in; }
+  .desc { font-size: 11pt; margin-top: .02in; }
+  .includes { margin: .3in 0 0; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 10pt; line-height: 1.6; }
+  .flex { margin: .04in 0 0; font-size: 10.5pt; color: rgba(245,241,232,.8); }
+  .contact { margin-top: auto; width: 100%; display: flex; align-items: center; gap: .3in; text-align: left; border-top: 1px solid var(--copper); padding-top: .22in; }
+  .qr { width: 1.35in; height: 1.35in; flex: none; border-radius: .06in; }
+  .cta { color: var(--copper); font-weight: 800; letter-spacing: .2em; text-transform: uppercase; font-size: 12pt; }
+  .line { font-size: 12pt; font-weight: 700; margin-top: .05in; }
+  .small { font-size: 9.5pt; color: rgba(245,241,232,.75); margin-top: .05in; }
+  @media screen { .sheet { margin: 20px auto; box-shadow: 0 4px 20px rgba(0,0,0,.4); } }
+  @media print { body { background: none; } }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="stripes"></div>
+  <div class="inner">
+    <img class="patch" src="/assets/bison-patch.webp" alt="Bison Baseball Club patch">
+    <h1>Sponsor the Bison</h1>
+    <p class="sub">2027 Season</p>
+    <p class="meta">Bison Baseball Club &nbsp;·&nbsp; Denver, Colorado &nbsp;·&nbsp; Denver NABA 25A</p>
+
+    <div class="card">
+      <div class="tier"><div class="price">$1,000</div><div class="name">Sewn-on arm patch</div><div class="desc">Your logo on our jerseys all season</div></div>
+      <div class="tier"><div class="price">$350</div><div class="name">Dugout banner</div><div class="desc">Large logo on the 3x6 dugout banner at all 16 games</div></div>
+      <div class="tier"><div class="price">$100</div><div class="name">Supporter</div><div class="desc">Small logo or name on the banner supporter line</div></div>
+    </div>
+
+    <p class="includes">Every level includes social shout-outs<br>and a framed team photo</p>
+    <p class="flex">Have a different idea? We are flexible.</p>
+
+    <div class="contact">
+      <img class="qr" src="/assets/sponsor-qr.svg" alt="QR code to denverbisonbaseball.com/sponsor">
+      <div>
+        <div class="cta">Get started</div>
+        <div class="line">denverbisonbaseball.com/sponsor</div>
+        <div class="line">randy@denverbisonbaseball.com</div>
+        <div class="line">Instagram @denverbisonbaseball</div>
+        <div class="small">Randy Smith, Manager</div>
+      </div>
+    </div>
+  </div>
+  <div class="stripes bottom"></div>
+</div>
+</body>
+</html>
