@@ -105,6 +105,16 @@
       <li>Est. 2027</li>
     </ul>
     <p class="formerly">Formerly the Benchwarmers.</p>
+    <div class="countdown" id="countdown" data-opening="2027-04-04T00:00:00-06:00">
+      <p class="countdown-label">Opening Day <span>Sun, Apr 4, 2027</span></p>
+      <div class="countdown-board" aria-hidden="true">
+        <div class="cd-cell"><span class="cd-num" data-unit="d">&nbsp;</span><span class="cd-txt">Days</span></div>
+        <div class="cd-cell"><span class="cd-num" data-unit="h">&nbsp;</span><span class="cd-txt">Hrs</span></div>
+        <div class="cd-cell"><span class="cd-num" data-unit="m">&nbsp;</span><span class="cd-txt">Min</span></div>
+        <div class="cd-cell"><span class="cd-num" data-unit="s">&nbsp;</span><span class="cd-txt">Sec</span></div>
+      </div>
+      <p class="countdown-msg" id="countdown-msg">Opening day is Sunday, April 4, 2027.</p>
+    </div>
     <div class="actions">
       <a class="btn btn-copper" href="https://www.instagram.com/denverbisonbaseball/" rel="noopener">@denverbisonbaseball</a>
       <a class="btn btn-line" href="#sponsors">Sponsor the Bison</a>
@@ -209,15 +219,25 @@
         </article>
       </div>
       <p class="includes center">Every level includes social shout-outs and a framed team photo.</p>
-      <p class="sub center">Have a different idea? We are flexible.</p>
-      <div class="actions">
-        <a class="btn btn-copper" href="https://ig.me/m/denverbisonbaseball" rel="noopener">DM @denverbisonbaseball to get started</a>
-      </div>
-      <p class="sub center email-line">Or email <a href="mailto:randy@denverbisonbaseball.com">randy@denverbisonbaseball.com</a></p>
-      <div class="actions"><a class="btn btn-line" href="/sponsor/">Sponsor details</a></div>
-      <div class="sponsor-wall center">
-        <p class="label label-light">2027 Sponsors</p>
-        <p>Your logo here. Be the first.</p>
+      <div class="wall" id="sponsor-wall" data-src="data/sponsors.json">
+        <p class="label label-light center">2027 Sponsor Wall</p>
+        <h3 class="wall-title center">Open spots.</h3>
+        <p class="sub center">No sponsors yet for 2027. Every spot below is open. Claim one and your logo goes here.</p>
+        <div class="wall-rows" id="sponsor-wall-rows">
+          <div class="wall-row"><p class="wall-tier">Arm patch <span>$1,000</span></p><ul class="slots slots-lg"><li class="slot"><span class="slot-top">Open</span><span class="slot-mid">Your logo here</span></li></ul></div>
+          <div class="wall-row"><p class="wall-tier">Dugout banner <span>$350</span></p><ul class="slots slots-md"><li class="slot"><span class="slot-top">Open</span><span class="slot-mid">Your logo here</span></li><li class="slot"><span class="slot-top">Open</span><span class="slot-mid">Your logo here</span></li></ul></div>
+          <div class="wall-row"><p class="wall-tier">Supporters <span>$100</span></p><ul class="slots slots-sm"><li class="slot"><span class="slot-top">Open</span><span class="slot-mid">Your name here</span></li><li class="slot"><span class="slot-top">Open</span><span class="slot-mid">Your name here</span></li><li class="slot"><span class="slot-top">Open</span><span class="slot-mid">Your name here</span></li><li class="slot"><span class="slot-top">Open</span><span class="slot-mid">Your name here</span></li></ul></div>
+        </div>
+        <div class="card wall-pitch">
+          <p class="label">Become a sponsor</p>
+          <h3>Your logo. Our sleeve.</h3>
+          <p>Put your business on a Denver team for all 16 games. Pick a level, send us a DM, and we handle the patch, banner and posts. Have a different idea? We are flexible.</p>
+          <div class="wall-actions">
+            <a class="btn btn-copper" href="https://ig.me/m/denverbisonbaseball" rel="noopener">DM @denverbisonbaseball</a>
+            <a class="btn btn-dark" href="sponsor/">Sponsor details</a>
+          </div>
+          <p class="note">Or email <a href="mailto:randy@denverbisonbaseball.com">randy@denverbisonbaseball.com</a></p>
+        </div>
       </div>
 
     </div>
@@ -278,5 +298,7 @@
   });
 }
 </script>
+<script src="assets/countdown.js" defer></script>
+<script src="assets/sponsor-wall.js" defer></script>
 </body>
 </html>
