@@ -41,3 +41,8 @@ Push to `main`. GitHub Pages serves the repo root (Settings > Pages > Deploy fro
 - **Testimonial:** search for `TESTIMONIAL` in `sponsor/index.html`, fill in the quote and name, and delete the word `hidden`.
 - **Season recap:** every level promises an end-of-season recap. Through the season, save photos of each sponsor's patch or banner at games and note the reach of each post that tags them (Instagram Insights on each post).
 - `sponsor/sheet.html` is the printable one-pager. `assets/bison-sponsor-sheet.pdf` is the PDF version. To regenerate the PDF, open sheet.html in Chrome, print, and save as PDF with margins set to None and background graphics on.
+
+## Media kit
+- `media/index.html` is the press page at denverbisonbaseball.com/media. Send this link to reporters, leagues and partners.
+- `assets/media-kit/` holds the downloads: `bison-media-kit.zip` (everything), the one-page overview PDF, the brand guidelines PDF, and three logo versions used on the page.
+- The zip has every logo version (SVG, PDF, PNG), lockups, boilerplate, fact sheet, jersey image, site screenshots and the sponsor sheet. If the roster, season facts or contact change, update the media page and rebuild the zip and overview PDF.
