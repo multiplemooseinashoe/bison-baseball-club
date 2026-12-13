@@ -195,6 +195,15 @@
     </div>
   </section>
 
+  <!-- PHOTOS: hidden until data/photos.json has at least one photo. See README. -->
+  <section class="band" id="photos" data-src="data/photos.json" hidden>
+    <div class="wrap">
+      <p class="label label-light center">On the field</p>
+      <h2 class="h-light center">Bison baseball.</h2>
+      <ul class="photo-grid" id="photo-grid"></ul>
+    </div>
+  </section>
+
   <!-- SPONSORS -->
   <section id="sponsors" class="band band-slate">
     <div class="wrap">
@@ -218,7 +227,7 @@
           <p>Small logo or name on the dugout banner supporter line at all 16 games.</p>
         </article>
       </div>
-      <p class="includes center">Every level includes social shout-outs, a website listing, a listing in our Instagram bio, your name linked in every game, an intro post just for you, and an @ tag in the game summary post after every game. Framed team photo with the $350 and $1,000 levels.</p>
+      <p class="includes center">Every level includes social shout-outs, a website listing, a listing in our Instagram bio, your name linked in every game, an intro post just for you, an @ tag in the game summary post after every game, and an end-of-season recap. Framed team photo with the $350 and $1,000 levels.</p>
       <div class="wall" id="sponsor-wall" data-src="data/sponsors.json">
         <p class="label label-light center">2027 Sponsor Wall</p>
         <h3 class="wall-title center">Open spots.</h3>
@@ -300,5 +309,6 @@
 </script>
 <script src="assets/countdown.js" defer></script>
 <script src="assets/sponsor-wall.js" defer></script>
+<script src="assets/photos.js" defer></script>
 </body>
 </html>
