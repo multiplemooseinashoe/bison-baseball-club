@@ -34,7 +34,7 @@ Push to `main`. GitHub Pages serves the repo root (Settings > Pages > Deploy fro
 
 ## Sponsor page
 - `sponsor/index.html` is the shareable page at denverbisonbaseball.com/sponsor. Send this link to businesses.
-- Set the arm patch deadline by replacing the `TBD` in the "How it works" card.
+- The arm patch deadline is in the "How it works" card on the sponsor page.
 - When a sponsor signs, add them to `data/sponsors.json`. The wall on both the home page and the sponsor page fills in automatically.
 - **Sign-up form:** the "Claim your spot" form opens an email to Randy with the answers filled in. Nothing to set up.
 - **Payment link:** in `sponsor/index.html`, search for `PAYMENT-LINK`, paste your Venmo, PayPal or Stripe link, and delete the word `hidden` on that line.
