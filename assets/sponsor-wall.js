@@ -1,6 +1,7 @@
 // Sponsor wall. Sponsors live in data/sponsors.json, one list per level.
-// Each sponsor: { "name": "Business Name", "logo": "assets/sponsors/file.png", "url": "https://..." }
-// "logo" and "url" are optional. Empty spots fill in as "Open" up to the counts below.
+// Each sponsor: { "name": "Business Name", "logo": "assets/sponsors/file.png", "url": "https://...",
+//                 "category": "Bar and grill, Highlands", "blurb": "One short line about the business." }
+// Only "name" is required. Empty spots fill in as "Open" up to the counts below.
 (() => {
   const wall = document.getElementById("sponsor-wall");
   if (!wall) return;
@@ -16,7 +17,9 @@
 
   const filled = sp => {
     const logo = sp.logo ? `<img src="${esc(new URL(sp.logo, new URL("../", src)).href)}" alt="${esc(sp.name)}" loading="lazy">` : `<span class="slot-name">${esc(sp.name)}</span>`;
-    const inner = `<span class="slot-top">2027 Sponsor</span><span class="slot-mid">${logo}</span>`;
+    const meta = sp.category ? `<span class="slot-cat">${esc(sp.category)}</span>` : "";
+    const blurb = sp.blurb ? `<span class="slot-blurb">${esc(sp.blurb)}</span>` : "";
+    const inner = `<span class="slot-top">2027 Sponsor</span><span class="slot-mid">${logo}</span>${meta}${blurb}`;
     const url = safeUrl(sp.url);
     return `<li class="slot is-filled">${url ? `<a href="${esc(url)}" rel="noopener">${inner}</a>` : inner}</li>`;
   };
