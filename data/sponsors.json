@@ -1,7 +1,7 @@
 {
   "arm_patch": [],
   "dugout_banner": [
-    { "name": "Stoney's Bar and Grill", "logo": "assets/sponsors/stoneys-logo.png", "url": "https://www.stoneysbarandgrill.com/", "category": "Bar and grill, Denver", "blurb": "Our first sponsor." }
+    { "name": "Stoney's Uptown", "logo": "assets/sponsors/stoneys-logo.png", "url": "https://www.stoneysuptown.com/", "category": "Uptown, near City Park", "blurb": "Our first sponsor." }
   ],
   "supporter": []
 }

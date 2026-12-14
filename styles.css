@@ -474,3 +474,11 @@ h3 {
   .fs-no { right: 50%; transform: translateX(50%); }
   .hero-news { border-radius: 14px; padding: 8px 14px; }
 }
+.fs-body .fs-ig { margin: 14px 0 0; font-size: 14px; font-weight: 800; letter-spacing: .1em; }
+.fs-ig a { color: var(--copper); text-decoration: none; }
+.fs-ig a:hover { text-decoration: underline; }
+@media (max-width: 760px) {
+  .fs-meta { flex-direction: column; align-items: center; gap: 4px; }
+  .fs-meta li, .fs-meta li:first-child { padding: 0; }
+  .fs-meta li + li { border-left: 0; }
+}
