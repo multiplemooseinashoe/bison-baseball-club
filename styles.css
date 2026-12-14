@@ -434,3 +434,43 @@ h3 {
   .levels, .fields { grid-template-columns: minmax(0, 1fr); }
 }
 .wrap > .wall:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+
+/* First sponsor: a featured card, like the No. 1 card in the set */
+.first-sponsor {
+  position: relative; max-width: 940px; margin: 8px auto 64px;
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 48px); align-items: center;
+  outline: 1px solid var(--copper); outline-offset: -12px;
+}
+.fs-no {
+  position: absolute; top: 0; right: clamp(24px, 4vw, 48px); margin: 0;
+  padding: 10px 14px 8px; background: var(--copper); color: var(--cream); border-radius: 0 0 6px 6px;
+  font-family: var(--block); font-size: 15px; letter-spacing: .08em;
+}
+.fs-logo {
+  display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 3;
+  border: 2px solid var(--copper); border-radius: 10px; padding: clamp(18px, 3vw, 32px);
+  background: #FFFDF8; box-shadow: inset 0 0 0 6px var(--cream), inset 0 0 0 7px rgba(200,106,44,.45);
+}
+.fs-logo img { width: 100%; max-width: 300px; }
+.fs-body h3 { font-weight: 800; font-stretch: 87.5%; font-size: clamp(24px, 3.2vw, 34px); letter-spacing: .06em; line-height: 1.1; margin-bottom: 14px; }
+.fs-body > p:not(.label) { margin: 0 0 18px; }
+.fs-meta { list-style: none; padding: 0; margin: 0 0 24px; display: flex; flex-wrap: wrap; gap: 8px 0; }
+.fs-meta li { font-weight: 800; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; padding: 0 14px; }
+.fs-meta li:first-child { padding-left: 0; }
+.fs-meta li + li { border-left: 1px solid var(--copper); }
+.wrap > .first-sponsor:first-child { margin-top: 0; }
+.hero-news {
+  margin-top: 22px; display: inline-flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: center;
+  padding: 8px 16px 8px 8px; border: 1px solid rgba(200,106,44,.6); border-radius: 999px;
+  font-size: 14px; font-weight: 700; color: var(--cream); text-decoration: none;
+}
+.hero-news span { background: var(--copper); border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
+.hero-news:hover { border-color: var(--copper); color: var(--tan); }
+@media (max-width: 760px) {
+  .first-sponsor { grid-template-columns: minmax(0, 1fr); text-align: center; padding-top: 56px; }
+  .fs-logo { aspect-ratio: auto; }
+  .fs-body > p { margin-left: auto; margin-right: auto; }
+  .fs-meta { justify-content: center; }
+  .fs-no { right: 50%; transform: translateX(50%); }
+  .hero-news { border-radius: 14px; padding: 8px 14px; }
+}
