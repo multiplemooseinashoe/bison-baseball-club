@@ -6,6 +6,7 @@ Plain HTML and CSS. No build step, no server, no cost. Hosted on GitHub Pages.
 - `index.html` - all page content, one section per part of the site.
 - `styles.css` - colors, type, layout. Brand colors are at the top as CSS variables.
 - `assets/` - the bison patch (used as-is), favicons, jersey image, social share image.
+- `design-archive/` - saved design work (dugout banner, Instagram posts, logo and mascot vectors). Not linked from the site. See its README.
 
 ## Common edits
 - **Roster:** edit `data/roster.json`. One line per player. Leave `"number": ""` to show TBD.
