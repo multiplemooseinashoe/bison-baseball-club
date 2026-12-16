@@ -340,6 +340,11 @@ h3 {
 }
 .slot.is-filled img { max-height: 90px; width: auto; max-width: 90%; }
 .slots-sm .slot.is-filled img { max-height: 50px; }
+.slot.is-filled img.slot-logo-bg { border-radius: 6px; padding: 4px; }
+.slots-sm .slot.is-filled img.slot-logo-bg { max-height: 84px; margin-top: 6px; }
+.slot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 10px; margin-top: 6px; font-size: 12px; font-weight: 800; letter-spacing: .06em; }
+.slot-links a { color: var(--copper); text-decoration: none; overflow-wrap: anywhere; }
+.slot-links a:hover { text-decoration: underline; }
 .slot-name { font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
 .wall-pitch { margin: 44px auto 0; max-width: 720px; text-align: center; }
 .wall-pitch h3 { margin-bottom: 12px; }

@@ -3,5 +3,7 @@
   "dugout_banner": [
     { "name": "Stoney's Uptown", "logo": "assets/sponsors/stoneys-logo.png", "url": "https://www.stoneysuptown.com/", "category": "Uptown, near City Park", "blurb": "Our first sponsor." }
   ],
-  "supporter": []
+  "supporter": [
+    { "name": "Cafe Tres", "logo": "assets/sponsors/cafe-tres-logo-blue.png", "logo_bg": "#2251b8", "url": "https://cafetresdnvr.com", "instagram": "cafetresdnvr", "category": "2960 Champa St, Curtis Park" }
+  ]
 }
