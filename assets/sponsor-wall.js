@@ -50,5 +50,6 @@
       return list.map(ad(level));
     });
     rows.innerHTML = ads.join("") + houseAd(open);
+    wall.dispatchEvent(new CustomEvent("sponsors-ready", { detail: open.map(level => level.size) }));
   }).catch(() => { /* Keep the sponsor ads already in the HTML if the file is unavailable. */ });
 })();

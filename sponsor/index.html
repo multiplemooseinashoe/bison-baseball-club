@@ -37,7 +37,7 @@
   </div>
 </header>
 <main>
-  <section class="wrap sponsor-intro">
+  <section class="wrap sponsor-intro sponsor-cover">
     <img src="/assets/bison-patch.webp" alt="Bison Baseball Club patch" width="900" height="589">
     <div>
       <p class="kicker">2027 season</p>
@@ -48,6 +48,37 @@
         <a class="btn btn-line" href="/assets/bison-sponsor-sheet.pdf">Sponsor sheet (PDF)</a>
       </div>
     </div>
+    <figure class="proof" id="placement" hidden>
+      <figcaption>Preview your placement</figcaption>
+      <div class="proof-options" role="group" aria-label="Sponsorship preview">
+        <button type="button" data-view="banner" aria-pressed="true">Dugout banner</button>
+        <button type="button" data-view="patch" aria-pressed="false">Arm patch</button>
+        <button type="button" data-view="supporter" aria-pressed="false">Supporter</button>
+      </div>
+      <div class="proof-stage" aria-hidden="true">
+        <div class="proof-banner">
+          <div class="proof-head">
+            <img src="/assets/bison-patch-sm.webp" alt="">
+            <div><small>Denver NABA &nbsp; • &nbsp; 2027 season</small>Bison Baseball Club</div>
+          </div>
+          <div class="proof-row" data-row="banner"></div>
+          <span class="proof-rule">Supporters</span>
+          <div class="proof-row" data-row="supporter"></div>
+        </div>
+        <div class="proof-jersey" hidden>
+          <img src="/assets/jersey-2027.jpg" alt="">
+          <div class="proof-sleeve"></div>
+          <div class="proof-detail"></div>
+          <span>Sleeve detail</span>
+        </div>
+      </div>
+      <div class="proof-controls">
+        <input type="text" aria-label="Business name for preview" maxlength="48" placeholder="Your business name" autocomplete="off">
+        <label class="file-label">Try your logo<input type="file" accept="image/jpeg,image/png,image/webp" aria-label="Try your logo"></label>
+        <button type="button" hidden>Remove logo</button>
+      </div>
+      <small role="status">Sample layout. Your logo stays on this device.</small>
+    </figure>
   </section>
   <div class="stripes" aria-hidden="true"></div>
 
@@ -237,6 +268,7 @@
   </div>
 </footer>
 
+<script src="/assets/placement.js" defer></script>
 <script src="/assets/sponsor-wall.js" defer></script>
 <script src="/assets/photos.js" defer></script>
 <script src="/assets/sponsor-signup.js" defer></script>
