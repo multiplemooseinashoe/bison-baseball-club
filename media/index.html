@@ -107,14 +107,15 @@
         <p class="kicker">Colors</p>
         <h2>Charcoal, cream, copper</h2>
         <p>Charcoal and cream do the work. Copper is the accent: outlines, stripes, rules and calls to action.</p>
-        <ul class="color-list">
-          <li><span style="background:#1F282F"></span><b>Charcoal</b> #1F282F</li>
-          <li><span style="background:#F5F1E8"></span><b>Cream</b> #F5F1E8</li>
-          <li><span style="background:#C86A2C"></span><b>Copper</b> #C86A2C</li>
-          <li><span style="background:#4D596F"></span><b>Slate</b> #4D596F</li>
-          <li><span style="background:#36475F"></span><b>Patch navy</b> #36475F</li>
-          <li><span style="background:#F4D8B3"></span><b>Patch tan</b> #F4D8B3</li>
+        <ul class="color-list" aria-label="Brand colors. Select a color to copy its hex code.">
+          <li><button type="button" class="swatch" data-hex="#1F282F"><span style="background:#1F282F"></span><b>Charcoal</b> <code>#1F282F</code></button></li>
+          <li><button type="button" class="swatch" data-hex="#F5F1E8"><span style="background:#F5F1E8"></span><b>Cream</b> <code>#F5F1E8</code></button></li>
+          <li><button type="button" class="swatch" data-hex="#C86A2C"><span style="background:#C86A2C"></span><b>Copper</b> <code>#C86A2C</code></button></li>
+          <li><button type="button" class="swatch" data-hex="#4D596F"><span style="background:#4D596F"></span><b>Slate</b> <code>#4D596F</code></button></li>
+          <li><button type="button" class="swatch" data-hex="#36475F"><span style="background:#36475F"></span><b>Patch navy</b> <code>#36475F</code></button></li>
+          <li><button type="button" class="swatch" data-hex="#F4D8B3"><span style="background:#F4D8B3"></span><b>Patch tan</b> <code>#F4D8B3</code></button></li>
         </ul>
+        <p class="copied" role="status"></p>
       </div>
       <div>
         <p class="kicker">Type</p>
@@ -144,5 +145,6 @@
   </div>
 </footer>
 
+<script src="/assets/colors.js" defer></script>
 </body>
 </html>

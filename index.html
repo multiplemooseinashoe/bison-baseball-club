@@ -183,14 +183,15 @@
         <div>
           <p>Slate, with cream letters and numbers outlined in copper and striped sleeves. We put it to a team vote. The team has spoken.</p>
           <p>The bison patch goes on the sleeve.</p>
-          <ul class="chips" aria-label="Club colors">
-            <li><span style="background:#4D596F"></span>Slate</li>
-            <li><span style="background:#F5F1E8"></span>Cream</li>
-            <li><span style="background:#C86A2C"></span>Copper</li>
-            <li><span style="background:#36475F"></span>Navy</li>
-            <li><span style="background:#F4D8B3"></span>Tan</li>
-            <li><span style="background:#1F282F"></span>Charcoal</li>
+          <ul class="chips" aria-label="Club colors. Select a color to copy its hex code.">
+            <li><button type="button" class="swatch" data-hex="#4D596F"><span style="background:#4D596F"></span><b>Slate</b> <code>#4D596F</code></button></li>
+            <li><button type="button" class="swatch" data-hex="#F5F1E8"><span style="background:#F5F1E8"></span><b>Cream</b> <code>#F5F1E8</code></button></li>
+            <li><button type="button" class="swatch" data-hex="#C86A2C"><span style="background:#C86A2C"></span><b>Copper</b> <code>#C86A2C</code></button></li>
+            <li><button type="button" class="swatch" data-hex="#36475F"><span style="background:#36475F"></span><b>Navy</b> <code>#36475F</code></button></li>
+            <li><button type="button" class="swatch" data-hex="#F4D8B3"><span style="background:#F4D8B3"></span><b>Tan</b> <code>#F4D8B3</code></button></li>
+            <li><button type="button" class="swatch" data-hex="#1F282F"><span style="background:#1F282F"></span><b>Charcoal</b> <code>#1F282F</code></button></li>
           </ul>
+          <p class="copied" role="status"></p>
           <a class="ink-link" href="media/">Logos &amp; team colors</a>
         </div>
       </div>
@@ -245,5 +246,6 @@
 <script src="assets/season.js" defer></script>
 <script src="assets/sponsor-wall.js" defer></script>
 <script src="assets/photos.js" defer></script>
+<script src="assets/colors.js" defer></script>
 </body>
 </html>
