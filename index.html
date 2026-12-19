@@ -64,7 +64,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Open+Sans:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Open+Sans:ital,wdth,wght@0,75..100,400..800;1,75..100,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="program" id="top">
@@ -75,20 +75,25 @@
       <a href="#season">Schedule</a>
       <a href="#roster">Roster</a>
       <a href="#sponsors">Sponsors</a>
-      <a href="#follow">Contact</a>
+      <a href="sponsor/">Sponsor us</a>
     </nav>
   </div>
 </header>
 <main>
   <div class="cover wrap">
-    <img src="assets/bison-patch.webp" width="900" height="589" alt="Embroidered Bison sleeve patch">
-    <div>
-    <svg class="wordmark" viewBox="0 0 640 190" aria-hidden="true">
-      <path id="arch" d="M40 175 Q320 30 600 175" fill="none"/>
-      <text><textPath href="#arch" startOffset="50%" text-anchor="middle">BISON</textPath></text>
-    </svg>
+    <div class="cover-frame">
+      <p class="cover-line"><span>Denver NABA, 25A</span><span>Vol. I &middot; Spring 2027</span></p>
+      <img src="assets/bison-patch.webp" width="900" height="589" alt="Embroidered Bison sleeve patch">
+      <svg class="wordmark" viewBox="0 0 640 190" aria-hidden="true">
+        <path id="arch" d="M40 175 Q320 30 600 175" fill="none"/>
+        <text><textPath href="#arch" startOffset="50%" text-anchor="middle">BISON</textPath></text>
+      </svg>
       <h1><span class="visually-hidden">Bison </span>Baseball Club</h1>
-      <p>Denver NABA &nbsp; / &nbsp; 25A &nbsp; / &nbsp; 2027</p>
+      <p class="formerly">Formerly the Benchwarmers.</p>
+      <div class="cover-actions">
+        <a class="btn btn-copper" href="https://www.instagram.com/denverbisonbaseball/" rel="noopener">@denverbisonbaseball</a>
+        <a class="btn btn-line" href="sponsor/">Sponsor the Bison</a>
+      </div>
     </div>
   </div>
   <div class="stripes" aria-hidden="true"></div>
@@ -100,8 +105,8 @@
           <h2 id="season-title">Opening day</h2>
           <p id="season-date"><time datetime="2027-04-04">Sunday, April 4</time></p>
         </div>
-        <p id="schedule-note">We play 16 Sundays this season. We’ll post opponents, times and fields as the league confirms them.</p>
-        <a class="ink-link" href="https://web.gc.com/teams/PUqzSMTnj24i/live" rel="noopener">GameChanger</a>
+        <p id="schedule-note">Sixteen games this spring. We&rsquo;ll post opponents, times and fields as the league confirms them.</p>
+        <a class="ink-link" href="https://web.gc.com/teams/PUqzSMTnj24i/live" rel="noopener">Scores on GameChanger</a>
       </div>
       <table hidden aria-label="2027 schedule">
         <thead><tr><th>Game</th><th>Date</th><th>Time</th><th>Opponent</th><th>Field</th></tr></thead>
@@ -113,10 +118,19 @@
   <section class="paper" id="roster">
     <div class="wrap">
       <div id="about" class="intro">
-        <h2>2027 roster</h2>
-        <p>We played for years as the Benchwarmers. Ten of us are back this spring, and five more are joining us for our first season as the Bison. We usually practice at City Park.</p>
+        <div>
+          <p class="kicker">Score card</p>
+          <h2>2027 roster</h2>
+        </div>
+        <div>
+          <p class="lead">New name. Same work.</p>
+          <p>We played for years as the Benchwarmers. Ten of us are back this spring, and five more join us for our first season as the Bison. 25A is competitive ball, and we&rsquo;re building toward the playoffs.</p>
+        </div>
       </div>
-      <ul id="roster-list" class="roll"><li>Loading roster…</li></ul>
+      <div class="scorecard">
+        <ul id="roster-list" class="roll"><li>Loading roster&hellip;</li></ul>
+        <p class="legend"><span>* New for 2027</span><span>Mgr. Manager</span></p>
+      </div>
     </div>
   </section>
 
@@ -124,31 +138,38 @@
     <div class="wrap uniform">
       <img src="assets/jersey-2027.jpg" alt="Front and back of the slate Bison jersey with cream numbers, copper piping and striped sleeves" width="1503" height="730" loading="lazy">
       <div>
+        <p class="kicker">The uniform</p>
         <h2>The jersey</h2>
-        <p>We put the uniform to a team vote. Slate won. Look for the bison on the sleeve.</p>
+        <p>Slate, with cream letters and numbers outlined in copper and striped sleeves. We put it to a team vote. The team has spoken.</p>
+        <p>The bison patch goes on the sleeve.</p>
         <a class="ink-link" href="media/">Logos &amp; team colors</a>
       </div>
     </div>
   </section>
 
   <!-- PHOTOS: hidden until data/photos.json has at least one photo. See README. -->
-  <section class="band" id="photos" data-src="data/photos.json" hidden>
+  <section class="paper photos" id="photos" data-src="data/photos.json" hidden>
     <div class="wrap">
-      <h2 class="h-light center">On the field</h2>
+      <p class="kicker">On the field</p>
+      <h2>Bison baseball</h2>
       <ul class="photo-grid" id="photo-grid"></ul>
     </div>
   </section>
 
-  <section id="sponsors" class="partners">
+  <section id="sponsors" class="paper partners">
     <div class="wrap">
-      <h2>Thanks to our sponsors and supporters</h2>
-      <div class="backers" id="sponsor-wall" data-src="data/sponsors.json">
-        <ul id="sponsor-wall-rows">
-          <li class="slot is-filled"><a href="https://www.stoneysuptown.com/" rel="noopener"><span class="slot-top">2027 Sponsor</span><span class="slot-mid"><img src="assets/sponsors/stoneys-logo.png" alt="Stoney's Uptown logo" loading="lazy"></span><span class="slot-cat">Uptown, near City Park</span></a><span class="slot-links"><a href="https://www.stoneysuptown.com/" rel="noopener">stoneysuptown.com</a><a href="https://www.instagram.com/stoneysuptown/" rel="noopener">@stoneysuptown</a></span></li>
-          <li class="slot is-filled"><a href="https://cafetresdnvr.com" rel="noopener"><span class="slot-top">2027 Supporter</span><span class="slot-mid"><img src="assets/sponsors/cafe-tres-logo-blue.png" alt="Cafe Tres logo" loading="lazy" class="slot-logo-bg" style="background:#2251b8"></span><span class="slot-cat">2960 Champa St, Curtis Park</span></a><span class="slot-links"><a href="https://cafetresdnvr.com" rel="noopener">cafetresdnvr.com</a><a href="https://www.instagram.com/cafetresdnvr/" rel="noopener">@cafetresdnvr</a></span></li>
-        </ul>
+      <div class="partners-head">
+        <p class="kicker">With thanks to</p>
+        <h2>Our sponsors</h2>
       </div>
-      <p>Sponsorships start at $100 and help cover league fees, umpires and baseballs. <a href="sponsor/">Sponsor the Bison</a></p>
+      <div class="backers" id="sponsor-wall" data-src="data/sponsors.json" data-sponsor-link="sponsor/">
+        <div id="sponsor-wall-rows" class="ads">
+          <article class="ad ad-banner"><a class="ad-body" href="https://www.stoneysuptown.com/" rel="noopener"><span class="ad-tier">Dugout banner sponsor</span><span class="ad-logo"><img src="assets/sponsors/stoneys-logo.png" alt="Stoney's Uptown logo" loading="lazy"></span><span class="ad-name">Stoney's Uptown</span><span class="ad-cat">Uptown, near City Park</span></a><span class="ad-links"><a href="https://www.stoneysuptown.com/" rel="noopener">stoneysuptown.com</a><a href="https://www.instagram.com/stoneysuptown/" rel="noopener">@stoneysuptown</a></span></article>
+          <article class="ad ad-supporter"><a class="ad-body" href="https://cafetresdnvr.com" rel="noopener"><span class="ad-tier">Supporter</span><span class="ad-logo"><img src="assets/sponsors/cafe-tres-logo-blue.png" alt="Cafe Tres logo" loading="lazy" class="logo-bg" style="background:#2251b8"></span><span class="ad-name">Cafe Tres</span><span class="ad-cat">2960 Champa St, Curtis Park</span></a><span class="ad-links"><a href="https://cafetresdnvr.com" rel="noopener">cafetresdnvr.com</a><a href="https://www.instagram.com/cafetresdnvr/" rel="noopener">@cafetresdnvr</a></span></article>
+          <article class="ad ad-house"><div class="ad-body"><span class="ad-tier">This space available</span><span class="ad-name">Your business here</span><ul class="ad-rates"><li><span>Arm patch</span><span class="dots" aria-hidden="true"></span><span>$1,000</span></li><li><span>Dugout banner <em>(1 left)</em></span><span class="dots" aria-hidden="true"></span><span>$350</span></li><li><span>Supporter</span><span class="dots" aria-hidden="true"></span><span>$100</span></li></ul><a class="ad-cta" href="sponsor/">Sponsor the Bison</a></div></article>
+        </div>
+      </div>
+      <p class="partners-foot">Sponsorships start at $100 and help cover league fees, umpires and baseballs. <a href="sponsor/">Sponsor the Bison</a></p>
     </div>
   </section>
 </main>
@@ -157,11 +178,13 @@
     <img src="assets/bison-mascot.svg" width="146" height="103" alt="Hand-drawn bison" loading="lazy">
     <div>
       <strong>Bison Baseball Club</strong><br>
+      Denver NABA 25A &middot; Est. 2027<br>
       <a href="mailto:randy@denverbisonbaseball.com">randy@denverbisonbaseball.com</a>
     </div>
     <nav aria-label="Club links">
-      <a href="https://www.instagram.com/denverbisonbaseball/">Instagram</a>
-      <a href="https://web.gc.com/teams/PUqzSMTnj24i/live">GameChanger</a>
+      <a href="https://www.instagram.com/denverbisonbaseball/" rel="noopener">Instagram</a>
+      <a href="https://web.gc.com/teams/PUqzSMTnj24i/live" rel="noopener">GameChanger</a>
+      <a href="sponsor/">Sponsor the Bison</a>
       <a href="media/">Media kit</a>
     </nav>
   </div>

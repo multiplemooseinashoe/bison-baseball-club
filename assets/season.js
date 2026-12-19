@@ -13,15 +13,18 @@
     return node;
   }
 
+  // Score card: number, name, then "*" for new players and "Mgr." for the manager.
+  // An optional "position" (e.g. "SS") shows in its own column.
   const roll = document.getElementById('roster-list');
   load('roster.json').then(players => {
     if (!players.length) throw new Error('Empty roster');
     roll.replaceChildren(...players.map(player => {
       const row = document.createElement('li');
-      row.append(element('span', player.number || '–', 'jersey-no'), element('span', player.name));
-      if (player.role && player.role !== 'Returning') {
-        row.append(element('small', player.role === 'New for 2027' ? 'New' : player.role));
-      }
+      const name = element('span', player.name, 'player');
+      if (player.role === 'New for 2027') name.append(element('sup', '*', 'mark'));
+      if (player.role === 'Manager') name.append(element('span', ', Mgr.', 'mark'));
+      row.append(element('span', player.number || '–', 'jersey-no'), name);
+      if (player.position) row.append(element('span', player.position, 'pos'));
       return row;
     }));
   }).catch(() => roll.replaceChildren(element('li', 'Roster coming soon.')));
@@ -33,8 +36,8 @@
   const note = document.getElementById('schedule-note');
   if (today === date.dateTime) document.getElementById('season-title').textContent = 'Opening day today';
   if (today > date.dateTime) {
-    document.getElementById('season-title').textContent = '2027 season';
-    document.getElementById('season-date').textContent = 'Schedule';
+    document.getElementById('season-title').textContent = 'In season';
+    document.getElementById('season-date').textContent = 'Spring 2027';
     note.textContent = 'Follow the Bison on GameChanger for game times, fields and scores.';
   }
 
