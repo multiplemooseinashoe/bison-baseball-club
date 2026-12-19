@@ -538,3 +538,42 @@ h3 {
 .ad-rates .dots { border-bottom-color: #1f282f55; }
 .paper .ad-cta, .ad-cta { color: var(--charcoal); }
 .lost-patch + h1 { color: var(--charcoal); }
+
+/* Slate and patch tan. Slate (the jersey) for the masthead, sponsor and sign-up bands and the
+   footer. Patch tan for the opening-day band, ad headers, the house ad and the recap box. */
+.mast { background: var(--slate); }
+.mast .wrap { border-bottom: 0; }
+.slate-band { background: var(--slate); color: var(--cream); color-scheme: dark; display: flow-root; }
+.slate-band h2, .slate-band h3 { color: var(--cream); }
+.slate-band .kicker { color: var(--tan); }
+.slate-band a { color: var(--tan); }
+.slate-band .partners-foot a, .slate-band .colophon a { color: var(--tan); }
+.slate-band.partners > .wrap, .slate-band .wrap { border-top: 0 !important; }
+.slate-band.partners { padding-top: 46px; }
+.funding .slate-band.partners, .funding .slate-band.signup { padding-top: clamp(36px, 4vw, 60px); }
+.funding .band.paper + .slate-band, .funding .slate-band + .band.paper { padding-top: clamp(36px, 4vw, 60px); }
+.funding .slate-band + .band.paper .wrap { border-top: 0; padding-top: 0; }
+.slate-band .ad, .slate-band .ad-body { color: var(--charcoal); }
+.slate-band .ad { border-color: var(--charcoal); }
+.slate-band .ad a { color: var(--navy); }
+.slate-band .ad-house { border-color: var(--charcoal); }
+.slate-band .ad-cta { color: var(--charcoal) !important; }
+.slate-band .colophon { border-top: 0; }
+.slate-band .sub { color: rgba(245,241,232,.9); }
+.slate-band .signup-form { border-color: var(--charcoal); }
+.slate-band .signup-form a { color: var(--navy); }
+.tan-band { background: var(--tan); }
+.tan-band .schedule { border-bottom: 0; }
+.tan-band .schedule td { border-color: #1f282f33; }
+.ad-tier { background: var(--tan); margin: -16px -16px 8px; padding: 7px 10px; border-bottom: 1px solid var(--charcoal); color: var(--charcoal); align-self: stretch; }
+.ad-house { background: var(--tan); }
+.ad-house .ad-tier { background: var(--cream); color: var(--charcoal); border-color: var(--charcoal); }
+.ad-rates .dots { border-bottom-color: #1f282f80; }
+.recap { background: var(--tan); }
+.levels label:has(input:checked) { background: var(--tan); border-color: var(--charcoal); }
+.media .logo-tile figcaption { background: var(--tan); }
+.ad-house .ad-body { justify-content: flex-start; }
+.slate-band .colophon { border-top: 1px solid #f4d8b366; }
+.slate-band.partners + .slate-band .colophon, .partners + footer.slate-band .colophon { border-top: 4px double #f4d8b399; }
+.slate-band.signup + .slate-band.partners { padding-top: 0; }
+.slate-band.signup + .slate-band.partners > .wrap { border-top: 4px double #f4d8b399 !important; padding-top: clamp(30px, 4vw, 48px); }
