@@ -33,7 +33,7 @@
 }
 
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 body {
   margin: 0;
   background: var(--paper) var(--grain);
@@ -104,17 +104,24 @@ h3 {
 }
 .ink-link:hover { border-color: var(--navy); }
 
-/* ---------- Masthead: a slate band, like the colored top of a program ---------- */
-.mast { background: var(--slate); color: var(--cream); border-top: 4px solid var(--copper); }
-.mast .wrap { display: flex; align-items: center; justify-content: space-between; gap: 8px 26px; }
-.mast nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
-.mast a {
-  color: var(--cream); text-decoration: none; padding-block: 16px;
-  font-size: 13px; font-weight: 800; font-stretch: 87.5%; letter-spacing: .12em; text-transform: uppercase;
+/* ---------- Masthead: the dark bar from the original site, with the small patch ---------- */
+.mast {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--charcoal); color: var(--cream);
+  border-top: 4px solid var(--copper); border-bottom: 1px solid rgba(200,106,44,.55);
 }
-.mast .town { color: var(--tan); letter-spacing: .2em; }
-.mast a:hover, .mast a[aria-current] { text-decoration: underline; text-decoration-color: var(--copper); text-decoration-thickness: 2px; text-underline-offset: .4em; }
-.mast .mast-cta { color: var(--tan); }
+.mast .wrap { display: flex; align-items: center; justify-content: space-between; gap: 8px 26px; }
+.mast nav { display: flex; flex-wrap: wrap; gap: 0 4px; }
+.mast a {
+  color: var(--cream); text-decoration: none; padding: 10px; min-height: 44px; display: inline-flex; align-items: center;
+  font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .85;
+}
+.mast nav a:last-child { padding-right: 0; }
+.mast .town { gap: 12px; padding: 8px 0; opacity: 1; }
+.mast .town img { width: 56px; }
+.mast .town span { font-weight: 800; font-stretch: 87.5%; font-size: 15px; letter-spacing: .16em; }
+.mast a:hover, .mast a:focus-visible { opacity: 1; color: var(--copper); }
+.mast a[aria-current] { opacity: 1; text-decoration: underline; text-decoration-color: var(--copper); text-decoration-thickness: 2px; text-underline-offset: .45em; }
 
 /* ---------- Sleeve stripes ---------- */
 .stripes {
@@ -508,10 +515,13 @@ h3 {
 }
 @media (max-width: 720px) {
   body { font-size: 16px; }
+  html { scroll-padding-top: 16px; }
+  .mast { position: static; }
   .mast .wrap { flex-direction: column; gap: 0; }
-  .mast .town { padding: 12px 0 0; }
-  .mast nav { width: 100%; justify-content: space-between; gap: 4px; }
-  .mast nav a { font-size: clamp(11px, 3.3vw, 13px); letter-spacing: .06em; padding: 12px 0; }
+  .mast .town { padding: 10px 0 0; }
+  .mast .town img { width: 44px; }
+  .mast nav { width: 100%; justify-content: space-between; gap: 0; }
+  .mast nav a { font-size: clamp(11px, 3.3vw, 13px); letter-spacing: .06em; padding: 8px 0; }
   .cover-frame { outline-offset: 4px; }
   .cover-line { grid-template-columns: 1fr 1fr; font-size: 13px; padding-top: 10px; }
   .cover-title { grid-column: 1 / -1; grid-row: 1; padding-bottom: 8px; border-bottom: 1px solid var(--rule); letter-spacing: .16em; }
