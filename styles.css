@@ -697,3 +697,181 @@ h3 {
   .sponsor-cover.has-proof .page-title { font-size: clamp(26px, 7.6vw, 38px); }
   .sponsor-cover.has-proof .intro-actions .btn { padding-inline: 10px; font-size: 12px; }
 }
+
+/* ==========================================================================
+   Program, second pass. Printed, not designed: paper grain, Graduate for
+   every heading, centered section heads with a rule and diamond, a contents
+   list with dot leaders, a ruled score card. Buttons are gone from the cover.
+   ========================================================================== */
+:root { --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .3  0 0 0 0 .2  0 0 0 0 .1  0 0 0 .13 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+.paper, .stock-tan, .program main:not(.cover), .funding main { background-image: var(--grain); }
+.program main > .cover, .funding .sponsor-intro { background-image: var(--grain); }
+
+/* Headings: Graduate throughout */
+h2, .paper h2, .stock-tan h2 {
+  font-family: var(--block); font-weight: 400; font-stretch: 100%;
+  letter-spacing: .06em; line-height: 1.12; text-transform: uppercase;
+}
+.page-title, .sponsor-cover.has-proof .page-title { font-family: var(--block); font-weight: 400; font-stretch: 100%; letter-spacing: .04em; }
+.ad-name, .tier h3, h3 { font-family: var(--block); font-weight: 400; font-stretch: 100%; letter-spacing: .06em; }
+.paper h3 { font-size: 17px; }
+
+/* Section heads */
+.sec-head { text-align: center; padding: 48px 0 30px; }
+.sec-head .kicker { margin: 0 0 6px; font-size: 15px; letter-spacing: .02em; }
+.sec-head h2 { margin: 0; font-size: clamp(30px, 4.4vw, 50px); }
+.sec-head::after {
+  content: "\25C6"; display: block; width: min(300px, 74%); margin: 16px auto 0;
+  font-size: 12px; line-height: 12px; color: var(--copper);
+  background:
+    linear-gradient(currentColor, currentColor) left 50% / calc(50% - 16px) 1px no-repeat,
+    linear-gradient(currentColor, currentColor) right 50% / calc(50% - 16px) 1px no-repeat;
+}
+.stock-tan .sec-head .kicker, .paper .sec-head .kicker { color: var(--navy); }
+.funding .sec-head { padding-top: 0; }
+.funding .band { padding-block: clamp(34px, 4vw, 56px); }
+.funding .who-lead .sec-head, .funding .how-cols .sec-head { text-align: left; }
+.funding .who-lead .sec-head::after, .funding .how-cols .sec-head::after { margin-left: 0; width: 220px; }
+.funding .stock-tan .sec-head { padding-top: 0; }
+.stock-tan.partners { padding-top: 6px; }
+.partners .sec-head { padding-top: 34px; }
+
+/* Cover: no buttons. A printed program has a table of contents. */
+.cover-frame { max-width: 720px; border-width: 5px; border-style: double; padding-bottom: clamp(28px, 4vw, 44px); }
+.cover-line { font-family: var(--block); font-style: normal; text-transform: uppercase; letter-spacing: .14em; font-size: 12px; color: var(--tan); }
+.cover-league { margin: 0 0 clamp(8px, 2vw, 18px); font-style: italic; color: var(--tan); font-size: 16px; }
+.cover img { width: min(400px, 70%); }
+.cover h1 { font-family: var(--block); font-weight: 400; font-stretch: 100%; font-size: clamp(22px, 3.4vw, 34px); letter-spacing: .3em; margin-top: 2px; }
+.cover .formerly { margin-top: 8px; font-size: 15px; letter-spacing: .04em; }
+.inside { width: min(420px, 100%); margin: clamp(22px, 3vw, 32px) auto 0; text-align: left; border-top: 1px solid #f4d8b366; padding-top: 14px; }
+.inside-title { margin: 0 0 6px; text-align: center; font-family: var(--block); font-size: 13px; letter-spacing: .3em; text-transform: uppercase; color: var(--tan); }
+.contents { list-style: none; margin: 0; padding: 0; }
+.contents a { display: flex; align-items: baseline; gap: 8px; padding: 7px 0; color: var(--cream); text-decoration: none; font-size: 17px; }
+.contents a i { flex: 1; border-bottom: 2px dotted #f4d8b3aa; transform: translateY(-4px); }
+.contents a b { font: 400 17px/1 var(--block); color: var(--tan); min-width: 1.2ch; text-align: right; }
+.contents a:hover span, .contents a:focus-visible span { text-decoration: underline; text-decoration-color: var(--copper); text-decoration-thickness: 2px; text-underline-offset: .25em; }
+
+/* Opening day: a ticket stub */
+#season .schedule { padding-block: 44px 6px; }
+#season .opener {
+  display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "tag tag tag" "date note link";
+  gap: 6px 32px; align-items: center; text-align: left;
+  background: var(--tan); border: 5px double var(--charcoal); padding: 0 clamp(16px, 3vw, 34px) 22px;
+}
+.opener-tag { grid-area: tag; margin: 0 -34px 14px; padding: 8px 12px; background: var(--charcoal); color: var(--tan); text-align: center; font: 400 13px/1.2 var(--block); letter-spacing: .34em; text-transform: uppercase; }
+.opener-tag span { font-family: inherit; }
+#season-date { grid-area: date; margin: 0; font: 400 clamp(26px, 3.6vw, 44px)/1.05 var(--block); letter-spacing: .03em; text-transform: uppercase; }
+#schedule-note { grid-area: note; }
+.opener .ink-link { grid-area: link; }
+.schedule { border-bottom: 0; }
+.schedule th { font-family: var(--block); font-weight: 400; }
+
+/* Score card */
+.card-cols { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(24px, 5vw, 64px); align-items: start; padding-bottom: 54px; }
+.notes .lead { font-size: clamp(22px, 2.4vw, 28px); margin-bottom: 14px; }
+.notes p { margin: 0 0 14px; }
+.notes p:nth-of-type(2)::first-letter { float: left; font: 400 3.6em/.82 var(--block); padding: 6px 10px 0 0; color: var(--copper); }
+.scorecard { margin: 0; border: 4px double var(--charcoal); padding: 6px clamp(14px, 2.4vw, 26px) 0; background: #fbf8f0; }
+.sc-head { display: flex; gap: 14px; margin: 8px 0 0; padding-bottom: 6px; border-bottom: 2px solid var(--charcoal); font: 400 12px/1 var(--block); letter-spacing: .24em; text-transform: uppercase; }
+.sc-head span:first-child { min-width: 3.2ch; text-align: right; }
+.roll { columns: 2; column-gap: 28px; }
+.roll li { border-bottom: 2px dotted #36475f88; min-height: 46px; gap: 14px; }
+.jersey-no { font-size: 22px; min-width: 2.2ch; color: var(--charcoal); }
+.roll .player { font-weight: 700; }
+.legend { border-top: 2px solid var(--charcoal); margin-top: 6px; padding: 10px 0 12px; }
+
+/* Jersey */
+.uniform { display: grid; grid-template-columns: 58fr 42fr; gap: clamp(20px, 5vw, 56px); border-top: 0; padding: 0 0 54px; align-items: center; }
+.uniform figure { margin: 0; }
+.uniform figcaption { margin-top: 6px; font-style: italic; font-size: 14px; color: #46505a; border-top: 1px solid #1f282f55; padding-top: 6px; }
+.uniform .lead { margin-bottom: 12px; }
+.uniform .ink-link { margin-top: 6px; }
+
+/* Ads */
+.ad-tier { font-family: var(--block); font-style: normal; font-size: 12px; letter-spacing: .26em; text-transform: uppercase; }
+.ad-name { text-transform: uppercase; }
+.ad-house .ad-name { font-size: clamp(20px, 2vw, 24px); }
+.ad-rates .dots { border-bottom-style: dotted; }
+.ad-rates li span:last-child { font-size: 17px; }
+.partners-foot { text-align: center; }
+
+/* Back cover */
+.back-cover .colophon strong { font-family: var(--block); font-weight: 400; letter-spacing: .14em; font-size: 15px; }
+
+/* Sponsor page rate card */
+.tiers { border-top: 5px double var(--charcoal); border-bottom: 5px double var(--charcoal); }
+.tier { grid-template-columns: 19% 22% 1fr auto; }
+.price { font-size: clamp(34px, 4.2vw, 52px); }
+.tier h3 { font-size: 18px; }
+.funding .steps li::marker { font-size: 1.1em; }
+
+@media (max-width: 960px) {
+  .card-cols { grid-template-columns: 1fr; padding-bottom: 38px; }
+  .uniform { grid-template-columns: 1fr; padding-bottom: 38px; }
+}
+@media (max-width: 760px) {
+  .sec-head { padding: 34px 0 22px; }
+  .cover-line { font-size: 11px; letter-spacing: .1em; }
+  .contents a { font-size: 16px; }
+  #season .opener { grid-template-columns: 1fr; grid-template-areas: "tag" "date" "note" "link"; gap: 10px; padding-bottom: 18px; }
+  .opener-tag { margin-inline: -16px; }
+  .roll { columns: 1; }
+  .scorecard { padding-inline: 14px; }
+}
+.opener-tag { justify-self: stretch; }
+@media (max-width: 760px) {
+  .roll li { min-height: 38px; }
+  .opener-tag { margin-inline: -16px; }
+}
+
+/* ==========================================================================
+   Aged stock. The cream and tan grounds were too bright on a screen, so every
+   paper surface drops a step: warmer, greyer, slightly foxed at the edges.
+   Light text on slate and charcoal keeps the original cream.
+   ========================================================================== */
+:root {
+  --paper: #E2DAC6;
+  --paper-light: #EAE3D1;
+  --paper-tan: #D6C4A3;
+  
+}
+.paper, .program main:not(.cover), .funding main { background-color: var(--paper); }
+.stock-tan { background-color: var(--paper-tan); }
+.paper, .stock-tan, .program main:not(.cover), .funding main {
+  background-image:
+    radial-gradient(120% 70% at 50% 0%, transparent 60%, rgba(120,90,50,.06) 100%),
+    var(--grain);
+}
+/* Boxes sit one step lighter than the page, not bright white-cream */
+.scorecard, .ad, .signup .signup-form, .card, .logo-tile figcaption, .media .logo-tile figcaption { background-color: var(--paper-light); }
+.recap, #season .opener { background-color: var(--paper-tan); }
+.ad-house { background-color: var(--slate); }
+.fields input, .fields textarea, .proof-controls input[type="text"] { background-color: #F0EADB; }
+.levels label:has(input:checked) { background: var(--paper-tan); }
+.tiers, .ruled { border-color: var(--charcoal); }
+/* Softer edges between bands: thinner double rules, charcoal at reduced strength */
+.stock-tan { border-block: 3px double #1f282f99; }
+.stripes, .program .stripes, .funding .stripes { opacity: .92; }
+.scorecard, .ad, .recap, #season .opener, .signup .signup-form { border-color: #1f282fcc; }
+.photo-grid img { background: var(--paper-light); }
+.uniform img { mix-blend-mode: multiply; }
+/* Secondary text gets a touch more weight to stay AA on the darker paper */
+.aside, .legend, .ad-cat, .uniform figcaption, .note, .stock-tan .sub { color: #3B454E; }
+
+/* Top bar: the charcoal bar with the small patch, as on the live site and PR 17 */
+.mast { position: sticky; top: 0; z-index: 10; background: var(--charcoal); border-top: 0; border-bottom: 1px solid rgba(200,106,44,.55); }
+.mast .wrap { width: 100%; max-width: none; padding: 10px max(5vw, 16px); justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; }
+.mast .brand { padding: 0; display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.mast .brand img { width: 56px; height: auto; }
+.mast .brand span { font-family: var(--head); font-weight: 800; font-stretch: 87.5%; font-size: 15px; letter-spacing: .16em; text-transform: uppercase; color: var(--cream); }
+.mast nav { flex-wrap: wrap; gap: 4px 2px; }
+.mast nav a { padding: 10px; min-height: 44px; display: inline-flex; align-items: center; font-size: 13px; font-weight: 700; letter-spacing: .12em; color: var(--cream); opacity: .85; text-decoration: none; }
+.mast nav a:hover, .mast nav a:focus-visible, .mast nav a[aria-current] { opacity: 1; color: var(--copper); text-decoration: none; }
+@media (max-width: 760px) {
+  .mast { position: static; }
+  .mast .wrap { flex-direction: column; align-items: center; gap: 2px; padding-block: 8px; }
+  .mast .brand img { width: 46px; }
+  .mast .brand span { font-size: 13px; }
+  .mast nav { width: auto; justify-content: center; gap: 0; }
+  .mast nav a { padding: 8px; min-height: 40px; font-size: 12px; letter-spacing: .08em; }
+}
