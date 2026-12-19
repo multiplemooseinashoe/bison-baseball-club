@@ -3,16 +3,16 @@
 //                 "category": "Bar and grill, Highlands", "blurb": "One short line about the business.",
 //                 "instagram": "handle", "logo_bg": "#2251b8" }
 // Only "name" is required. "instagram" adds website and @handle links under the card.
-// "logo_bg" puts a colored tile behind a logo that is white on transparent. Empty spots fill in as "Open" up to the counts below.
+// "logo_bg" puts a colored tile behind a logo that is white on transparent.
 (() => {
   const wall = document.getElementById("sponsor-wall");
   if (!wall) return;
   const rows = document.getElementById("sponsor-wall-rows");
   const src = new URL(wall.dataset.src, document.baseURI);
   const levels = [
-    { key: "arm_patch", name: "Arm patch", label: "2027 Sponsor", price: "$1,000", size: "lg", open: 1, blank: "Your logo here" },
-    { key: "dugout_banner", name: "Dugout banner", label: "2027 Sponsor", price: "$350", size: "md", open: 2, blank: "Your logo here" },
-    { key: "supporter", name: "Supporters", label: "2027 Supporter", price: "$100", size: "sm", open: 4, blank: "Your name here" }
+    { key: "arm_patch", label: "2027 Sponsor" },
+    { key: "dugout_banner", label: "2027 Sponsor" },
+    { key: "supporter", label: "2027 Supporter" }
   ];
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
   const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
@@ -31,19 +31,11 @@
     const links = ig ? `<span class="slot-links">${url ? `<a href="${esc(url)}" rel="noopener">${esc(new URL(url).hostname.replace(/^www\./, ""))}</a>` : ""}<a href="https://www.instagram.com/${ig}/" rel="noopener">@${ig}</a></span>` : "";
     return `<li class="slot is-filled">${url ? `<a href="${esc(url)}" rel="noopener">${inner}</a>` : inner}${links}</li>`;
   };
-  const open = text => `<li class="slot"><span class="slot-top">Open</span><span class="slot-mid">${text}</span></li>`;
 
   fetch(src, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(); return r.json(); }).then(data => {
-    let total = 0;
-    rows.innerHTML = levels.map(l => {
-      const list = (Array.isArray(data[l.key]) ? data[l.key] : []).filter(sp => sp && sp.name);
-      total += list.length;
-      const blanks = Math.max(l.open - list.length, list.length ? 0 : 1);
-      return `<div class="wall-row"><p class="wall-tier">${l.name} <span>${l.price}</span></p><ul class="slots slots-${l.size}">${list.map(filled(l)).join("")}${open(l.blank).repeat(blanks)}</ul></div>`;
+    rows.innerHTML = levels.flatMap(level => {
+      const list = Array.isArray(data[level.key]) ? data[level.key] : [];
+      return list.filter(sp => sp && sp.name).map(filled(level));
     }).join("");
-    if (total) {
-      wall.querySelector(".wall-title").textContent = "Thank you.";
-      wall.querySelector(".sub").textContent = "The Denver businesses backing the Bison in 2027. Open spots are still available.";
-    }
-  }).catch(() => { /* keep the static open spots already in the page */ });
+  }).catch(() => { /* Keep the sponsor links in the HTML if the file is unavailable. */ });
 })();
