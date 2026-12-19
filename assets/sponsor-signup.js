@@ -20,8 +20,7 @@
     const business = (d.get("business") || "").trim();
     const subject = `Bison sponsorship: ${d.get("level")}${business ? ` from ${business}` : ""}`;
     const body = rows.map(([k, label]) => [label, (d.get(k) || "").trim()])
-      .filter(([, v]) => v).map(([label, v]) => `${label}: ${v}`).join("\n")
-      + "\n\n(Logo attached)";
+      .filter(([, v]) => v).map(([label, v]) => `${label}: ${v}`).join("\n");
     location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 })();

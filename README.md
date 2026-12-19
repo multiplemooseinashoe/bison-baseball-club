@@ -9,13 +9,13 @@ Plain HTML and CSS. No build step, no server, no cost. Hosted on GitHub Pages.
 - `design-archive/` - saved design work (dugout banner, Instagram posts, logo and mascot vectors). Not linked from the site. See its README.
 
 ## Common edits
-- **Roster:** edit `data/roster.json`. One line per player. Leave `"number": ""` to show TBD.
-- **Schedule:** edit `data/schedule.json`. One line per game. Leave any value as `""` to show TBD. The placeholder note hides itself once every game has a date, opponent and field.
+- **Roster:** edit `data/roster.json`. One line per player. Leave `"number": ""` to show a dash. The score card puts a `*` after players whose role is "New for 2027" and "Mgr." after the manager. Add `"position": "SS"` to a player to show a position column.
+- **Schedule:** edit `data/schedule.json`. One line per game. Leave any value as `""` to show a dash. Rows with no details stay hidden. The opening date stands alone until more information is available.
 - **From your phone:** open the file on github.com, tap the pencil, edit, and commit. Pages republishes in about a minute.
-- Keep the commas and quotes intact. If a file breaks, the site shows "coming soon" for that section instead of crashing.
-- **Sponsors:** tiers live in the `#sponsors` section. Do not list sponsors until they are secured.
-- **Sponsor wall:** edit `data/sponsors.json`. Add a sponsor under its level as `{ "name": "Business Name", "logo": "assets/sponsors/logo.png", "url": "https://...", "category": "Bar and grill, Highlands", "blurb": "One short line." }`. Only `name` is required; without a logo the name is shown. Optional: `"instagram": "handle"` adds website and @handle links under the card, and `"logo_bg": "#2251b8"` puts a colored tile behind a white-on-transparent logo. Sponsor levels are labeled "2027 Sponsor"; the $100 level is labeled "2027 Supporter". Open spots fill in automatically. Put logo files in `assets/sponsors/`.
-- **Opening day countdown:** the date is the `data-opening` attribute on `#countdown` in `index.html` (midnight Denver time). On the day it says so, and after that it points to GameChanger.
+- Keep the commas and quotes intact. If a file breaks, the opening date and GameChanger link remain available.
+- **Sponsors:** tiers live in `sponsor/index.html`. Do not list sponsors until they are secured.
+- **Sponsor wall:** edit `data/sponsors.json`. Add a sponsor under its level as `{ "name": "Business Name", "logo": "assets/sponsors/logo.png", "url": "https://...", "category": "Bar and grill, Highlands", "blurb": "One short line." }`. Only `name` is required; without a logo the name is shown. Optional: `"instagram": "handle"` adds website and @handle links under the card, and `"logo_bg": "#2251b8"` puts a colored tile behind a white-on-transparent logo. Sponsors are shown as program ads, sized by level: the arm patch runs full width, banners are larger than supporters. A "This space available" ad lists the levels still open. In `assets/sponsor-wall.js`, the arm patch is limited to one. Sponsor ($350) and Supporter ($100) have no limit. Keep the `dugout_banner` key for Sponsor entries. Put logo files in `assets/sponsors/`.
+- **Opening day:** edit the time element in `#season-date` and the first date in `data/schedule.json`. The heading switches to the regular schedule after opening day in Denver.
 - **Photos:** put images in `assets/photos/` and list them in `data/photos.json` as `{ "src": "assets/photos/file.jpg", "alt": "What the photo shows", "caption": "Optional" }`. The "On the field" section on the home and sponsor pages stays hidden until the list has a photo. Real team photos beat graphics, and shots of the patch and banner at games sell sponsorships.
 
 ## Preview locally
@@ -35,9 +35,9 @@ Push to `main`. GitHub Pages serves the repo root (Settings > Pages > Deploy fro
 
 ## Sponsor page
 - `sponsor/index.html` is the shareable page at denverbisonbaseball.com/sponsor. Send this link to businesses.
-- The arm patch deadline is in the "How it works" card on the sponsor page.
+- The arm patch deadline is in the arm patch row on the sponsor page.
 - When a sponsor signs, add them to `data/sponsors.json`. The wall on both the home page and the sponsor page fills in automatically.
-- **Sign-up form:** the "Claim your spot" form opens an email to Randy with the answers filled in. Nothing to set up.
+- **Sign-up form:** the sponsor inquiry form opens an email to Randy with the answers filled in. Nothing to set up.
 - **Payment link:** in `sponsor/index.html`, search for `PAYMENT-LINK`, paste your Venmo, PayPal or Stripe link, and delete the word `hidden` on that line.
 - **Testimonial:** search for `TESTIMONIAL` in `sponsor/index.html`, fill in the quote and name, and delete the word `hidden`.
 - **Season recap:** every level promises an end-of-season recap. Through the season, save photos of each sponsor's patch or banner at games and note the reach of each post that tags them (Instagram Insights on each post).
