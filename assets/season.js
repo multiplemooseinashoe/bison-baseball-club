@@ -13,31 +13,21 @@
     return node;
   }
 
-  // Score card: number, name, position, then blank innings to score by hand.
-  // "*" marks players whose role is "New for 2027", "Mgr." marks the manager.
-  // An optional "position" (e.g. "SS") fills the Pos. column.
+  // Score card: number and name, then "*" for new players and ", Mgr." for the manager.
+  // An optional "position" (e.g. "SS") shows after the name.
   const roll = document.getElementById('roster-list');
-  const blanks = (n, className) => {
-    const span = element('span', '', className);
-    span.setAttribute('aria-hidden', 'true');
-    for (let i = 0; i < n; i++) span.append(document.createElement('i'));
-    return span;
-  };
   load('roster.json').then(players => {
     if (!players.length) throw new Error('Empty roster');
     roll.replaceChildren(...players.map(player => {
-      const row = element('div', '', 'sc-row');
-      row.setAttribute('role', 'row');
-      const name = element('span', player.name, 'sc-name');
+      const row = document.createElement('li');
+      const name = element('span', player.name, 'player');
       if (player.role === 'New for 2027') name.append(element('sup', '*', 'mark'));
       if (player.role === 'Manager') name.append(element('span', ', Mgr.', 'mark'));
-      const no = element('span', player.number || '–', 'sc-no');
-      const pos = element('span', player.position || '', 'sc-pos');
-      for (const cell of [no, name, pos]) cell.setAttribute('role', 'cell');
-      row.append(no, name, pos, blanks(9, 'sc-inn'), blanks(2, 'sc-tot'));
+      row.append(element('span', player.number || '–', 'jersey-no'), name);
+      if (player.position) row.append(element('span', player.position, 'pos'));
       return row;
     }));
-  }).catch(() => roll.replaceChildren(element('div', 'Roster coming soon.', 'sc-row')));
+  }).catch(() => roll.replaceChildren(element('li', 'Roster coming soon.')));
 
   const date = document.querySelector('#season-date time');
   const today = new Intl.DateTimeFormat('sv-SE', {

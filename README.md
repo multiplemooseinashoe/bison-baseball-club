@@ -9,7 +9,7 @@ Plain HTML and CSS. No build step, no server, no cost. Hosted on GitHub Pages.
 - `design-archive/` - saved design work (dugout banner, Instagram posts, logo and mascot vectors). Not linked from the site. See its README.
 
 ## Common edits
-- **Roster:** edit `data/roster.json`. One line per player. Leave `"number": ""` to show a dash. The score card puts a `*` after players whose role is "New for 2027" and "Mgr." after the manager. Add `"position": "SS"` to a player to show a position column.
+- **Roster:** edit `data/roster.json`. One line per player. Leave `"number": ""` to show a dash. The score card lists number and name in two columns, with a `*` after players whose role is "New for 2027" and ", Mgr." after the manager. Add `"position": "SS"` to a player to show it after the name.
 - **Schedule:** edit `data/schedule.json`. One line per game. Leave any value as `""` to show a dash. Rows with no details stay hidden. The opening date stands alone until more information is available.
 - **From your phone:** open the file on github.com, tap the pencil, edit, and commit. Pages republishes in about a minute.
 - Keep the commas and quotes intact. If a file breaks, the opening date and GameChanger link remain available.
