@@ -5,8 +5,8 @@
 // Only "name" is required. "instagram" adds website and @handle links under the ad.
 // "logo_bg" puts a colored tile behind a logo that is white on transparent.
 // Ads are sized by level: the arm patch runs full width, banners half, supporters small.
-// "spots" is how many of each level we sell. While any are left, a "This space available" ad
-// lists what is still open. Change the numbers here if that changes.
+// "spots" is how many of each level we sell (null means no limit). The "This space available" ad
+// lists every level that still has room. Change the numbers here if that changes.
 (() => {
   const wall = document.getElementById("sponsor-wall");
   if (!wall) return;
@@ -15,7 +15,7 @@
   const sponsorLink = wall.dataset.sponsorLink || "";
   const levels = [
     { key: "arm_patch", tier: "Arm patch sponsor", size: "patch", name: "Arm patch", price: "$1,000", spots: 1 },
-    { key: "dugout_banner", tier: "Dugout banner sponsor", size: "banner", name: "Dugout banner", price: "$350", spots: 2 },
+    { key: "dugout_banner", tier: "Sponsor", size: "banner", name: "Sponsor", price: "$350", spots: null },
     { key: "supporter", tier: "Supporter", size: "supporter", name: "Supporter", price: "$100", spots: null }
   ];
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
