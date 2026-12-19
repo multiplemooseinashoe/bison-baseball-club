@@ -372,7 +372,7 @@ h3 {
 .photos .wrap { border-top: 2px solid var(--charcoal); padding-top: 42px; }
 .photo-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 22px; }
 .photo-grid figure { margin: 0; }
-.photo-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0; box-shadow: none; background: #fff; padding: 8px; border: 1px solid #1f282f40; }
+.photo-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0; box-shadow: none; background: var(--cream); padding: 8px; border: 1px solid #1f282f40; }
 .photo-grid figcaption { margin-top: 8px; font-size: 15px; font-style: italic; font-weight: 600; letter-spacing: 0; text-transform: none; color: #46505a; }
 
 /* Sponsors, set as program ads */
@@ -381,7 +381,7 @@ h3 {
 .partners-head { margin-bottom: 22px; }
 .partners-head h2 { margin: 0; }
 .ads { display: flex; flex-wrap: wrap; gap: 16px; }
-.ad { display: flex; flex-direction: column; border: 4px double var(--charcoal); background: #FBF8F1; padding: 16px 16px 14px; text-align: center; }
+.ad { display: flex; flex-direction: column; border: 4px double var(--charcoal); background: var(--cream); padding: 16px 16px 14px; text-align: center; }
 .ad-patch { flex: 1 1 100%; }
 .ad-banner { flex: 2 1 340px; }
 .ad-house { flex: 2 1 320px; }
@@ -448,7 +448,7 @@ h3 {
 .funding .steps { margin: 0; padding-left: 1.6em; }
 .funding .steps li { padding: 7px 0; border-bottom: 1px solid #1f282f26; }
 .funding .steps li::marker { font-family: var(--block); color: var(--navy); }
-.recap { border: 4px double var(--charcoal); padding: 22px; background: #FBF8F1; }
+.recap { border: 4px double var(--charcoal); padding: 22px; background: var(--cream); }
 .recap p { margin: 0; }
 .funding .band-slate { padding-inline: 0; }
 .funding .card { border-radius: 0; box-shadow: none; }
@@ -464,7 +464,7 @@ h3 {
 /* Media kit page */
 .media .logo-grid { margin: 24px 0; gap: 20px; }
 .media .logo-tile { border-radius: 0; box-shadow: none; border: 4px double var(--charcoal); }
-.media .logo-tile figcaption { border-top: 1px solid #1f282f40; background: #FBF8F1; }
+.media .logo-tile figcaption { border-top: 1px solid #1f282f40; background: var(--cream); }
 .media .logo-tile .dl a { color: var(--navy); border-color: var(--navy); border-radius: 0; }
 .media .logo-tile .dl a:hover { background: var(--navy); color: var(--cream); }
 .media .facts { border-top: 4px double var(--charcoal); }
@@ -511,3 +511,30 @@ h3 {
   .who-cols { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .funding .signup-form { padding: 20px 16px; }
 }
+
+/* Cream pages: cover, page intros, sign-up and the house ad sit on cream like printed paper.
+   The masthead stays charcoal as the program's top band. */
+.program main > .cover, .funding .sponsor-intro { background: var(--cream); color: var(--charcoal); }
+.program main { background: var(--cream); }
+.program main > .cover { width: 100%; padding-inline: max(5.5%, calc((100% - 1080px) / 2)); color-scheme: light; }
+.cover-frame { border-color: var(--charcoal); }
+.cover-line { color: var(--navy); border-color: #1f282f40; }
+.cover .formerly { color: var(--navy); }
+.cover .wordmark text { fill: var(--charcoal); stroke: var(--copper); }
+.cover h1 { color: var(--charcoal); }
+.btn-line { border-color: currentColor; }
+.cover .btn-line, .sponsor-intro .btn-line { color: var(--charcoal); border-color: var(--charcoal); }
+.funding main { background: var(--cream); }
+.funding .sponsor-intro { width: 100%; padding-inline: max(5.5%, calc((100% - 1080px) / 2)); }
+.sponsor-intro .kicker { color: var(--navy); }
+.sponsor-intro .page-title { color: var(--charcoal); }
+.signup .wrap { border-top: 2px solid var(--charcoal); padding-top: clamp(30px, 4vw, 48px); }
+.signup .signup-form { border: 4px double var(--charcoal); }
+.signup .sub { color: #46505a; }
+.ad-house { background: var(--cream); color: var(--charcoal); border-color: var(--copper); }
+.ad-house .ad-body { color: var(--charcoal); }
+.ad-house .ad-tier { color: var(--navy); border-color: #1f282f40; }
+.ad-rates em { color: var(--navy); }
+.ad-rates .dots { border-bottom-color: #1f282f55; }
+.paper .ad-cta, .ad-cta { color: var(--charcoal); }
+.lost-patch + h1 { color: var(--charcoal); }
