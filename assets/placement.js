@@ -17,7 +17,7 @@
   const business = form.elements.business;
   let logo;
   let view;
-  const tierNames = { banner: "dugout banner", patch: "arm patch", supporter: "supporter" };
+  const tierNames = { banner: "Sponsor", patch: "arm patch", supporter: "supporter" };
   const radioFor = key => [...form.elements.level].find(el => el.value.endsWith(tierNames[key]));
 
   function draw() {

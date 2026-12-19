@@ -5,8 +5,7 @@
 // Only "name" is required. "instagram" adds website and @handle links under the ad.
 // "logo_bg" puts a colored tile behind a logo that is white on transparent.
 // Ads are sized by level: the arm patch runs full width, banners half, supporters small.
-// "spots" is how many of each level we sell. While any are left, a "This space available" ad
-// lists what is still open. Change the numbers here if that changes.
+// A null spots value keeps Sponsor and Supporter open regardless of the number of listings.
 (() => {
   const wall = document.getElementById("sponsor-wall");
   if (!wall) return;
@@ -15,7 +14,7 @@
   const sponsorLink = wall.dataset.sponsorLink || "";
   const levels = [
     { key: "arm_patch", tier: "Arm patch sponsor", size: "patch", name: "Arm patch", price: "$1,000", spots: 1 },
-    { key: "dugout_banner", tier: "Dugout banner sponsor", size: "banner", name: "Dugout banner", price: "$350", spots: 2 },
+    { key: "dugout_banner", tier: "Sponsor", size: "banner", name: "Sponsor", price: "$350", spots: null },
     { key: "supporter", tier: "Supporter", size: "supporter", name: "Supporter", price: "$100", spots: null }
   ];
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
@@ -36,7 +35,7 @@
   };
 
   const houseAd = open => {
-    const list = open.map(l => `<li><span>${l.name}${l.left ? ` <em>(${l.left} left)</em>` : ""}</span><span class="dots" aria-hidden="true"></span><span>${l.price}</span></li>`).join("");
+    const list = open.map(l => `<li><span>${l.name}</span><span class="dots" aria-hidden="true"></span><span>${l.price}</span></li>`).join("");
     const cta = sponsorLink ? `<a class="ad-cta" href="${esc(sponsorLink)}">Sponsor the Bison</a>` : `<a class="ad-cta" href="#signup">Claim a spot</a>`;
     return `<article class="ad ad-house"><div class="ad-body"><span class="ad-tier">This space available</span><span class="ad-name">Your business here</span><ul class="ad-rates">${list}</ul>${cta}</div></article>`;
   };
@@ -45,8 +44,7 @@
     const open = [];
     const ads = levels.flatMap(level => {
       const list = (Array.isArray(data[level.key]) ? data[level.key] : []).filter(sp => sp && sp.name);
-      if (level.spots === null) open.push({ ...level, left: 0 });
-      else if (list.length < level.spots) open.push({ ...level, left: level.spots > 1 ? level.spots - list.length : 0 });
+      if (level.spots === null || list.length < level.spots) open.push(level);
       return list.map(ad(level));
     });
     rows.innerHTML = ads.join("") + houseAd(open);
