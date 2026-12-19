@@ -13,27 +13,45 @@
     return node;
   }
 
-  // Score card: number, name, then "*" for new players and "Mgr." for the manager.
-  // An optional "position" (e.g. "SS") shows in its own column.
+  // Score card: number, name, position, then blank innings to score by hand.
+  // "*" marks players whose role is "New for 2027", "Mgr." marks the manager.
+  // An optional "position" (e.g. "SS") fills the Pos. column.
   const roll = document.getElementById('roster-list');
+  const blanks = (n, className) => {
+    const span = element('span', '', className);
+    span.setAttribute('aria-hidden', 'true');
+    for (let i = 0; i < n; i++) span.append(document.createElement('i'));
+    return span;
+  };
   load('roster.json').then(players => {
     if (!players.length) throw new Error('Empty roster');
     roll.replaceChildren(...players.map(player => {
-      const row = document.createElement('li');
-      const name = element('span', player.name, 'player');
+      const row = element('div', '', 'sc-row');
+      row.setAttribute('role', 'row');
+      const name = element('span', player.name, 'sc-name');
       if (player.role === 'New for 2027') name.append(element('sup', '*', 'mark'));
       if (player.role === 'Manager') name.append(element('span', ', Mgr.', 'mark'));
-      row.append(element('span', player.number || '–', 'jersey-no'), name);
-      if (player.position) row.append(element('span', player.position, 'pos'));
+      const no = element('span', player.number || '–', 'sc-no');
+      const pos = element('span', player.position || '', 'sc-pos');
+      for (const cell of [no, name, pos]) cell.setAttribute('role', 'cell');
+      row.append(no, name, pos, blanks(9, 'sc-inn'), blanks(2, 'sc-tot'));
       return row;
     }));
-  }).catch(() => roll.replaceChildren(element('li', 'Roster coming soon.')));
+  }).catch(() => roll.replaceChildren(element('div', 'Roster coming soon.', 'sc-row')));
 
   const date = document.querySelector('#season-date time');
   const today = new Intl.DateTimeFormat('sv-SE', {
     timeZone: 'America/Denver', year: 'numeric', month: '2-digit', day: '2-digit'
   }).format(new Date());
   const note = document.getElementById('schedule-note');
+  // Days to first pitch, counted in Denver. Shown on the ticket stub until opening day.
+  const days = Math.round((Date.parse(date.dateTime) - Date.parse(today)) / 864e5);
+  if (days > 0) {
+    document.getElementById('stub-days').innerHTML = `<b>${days}</b> day${days === 1 ? '' : 's'}`;
+    const out = document.getElementById('days-out');
+    out.textContent = days === 1 ? 'First pitch is tomorrow.' : `First pitch in ${days} days.`;
+    out.hidden = false;
+  }
   if (today === date.dateTime) document.getElementById('season-title').textContent = 'Opening day today';
   if (today > date.dateTime) {
     document.getElementById('season-title').textContent = 'In season';

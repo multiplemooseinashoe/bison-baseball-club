@@ -83,25 +83,22 @@
   <div class="stripes" aria-hidden="true"></div>
 
   <section class="band paper" id="levels">
-    <div class="wrap">
-      <p class="kicker">Rates</p>
+    <div class="wrap rate-card">
+      <p class="kicker">Advertising rates</p>
       <h2>2027 sponsorships</h2>
       <div class="tiers">
         <article class="tier">
-          <p class="price">$1,000</p>
-          <h3>Sewn-on arm patch</h3>
+          <div class="tier-line"><h3>Sewn-on arm patch</h3><span class="dots" aria-hidden="true"></span><p class="price">$1,000</p></div>
           <p>Your logo on our jerseys all season. Seen at every game and in every team photo. Production and sewing included. Plus a framed team photo.</p>
           <a class="btn btn-ink tier-btn" href="#signup" data-level="$1,000 arm patch">Choose<span class="visually-hidden"> arm patch</span></a>
         </article>
         <article class="tier">
-          <p class="price">$350</p>
-          <h3>Sponsor</h3>
+          <div class="tier-line"><h3>Sponsor</h3><span class="dots" aria-hidden="true"></span><p class="price">$350</p></div>
           <p>Large logo on the 3x6 dugout banner alongside other sponsors at all 16 games. Plus a framed team photo and shout-outs on pre-game lineup announcements.</p>
           <a class="btn btn-ink tier-btn" href="#signup" data-level="$350 Sponsor">Choose<span class="visually-hidden"> Sponsor</span></a>
         </article>
         <article class="tier">
-          <p class="price">$100</p>
-          <h3>Supporter</h3>
+          <div class="tier-line"><h3>Supporter</h3><span class="dots" aria-hidden="true"></span><p class="price">$100</p></div>
           <p>Small logo or name on the dugout banner supporter line at all 16 games.</p>
           <a class="btn btn-ink tier-btn" href="#signup" data-level="$100 supporter">Choose<span class="visually-hidden"> supporter</span></a>
         </article>
@@ -173,11 +170,13 @@
     </div>
   </section>
 
-  <section class="band stock-tan signup" id="signup">
+  <section class="band signup" id="signup">
     <div class="wrap">
-      <h2 class="center">Claim your spot</h2>
-      <p class="sub center">This opens an email to Randy with your answers filled in. Attach your logo if you have one, then send.</p>
-      <form class="card signup-form" id="signup-form" action="mailto:randy@denverbisonbaseball.com" method="post" enctype="text/plain">
+      <header class="section-head">
+        <h2>Claim your spot</h2>
+        <p class="sub">This opens an email to Randy with your answers filled in. Attach your logo if you have one, then send.</p>
+      </header>
+      <form class="signup-form" id="signup-form" action="mailto:randy@denverbisonbaseball.com" method="post" enctype="text/plain">
         <fieldset class="levels">
           <legend class="label">Level</legend>
           <label><input type="radio" name="level" value="$1,000 arm patch" required> <span>$1,000 arm patch</span></label>
@@ -203,12 +202,13 @@
     </div>
   </section>
 
-  <section class="band stock-tan partners">
+  <section class="ad-pages">
     <div class="wrap">
-      <div class="partners-head">
+      <header class="section-head">
         <p class="kicker">With thanks to</p>
         <h2>Our sponsors</h2>
-      </div>
+        <p class="patronize">Patronize the businesses that back the Bison.</p>
+      </header>
       <div class="backers" id="sponsor-wall" data-src="/data/sponsors.json">
         <div id="sponsor-wall-rows" class="ads">
           <article class="ad ad-banner"><a class="ad-body" href="https://www.stoneysuptown.com/" rel="noopener"><span class="ad-tier">Sponsor</span><span class="ad-logo"><img src="/assets/sponsors/stoneys-logo.png" alt="Stoney's Uptown logo" loading="lazy"></span><span class="ad-name">Stoney's Uptown</span><span class="ad-cat">Uptown, near City Park</span></a><span class="ad-links"><a href="https://www.stoneysuptown.com/" rel="noopener">stoneysuptown.com</a><a href="https://www.instagram.com/stoneysuptown/" rel="noopener">@stoneysuptown</a></span></article>
