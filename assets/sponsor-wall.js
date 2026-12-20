@@ -1,9 +1,10 @@
 // Sponsor wall. Sponsors live in data/sponsors.json, one list per level.
 // Each sponsor: { "name": "Business Name", "logo": "assets/sponsors/file.png", "url": "https://...",
 //                 "category": "Bar and grill, Highlands", "blurb": "One short line about the business.",
-//                 "instagram": "handle", "logo_bg": "#2251b8" }
+//                 "instagram": "handle", "logo_bg": "#2251b8", "logo_large": true }
 // Only "name" is required. "instagram" adds website and @handle links under the card.
-// "logo_bg" puts a colored tile behind a logo that is white on transparent. Empty spots fill in as "Open" up to the counts below.
+// "logo_bg" puts a colored tile behind a logo that is white on transparent.
+// "logo_large" shows a supporter logo bigger, for round crests that are hard to read small. Empty spots fill in as "Open" up to the counts below.
 (() => {
   const wall = document.getElementById("sponsor-wall");
   if (!wall) return;
@@ -22,7 +23,7 @@
 
   const filled = l => sp => {
     const bg = safeColor(sp.logo_bg);
-    const logo = sp.logo ? `<img src="${esc(new URL(sp.logo, new URL("../", src)).href)}" alt="${esc(sp.name)} logo" loading="lazy"${bg ? ` class="slot-logo-bg" style="background:${bg}"` : ""}>` : `<span class="slot-name">${esc(sp.name)}</span>`;
+    const logo = sp.logo ? `<img src="${esc(new URL(sp.logo, new URL("../", src)).href)}" alt="${esc(sp.name)} logo" loading="lazy"${bg ? ` class="slot-logo-bg" style="background:${bg}"` : sp.logo_large ? ` class="slot-logo-lg"` : ""}>` : `<span class="slot-name">${esc(sp.name)}</span>`;
     const meta = sp.category ? `<span class="slot-cat">${esc(sp.category)}</span>` : "";
     const blurb = sp.blurb ? `<span class="slot-blurb">${esc(sp.blurb)}</span>` : "";
     const inner = `<span class="slot-top">${l.label}</span><span class="slot-mid">${logo}</span>${meta}${blurb}`;
