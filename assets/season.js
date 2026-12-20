@@ -13,8 +13,8 @@
     return node;
   }
 
-  // Score card: number, name, then "*" for new players and "Mgr." for the manager.
-  // An optional "position" (e.g. "SS") shows in its own column.
+  // Lineup card: number and name, then "*" for new players and ", Mgr." for the manager.
+  // An optional "position" (e.g. "SS") shows after the name.
   const roll = document.getElementById('roster-list');
   load('roster.json').then(players => {
     if (!players.length) throw new Error('Empty roster');
@@ -34,6 +34,14 @@
     timeZone: 'America/Denver', year: 'numeric', month: '2-digit', day: '2-digit'
   }).format(new Date());
   const note = document.getElementById('schedule-note');
+  // Days to first pitch, counted in Denver. Shown on the ticket stub until opening day.
+  const days = Math.round((Date.parse(date.dateTime) - Date.parse(today)) / 864e5);
+  if (days > 0) {
+    document.getElementById('stub-days').innerHTML = `<b>${days}</b> day${days === 1 ? '' : 's'}`;
+    const out = document.getElementById('days-out');
+    out.textContent = days === 1 ? 'First pitch is tomorrow.' : `First pitch in ${days} days.`;
+    out.hidden = false;
+  }
   if (today === date.dateTime) document.getElementById('season-title').textContent = 'Opening day today';
   if (today > date.dateTime) {
     document.getElementById('season-title').textContent = 'In season';
