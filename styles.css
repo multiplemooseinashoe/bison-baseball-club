@@ -314,15 +314,16 @@ h3 {
 .partners-foot a { font-style: normal; font-weight: 800; color: var(--charcoal); }
 
 /* ---------- Back cover: slate ---------- */
-.back-cover { background: var(--slate); color: var(--cream); border-top: 3px solid var(--copper); color-scheme: dark; }
+/* ---------- Back cover: the same dark bar and colors as the masthead ---------- */
+.back-cover { background: var(--charcoal); color: var(--cream); border-top: 4px solid var(--copper); color-scheme: dark; }
 .colophon { display: flex; align-items: center; gap: 22px; padding: 30px 0 34px; font-size: 15px; overflow-wrap: anywhere; }
 .colophon img { width: 92px; flex: none; }
-.colophon strong { font-size: 13px; font-weight: 800; font-stretch: 87.5%; letter-spacing: .16em; text-transform: uppercase; color: var(--tan); }
+.colophon strong { font-size: 15px; font-weight: 800; font-stretch: 87.5%; letter-spacing: .16em; text-transform: uppercase; color: var(--cream); }
 .colophon a { color: var(--cream); }
-.colophon > div a { display: inline-block; padding: 3px 0; }
+.colophon > div a { display: inline-block; padding: 3px 0; opacity: .85; }
 .colophon nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 4px 22px; }
-.colophon nav a { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; padding: 8px 0; }
-.colophon nav a:hover { text-decoration: underline; text-decoration-color: var(--copper); }
+.colophon nav a { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; padding: 8px 0; opacity: .85; }
+.colophon a:hover, .colophon a:focus-visible { opacity: 1; color: var(--copper); }
 
 /* ==========================================================================
    Sponsor page and media kit
