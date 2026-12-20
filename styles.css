@@ -421,6 +421,8 @@ h3 {
 .photo-grid figure { margin: 0; }
 .photo-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; box-shadow: 6px 6px 0 var(--copper); }
 .photo-grid figcaption { margin-top: 10px; font-size: 13px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--tan); }
+.slot-fullname { font-size: 16px; font-weight: 800; letter-spacing: .02em; color: var(--charcoal); margin-top: 8px; line-height: 1.25; }
+.slots-sm .slot-fullname { font-size: 14px; }
 .slot-cat { font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--copper); margin-top: 8px; }
 .slot-blurb { font-size: 14px; margin-top: 4px; }
 .slots-sm .slot-blurb { display: none; }
