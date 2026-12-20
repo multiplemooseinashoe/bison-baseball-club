@@ -546,3 +546,47 @@ h3 {
   .schedule td::before { content: attr(data-l); flex: 0 0 6.5em; font: 800 12px/1.8 var(--head); letter-spacing: .14em; text-transform: uppercase; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ==========================================================================
+   Elements page (admin reference at /elements/). Only layout for the specimens.
+   ========================================================================== */
+.el-intro { grid-template-columns: 1fr; }
+.el-intro code, .elements code { font-size: .9em; }
+.elements h3 { margin: 36px 0 14px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+.elements .section-head + .el-note + h3, .elements .section-head + h3 { margin-top: 0; }
+.el-note { font-style: italic; color: var(--fine); }
+.el-colors li { display: flex; flex-direction: column; }
+.el-colors small { padding-left: 52px; margin-top: -6px; font-size: 13px; font-style: italic; color: var(--fine); }
+.el-specs { margin: 0; display: grid; gap: 0; }
+.el-specs > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 4%; align-items: center; padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.el-specs dt { font-weight: 800; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+.el-specs dt small { display: block; margin-top: 4px; font-weight: 400; font-style: italic; letter-spacing: 0; text-transform: none; color: var(--fine); }
+.el-specs dd { margin: 0; }
+.el-specs dd p { margin: 0; }
+.h2-sample { margin: 0; font: 400 clamp(28px, 3.6vw, 46px)/1.05 var(--block); letter-spacing: .1em; text-transform: uppercase; }
+.rate-card .h2-sample { margin-bottom: 20px; }
+.el-left { text-align: left; margin: 0; }
+.el-left .h2-sample::after {
+  content: "\25C6"; display: flex; align-items: center; justify-content: center; gap: 14px; width: 260px; margin-top: 14px;
+  font-size: 9px; color: var(--copper);
+  background: linear-gradient(var(--copper), var(--copper)) left 50% / calc(50% - 16px) 1px no-repeat,
+              linear-gradient(var(--copper), var(--copper)) right 50% / calc(50% - 16px) 1px no-repeat;
+}
+.el-wordmark { width: min(360px, 100%); margin: 0; }
+.el-caption { margin-top: 10px !important; padding-top: 8px; border-top: 1px solid var(--rule); font-style: italic; font-size: 15px; color: var(--fine); max-width: 420px; }
+.el-numbers { display: flex; align-items: baseline; gap: 26px; }
+.el-numbers .jersey-no { font-size: 32px; }
+.el-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
+.el-rules { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px 24px; align-items: center; }
+.el-rules small { font-style: italic; color: var(--fine); }
+.el-rules hr { width: 100%; margin: 0; border: 0; }
+.el-double { border-top: 3px double var(--charcoal) !important; }
+.el-thin { border-top: 1px solid var(--rule) !important; }
+.el-dotted { border-top: 2px dotted var(--rule) !important; }
+.el-narrow { max-width: 620px; }
+.el-ticket-h { margin: 14px 0 2px; font-weight: 800; font-stretch: 87.5%; font-size: 17px; letter-spacing: .3em; text-transform: uppercase; color: var(--copper-ink); }
+.el-h3 { margin: 0 0 8px; font-weight: 800; font-stretch: 75%; font-size: 20px; letter-spacing: .08em; text-transform: uppercase; }
+.tier-line .el-h3 { margin: 0; }
+@media (max-width: 720px) {
+  .el-specs > div, .el-rules { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+}
