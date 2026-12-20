@@ -13,7 +13,7 @@
     return node;
   }
 
-  // Score card: number and name, then "*" for new players and ", Mgr." for the manager.
+  // Lineup card: number and name, then "*" for new players and ", Mgr." for the manager.
   // An optional "position" (e.g. "SS") shows after the name.
   const roll = document.getElementById('roster-list');
   load('roster.json').then(players => {

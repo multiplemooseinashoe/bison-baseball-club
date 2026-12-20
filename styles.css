@@ -219,7 +219,7 @@ h3 {
 .schedule td { padding: 11px 12px; border-bottom: 1px solid var(--rule); }
 .schedule td:first-child { font-family: var(--block); }
 
-/* ---------- Score card: the manager's note beside a printed roster card ---------- */
+/* ---------- Lineup card: the manager's note beside a printed roster card ---------- */
 .roster-spread { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 6%; align-items: start; }
 .dugout-note { padding-top: 6px; }
 .dugout-note .lead { font-size: clamp(24px, 2.4vw, 30px); margin-bottom: 14px; }
