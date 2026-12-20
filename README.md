@@ -44,6 +44,9 @@ Push to `main`. GitHub Pages serves the repo root (Settings > Pages > Deploy fro
 - **Season recap:** every level promises an end-of-season recap. Through the season, save photos of each sponsor's patch or banner at games and note the reach of each post that tags them (Instagram Insights on each post).
 - `sponsor/sheet.html` is the printable one-pager. `assets/bison-sponsor-sheet.pdf` is the PDF version. To regenerate the PDF, open sheet.html in Chrome, print, and save as PDF with margins set to None and background graphics on.
 
+## Elements page
+- `elements/index.html` (denverbisonbaseball.com/elements) shows every color, type style and building block on one page, for admins. It is not linked, not in the sitemap and marked noindex. It uses the live `styles.css`, so it stays current.
+
 ## Media kit
 - `media/index.html` is the press page at denverbisonbaseball.com/media. Send this link to reporters, leagues and partners.
 - `assets/media-kit/` holds the downloads: `bison-media-kit.zip` (everything), the one-page overview PDF, the brand guidelines PDF, and three logo versions used on the page.
