@@ -1,9 +1,11 @@
 {
   "arm_patch": [],
   "dugout_banner": [
-    { "name": "Stoney's Uptown", "logo": "assets/sponsors/stoneys-logo.png", "url": "https://www.stoneysuptown.com/", "instagram": "stoneysuptown", "category": "Uptown, near City Park" }
+    { "name": "Stoney's Uptown", "logo": "assets/sponsors/stoneys-logo.png", "url": "https://www.stoneysuptown.com/", "instagram": "stoneysuptown", "category": "Uptown, near City Park" },
+    { "name": "Ridg-U-Rak", "logo": "assets/sponsors/ridg-u-rak-logo.png", "show_name": false, "url": "https://www.ridgurak.com/", "category": "Barbara & David Minich" }
   ],
   "supporter": [
-    { "name": "Cafe Tres", "logo": "assets/sponsors/cafe-tres-logo-blue.png", "logo_bg": "#2251b8", "url": "https://cafetresdnvr.com", "instagram": "cafetresdnvr", "category": "2960 Champa St, Curtis Park" }
+    { "name": "Cafe Tres", "logo": "assets/sponsors/cafe-tres-logo-blue.png", "logo_bg": "#2251b8", "url": "https://cafetresdnvr.com", "instagram": "cafetresdnvr", "category": "2960 Champa St, Curtis Park" },
+    { "name": "Lynn Wallock", "logo": "assets/sponsors/lynn-wallock-emblem.png", "logo_large": true, "category": "Honorary member" }
   ]
 }
