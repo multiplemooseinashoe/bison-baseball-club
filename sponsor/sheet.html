@@ -9,74 +9,89 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Graduate&family=Open+Sans:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
 <style>
+  /* Printable one-pager in the season program look: faded paper, charcoal bars, Graduate heads, a rate card with leaders. */
   @page { size: letter; margin: 0; }
-  :root { --charcoal:#1F282F; --cream:#F5F1E8; --copper:#C86A2C; --tan:#F4D8B3; }
+  :root {
+    --charcoal:#1F282F; --cream:#F5F1E8; --copper:#C86A2C; --copper-ink:#974916; --slate:#4D596F; --navy:#36475F;
+    --paper:#E3DBCA; --paper-light:#EAE3D6; --paper-tan:#D7C3A5; --fine:#434D57;
+  }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
-  body { font-family: "Open Sans", sans-serif; background: #888; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .sheet {
-    width: 8.5in; height: 11in; margin: 0 auto; background: var(--charcoal); color: var(--cream);
-    display: flex; flex-direction: column; overflow: hidden;
-  }
-  .stripes { height: .3in; flex: none; background: linear-gradient(var(--copper) 0 .1in, var(--cream) .1in .15in, var(--copper) .15in .25in, transparent .25in); }
-  .stripes.bottom { transform: scaleY(-1); }
-  .inner { flex: 1; padding: .35in .6in .3in; display: flex; flex-direction: column; align-items: center; text-align: center; }
-  .patch { width: 1.95in; }
-  h1 { margin: .12in 0 0; font-weight: 800; font-stretch: 87.5%; font-size: 44pt; line-height: 1; letter-spacing: .03em; text-transform: uppercase; }
-  .sub { margin: .1in 0 0; color: var(--copper); font-weight: 800; letter-spacing: .3em; text-transform: uppercase; font-size: 12pt; }
-  .meta { margin: .06in 0 0; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; font-size: 9pt; }
-  .card {
-    margin-top: .18in; width: 100%; background: var(--cream); color: var(--charcoal);
-    border-radius: .14in; box-shadow: .1in .1in 0 var(--copper); padding: .16in .4in;
-  }
-  .tier { padding: .05in 0; }
-  .tier + .tier { border-top: 2px solid var(--copper); }
-  .price { font-weight: 800; font-size: 29pt; line-height: 1; color: var(--copper); }
-  .name { font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 13pt; margin-top: .04in; }
-  .desc { font-size: 11pt; margin-top: .02in; }
-  .perk { font-size: 10pt; font-weight: 700; color: var(--copper); margin-top: .03in; }
-  .includes { margin: .16in 0 0; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 10pt; line-height: 1.6; }
-  .flex { margin: .04in 0 0; font-size: 10.5pt; color: rgba(245,241,232,.8); }
-  .contact { margin-top: auto; width: 100%; display: flex; align-items: center; gap: .3in; text-align: left; border-top: 1px solid var(--copper); padding-top: .22in; }
-  .qr { width: 1.35in; height: 1.35in; flex: none; border-radius: .06in; }
-  .cta { color: var(--copper); font-weight: 800; letter-spacing: .2em; text-transform: uppercase; font-size: 12pt; }
-  .line { font-size: 12pt; font-weight: 700; margin-top: .05in; }
-  .small { font-size: 9.5pt; color: rgba(245,241,232,.75); margin-top: .05in; }
+  body { font-family: "Open Sans", sans-serif; background: #888; color: var(--charcoal); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet { width: 8.5in; height: 11in; margin: 0 auto; background: var(--paper); display: flex; flex-direction: column; overflow: hidden; }
+  .bar { flex: none; display: flex; align-items: center; justify-content: space-between; padding: .14in .55in; background: var(--charcoal); color: var(--cream); border-top: .06in solid var(--copper); }
+  .bar.bottom { border-top: .04in solid var(--copper); }
+  .club { display: flex; align-items: center; gap: .12in; font-weight: 800; font-stretch: 87.5%; letter-spacing: .16em; text-transform: uppercase; font-size: 11pt; }
+  .club img { width: .62in; }
+  .bar small { font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 8.5pt; opacity: .85; }
+  .stripes { height: .22in; flex: none; background: linear-gradient(var(--copper) 0 .05in, var(--paper-light) .05in .075in, var(--slate) .075in .145in, var(--paper-light) .145in .17in, var(--copper) .17in .22in); }
+  .inner { flex: 1; padding: .3in .55in .25in; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .patch { width: 1.7in; }
+  .kicker { margin: .06in 0 0; font-style: italic; font-weight: 600; font-size: 11pt; color: var(--navy); }
+  h1 { margin: .02in 0 0; font: 400 34pt/1.05 "Graduate", serif; letter-spacing: .1em; text-transform: uppercase; }
+  .rule { display: flex; align-items: center; gap: .12in; width: 2.6in; margin: .08in auto 0; color: var(--copper); font-size: 7pt; }
+  .rule::before, .rule::after { content: ""; flex: 1; height: 1px; background: var(--copper); }
+  .meta { margin: .08in 0 0; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 8.5pt; color: var(--navy); }
+  .card { margin-top: .2in; width: 100%; background: var(--paper-tan); border: 3px solid var(--charcoal); outline: 1px solid var(--charcoal); outline-offset: -.09in; padding: .2in .38in .16in; text-align: left; }
+  .card h2 { margin: 0 0 .08in; text-align: center; font: 400 15pt/1 "Graduate", serif; letter-spacing: .14em; text-transform: uppercase; }
+  .tier { padding: .1in 0; border-top: 1px solid #1f282f40; }
+  .line { display: flex; align-items: baseline; gap: .1in; }
+  .name { font-weight: 800; font-stretch: 75%; letter-spacing: .08em; text-transform: uppercase; font-size: 13.5pt; }
+  .dots { flex: 1; border-bottom: 2.5px dotted #1f282f80; transform: translateY(-.05in); }
+  .price { font: 400 24pt/1 "Graduate", serif; }
+  .desc { font-size: 10.5pt; margin-top: .03in; }
+  .perk { font-size: 10pt; font-style: italic; font-weight: 600; color: var(--copper-ink); margin-top: .02in; }
+  .includes { margin: .16in 0 0; font-size: 10.5pt; line-height: 1.5; max-width: 6.4in; }
+  .includes b { font-weight: 800; }
+  .flex { margin: .05in 0 0; font-size: 10pt; font-style: italic; color: var(--fine); }
+  .contact { margin-top: auto; width: 100%; display: flex; align-items: center; gap: .3in; text-align: left; border-top: 3px double var(--charcoal); padding-top: .2in; }
+  .qr { width: 1.3in; height: 1.3in; flex: none; border: 1px solid var(--charcoal); padding: .04in; background: var(--cream); }
+  .cta { font: 400 13pt/1 "Graduate", serif; letter-spacing: .14em; text-transform: uppercase; color: var(--copper-ink); }
+  .c-line { font-size: 11.5pt; font-weight: 700; margin-top: .05in; }
+  .small { font-size: 9.5pt; font-style: italic; color: var(--fine); margin-top: .05in; }
   @media screen { .sheet { margin: 20px auto; box-shadow: 0 4px 20px rgba(0,0,0,.4); } }
   @media print { body { background: none; } }
 </style>
 </head>
 <body>
 <div class="sheet">
+  <div class="bar">
+    <span class="club"><img src="/assets/bison-patch-sm.webp" alt=""><span>Bison Baseball Club</span></span>
+    <small>Denver NABA &middot; 25A &middot; Est. 2027</small>
+  </div>
   <div class="stripes"></div>
   <div class="inner">
     <img class="patch" src="/assets/bison-patch.webp" alt="Bison Baseball Club patch">
+    <p class="kicker">2027 season</p>
     <h1>Sponsor the Bison</h1>
-    <p class="sub">2027 Season</p>
-    <p class="meta">Bison Baseball Club &nbsp;·&nbsp; Denver, Colorado &nbsp;·&nbsp; Denver NABA 25A</p>
+    <div class="rule">&#9670;</div>
+    <p class="meta">Bison Baseball Club &nbsp;&middot;&nbsp; Denver, Colorado &nbsp;&middot;&nbsp; Denver NABA 25A</p>
 
     <div class="card">
-      <div class="tier"><div class="price">$1,000</div><div class="name">Sewn-on arm patch</div><div class="desc">Your logo on our jerseys all season, production and sewing included</div><div class="perk">Plus a framed team photo</div></div>
-      <div class="tier"><div class="price">$350</div><div class="name">Dugout banner</div><div class="desc">Large logo on the 3x6 dugout banner alongside other sponsors at all 16 games</div><div class="perk">Plus a framed team photo and shout-outs on pre-game lineup announcements</div></div>
-      <div class="tier"><div class="price">$100</div><div class="name">Supporter</div><div class="desc">Small logo or name on the dugout banner supporter line at all 16 games</div></div>
+      <h2>Advertising rates</h2>
+      <div class="tier"><div class="line"><span class="name">Sewn-on arm patch</span><span class="dots"></span><span class="price">$1,000</span></div><div class="desc">Your logo on our jerseys all season, production and sewing included</div><div class="perk">Plus a framed team photo</div></div>
+      <div class="tier"><div class="line"><span class="name">Sponsor</span><span class="dots"></span><span class="price">$350</span></div><div class="desc">Large logo on the 3x6 dugout banner alongside other sponsors at all 16 games</div><div class="perk">Plus a framed team photo and shout-outs on pre-game lineup announcements</div></div>
+      <div class="tier"><div class="line"><span class="name">Supporter</span><span class="dots"></span><span class="price">$100</span></div><div class="desc">Small logo or name on the dugout banner supporter line at all 16 games</div></div>
     </div>
 
-    <p class="includes">Every level includes social shout-outs, a website listing,<br>a listing in our Instagram bio, your name linked in every game,<br>an intro post just for you, an @ tag in the game summary<br>post after every game, and an end-of-season recap</p>
-    <p class="flex">Framed team photo with the $350 and $1,000 levels.</p>
-    <p class="flex">Have a different idea? We are flexible.</p>
+    <p class="includes"><b>Every level includes</b> social shout-outs, a website listing, a listing in our Instagram bio, your name linked in every game, an intro post just for you, an @ tag in the game summary post after every game, and an end-of-season recap.</p>
+    <p class="flex">Framed team photo with the $350 and $1,000 levels. Have a different idea? We are flexible.</p>
 
     <div class="contact">
       <img class="qr" src="/assets/sponsor-qr.svg" alt="QR code to denverbisonbaseball.com/sponsor">
       <div>
         <div class="cta">Get started</div>
-        <div class="line">denverbisonbaseball.com/sponsor</div>
-        <div class="line">randy@denverbisonbaseball.com</div>
-        <div class="line">Instagram @denverbisonbaseball</div>
+        <div class="c-line">denverbisonbaseball.com/sponsor</div>
+        <div class="c-line">randy@denverbisonbaseball.com</div>
+        <div class="c-line">Instagram @denverbisonbaseball</div>
         <div class="small">Randy Smith, Manager</div>
       </div>
     </div>
   </div>
-  <div class="stripes bottom"></div>
+  <div class="bar bottom">
+    <span class="club"><span>Patronize the businesses that back the Bison.</span></span>
+    <small>denverbisonbaseball.com</small>
+  </div>
 </div>
 </body>
 </html>

@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sponsor the Bison | Bison Baseball Club, Denver</title>
-<meta name="description" content="Sponsor Bison Baseball Club, an adult baseball team in Denver, Colorado. 2027 levels: $1,000 jersey arm patch, $350 dugout banner, $100 supporter. Every level includes social shout-outs and a website listing.">
+<meta name="description" content="Sponsor Bison Baseball Club, an adult baseball team in Denver, Colorado. 2027 levels: $1,000 jersey arm patch, $350 Sponsor, $100 supporter. Every level includes social shout-outs and a website listing.">
 <link rel="canonical" href="https://denverbisonbaseball.com/sponsor/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bison Baseball Club">
 <meta property="og:url" content="https://denverbisonbaseball.com/sponsor/">
 <meta property="og:title" content="Sponsor the Bison. 2027 season.">
-<meta property="og:description" content="Jersey arm patch, dugout banner or supporter line. Back a Denver team for all 16 games.">
+<meta property="og:description" content="Choose the arm patch, Sponsor or Supporter level. Back a Denver team for all 16 games.">
 <meta property="og:image" content="https://denverbisonbaseball.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,100 +21,117 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Open+Sans:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Open+Sans:ital,wdth,wght@0,75..100,400..800;1,75..100,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 </head>
-<body>
-
-<div class="stripes" aria-hidden="true"></div>
-
-<header class="site-header">
-  <a class="brand" href="/" aria-label="Bison Baseball Club home">
-    <img src="/assets/bison-patch-sm.webp" alt="" width="56" height="37">
-    <span>Bison Baseball Club</span>
-  </a>
-  <nav aria-label="Site">
-    <a href="/#about">About</a>
-    <a href="/#season">2027 Season</a>
-    <a href="/#roster">Roster</a>
-    <a href="/#look">The Look</a>
-    <a href="/sponsor/" aria-current="page">Sponsors</a>
-    <a href="/#follow">Follow</a>
-  </nav>
+<body class="funding">
+<header class="mast">
+  <div class="wrap">
+    <a href="/" class="town"><img src="/assets/bison-patch-sm.webp" alt="" width="56" height="37"><span>Bison Baseball Club</span></a>
+    <nav aria-label="Club">
+      <a href="/#season">Schedule</a>
+      <a href="/#roster">Roster</a>
+      <a href="#levels" aria-current="page">Sponsor us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
-
 <main>
-
-  <section class="hero band">
-    <img class="hero-patch sponsor-patch" src="/assets/bison-patch.webp" alt="Bison Baseball Club patch" width="900" height="589">
-    <p class="label">2027 Season</p>
-    <h1 class="page-title">Sponsor the Bison.</h1>
-    <p class="formerly">Put your business in front of Denver adult baseball for all 16 games of our first season as the Bison.</p>
-    <div class="actions">
-      <a class="btn btn-copper" href="#signup">Claim a spot</a>
-      <a class="btn btn-line" href="mailto:randy@denverbisonbaseball.com?subject=Bison%20sponsorship">Email Randy</a>
+  <section class="wrap sponsor-intro sponsor-cover">
+    <img src="/assets/bison-patch.webp" alt="Bison Baseball Club patch" width="900" height="589">
+    <div>
+      <p class="kicker">2027 season</p>
+      <h1 class="page-title">Sponsor the Bison</h1>
+      <p>Put your business in front of Denver adult baseball for all 16 games of our first season as the Bison. Your sponsorship helps pay for league fees, umpires and baseballs.</p>
+      <div class="intro-actions">
+        <a class="btn btn-copper" href="#signup">Claim a spot</a>
+        <a class="btn btn-line" href="/assets/bison-sponsor-sheet.pdf">Sponsor sheet (PDF)</a>
+      </div>
     </div>
+    <figure class="proof" id="placement" hidden>
+      <figcaption>Preview your placement</figcaption>
+      <div class="proof-options" role="group" aria-label="Sponsorship preview">
+        <button type="button" data-view="banner" aria-pressed="true">Sponsor</button>
+        <button type="button" data-view="patch" aria-pressed="false">Arm patch</button>
+        <button type="button" data-view="supporter" aria-pressed="false">Supporter</button>
+      </div>
+      <div class="proof-stage" aria-hidden="true">
+        <div class="proof-banner">
+          <div class="proof-head">
+            <img src="/assets/bison-patch-sm.webp" alt="">
+            <div><small>Denver NABA &nbsp; • &nbsp; 2027 season</small>Bison Baseball Club</div>
+          </div>
+          <div class="proof-row" data-row="banner"></div>
+          <span class="proof-rule">Supporters</span>
+          <div class="proof-row" data-row="supporter"></div>
+        </div>
+        <div class="proof-jersey" hidden>
+          <img src="/assets/jersey-2027.jpg" alt="">
+          <div class="proof-sleeve"></div>
+          <div class="proof-detail"></div>
+          <span>Sleeve detail</span>
+        </div>
+      </div>
+      <div class="proof-controls">
+        <input type="text" aria-label="Business name for preview" maxlength="48" placeholder="Your business name" autocomplete="off">
+        <label class="file-label">Try your logo<input type="file" accept="image/jpeg,image/png,image/webp" aria-label="Try your logo"></label>
+        <button type="button" hidden>Remove logo</button>
+      </div>
+      <small role="status">Sample layout. Your logo stays on this device.</small>
+    </figure>
   </section>
-
   <div class="stripes" aria-hidden="true"></div>
 
-  <section class="band band-slate">
-    <div class="wrap">
-      <p class="label label-light center">Three levels</p>
-      <h2 class="h-light center">Pick your spot.</h2>
+  <section class="band paper" id="levels">
+    <div class="wrap rate-card">
+      <p class="kicker">Advertising rates</p>
+      <h2>2027 sponsorships</h2>
       <div class="tiers">
-        <article class="card tier">
-          <p class="price">$1,000</p>
-          <h3>Sewn-on arm patch</h3>
+        <article class="tier">
+          <div class="tier-line"><h3>Sewn-on arm patch</h3><span class="dots" aria-hidden="true"></span><p class="price">$1,000</p></div>
           <p>Your logo on our jerseys all season. Seen at every game and in every team photo. Production and sewing included. Plus a framed team photo.</p>
-          <a class="btn btn-copper tier-btn" href="#signup" data-level="$1,000 arm patch">Choose arm patch</a>
+          <a class="btn btn-ink tier-btn" href="#signup" data-level="$1,000 arm patch">Choose<span class="visually-hidden"> arm patch</span></a>
         </article>
-        <article class="card tier">
-          <p class="price">$350</p>
-          <h3>Dugout banner</h3>
-          <p>Large logo on the 3x6 dugout banner alongside other sponsors, hung at all 16 games. Plus a framed team photo and shout-outs on pre-game lineup announcements.</p>
-          <a class="btn btn-copper tier-btn" href="#signup" data-level="$350 dugout banner">Choose dugout banner</a>
+        <article class="tier">
+          <div class="tier-line"><h3>Sponsor</h3><span class="dots" aria-hidden="true"></span><p class="price">$350</p></div>
+          <p>Large logo on the 3x6 dugout banner alongside other sponsors at all 16 games. Plus a framed team photo and shout-outs on pre-game lineup announcements.</p>
+          <a class="btn btn-ink tier-btn" href="#signup" data-level="$350 Sponsor">Choose<span class="visually-hidden"> Sponsor</span></a>
         </article>
-        <article class="card tier">
-          <p class="price">$100</p>
-          <h3>Supporter</h3>
+        <article class="tier">
+          <div class="tier-line"><h3>Supporter</h3><span class="dots" aria-hidden="true"></span><p class="price">$100</p></div>
           <p>Small logo or name on the dugout banner supporter line at all 16 games.</p>
-          <a class="btn btn-copper tier-btn" href="#signup" data-level="$100 supporter">Choose supporter</a>
+          <a class="btn btn-ink tier-btn" href="#signup" data-level="$100 supporter">Choose<span class="visually-hidden"> supporter</span></a>
         </article>
       </div>
-      <p class="includes center">Every level includes social shout-outs, a website listing, a listing in our Instagram bio, your name linked in every game, an intro post just for you, an @ tag in the game summary post after every game, and an end-of-season recap. Framed team photo with the $350 and $1,000 levels.</p>
-      <p class="sub center">Have a different idea? We are flexible. Tell us what works for your business.</p>
+      <p class="includes"><strong>Every level includes</strong> social shout-outs, a website listing, a listing in our Instagram bio, your name linked in every game, an intro post just for you, an @ tag in the game summary post after every game, and an end-of-season recap. Framed team photo with the $350 and $1,000 levels.</p>
+      <p class="aside">Have a different idea? We&rsquo;re flexible. Tell us what works for your business. Arm patches need to be confirmed by early March 2027 so they&rsquo;re sewn on by opening day, April 4.</p>
     </div>
   </section>
 
-  <section class="band">
+  <section class="band paper who">
     <div class="wrap">
-      <p class="label label-light">Who we are</p>
-      <h2 class="h-light">Your customers, in cleats.</h2>
-      <p class="lede-light">Fifteen Denver adults with jobs, homes, cars and a standing habit of eating together after games. We play competitive 25A ball, and we send our business to the people who back us. So do our families.</p>
-      <div class="stats">
-        <div class="stat"><span class="stat-num">16</span><span class="stat-txt">Games with your logo on the field</span></div>
-        <div class="stat"><span class="stat-num">15</span><span class="stat-txt">Jerseys carrying the arm patch</span></div>
-        <div class="stat"><span class="stat-num">16+</span><span class="stat-txt">Instagram posts tagging you</span></div>
+      <div class="who-lead">
+        <p class="kicker">Who we are</p>
+        <h2>Your customers, in cleats</h2>
+        <p class="lead">Fifteen Denver adults with jobs, homes, cars and a standing habit of eating together after games. We play competitive 25A ball, and we send our business to the people who back us. So do our families.</p>
       </div>
-      <div class="two-col">
+      <div class="who-cols">
         <div>
-          <p class="label label-light">Who sees your logo</p>
-          <ul class="plain-list">
+          <h3>Who sees your logo</h3>
+          <ul class="ruled">
             <li><strong>Our players and their families</strong>, at every game all season.</li>
             <li><strong>Opposing teams</strong> across the Denver NABA 25A division.</li>
             <li><strong>Our Instagram followers</strong>, through sponsor shout-outs at <a href="https://www.instagram.com/denverbisonbaseball/" rel="noopener">@denverbisonbaseball</a>.</li>
             <li><strong>Anyone who looks us up</strong> here at denverbisonbaseball.com.</li>
           </ul>
         </div>
-        <div class="card">
-          <p class="label">A good fit for</p>
-          <ul class="fit-list">
+        <div>
+          <h3>A good fit for</h3>
+          <ul class="ruled">
             <li>Bars and restaurants near the field</li>
             <li>Breweries</li>
             <li>Trades and home services</li>
-            <li>Gyms and trainers</li>
-            <li>Physical therapy and chiropractic</li>
+            <li>Gyms, trainers, physical therapy and chiropractic</li>
             <li>Auto shops</li>
             <li>Real estate and lending</li>
             <li>Any Denver business that wants locals to know its name</li>
@@ -125,45 +142,45 @@
   </section>
 
   <!-- PHOTOS: hidden until data/photos.json has at least one photo. See README. -->
-  <section class="band band-slate" id="photos" data-src="/data/photos.json" hidden>
+  <section class="band paper photos" id="photos" data-src="/data/photos.json" hidden>
     <div class="wrap">
-      <p class="label label-light center">On the field</p>
-      <h2 class="h-light center">Where your logo goes.</h2>
+      <p class="kicker">On the field</p>
+      <h2>Where your logo goes</h2>
       <ul class="photo-grid" id="photo-grid"></ul>
     </div>
   </section>
 
-  <section class="band">
-    <div class="wrap two-col">
-      <div class="card">
-        <p class="label">How it works</p>
+  <section class="band paper how">
+    <div class="wrap how-cols">
+      <div>
+        <p class="kicker">How it works</p>
+        <h2>Five steps</h2>
         <ol class="steps">
           <li>Pick a level, or pitch us your own idea.</li>
-          <li>Fill out the sign-up below, or email or DM us. We'll confirm details and how to pay.</li>
+          <li>Fill out the form below, or email or DM us. We&rsquo;ll confirm details and how to pay.</li>
           <li>Send your logo. We handle the patch, banner and posts.</li>
-          <li>Watch for your intro post and website listing. Arm patch and dugout banner sponsors also get a framed team photo.</li>
-          <li>After the last game, get your season recap: photos of your logo at games and how many people saw the posts that tagged you.</li>
+          <li>Watch for your intro post and website listing. The $350 and $1,000 levels also include a framed team photo.</li>
+          <li>After the last game, get your season recap.</li>
         </ol>
-        <p class="note">Arm patch deadline: <strong>early March 2027</strong>, so patches are made and sewn on by opening day, April 4.</p>
       </div>
-      <div>
-        <p class="label label-light">Your season recap</p>
-        <h2 class="h-light">Proof, not promises.</h2>
-        <p class="lede-light">Every sponsor gets a recap after the season. Photos of your patch or banner at our games, every post that tagged you, and how many people those posts reached. Something to show your team, and an easy call on 2028.</p>
+      <div class="recap">
+        <h3>Your season recap</h3>
+        <p>Every sponsor gets one after the season: photos of your patch or banner at our games, every post that tagged you, and how many people those posts reached. Something to show your team, and an easy call on 2028.</p>
       </div>
     </div>
   </section>
 
-  <section class="band band-slate" id="signup">
+  <section class="band signup" id="signup">
     <div class="wrap">
-      <p class="label label-light center">Sign up</p>
-      <h2 class="h-light center">Claim your spot.</h2>
-      <p class="sub center">Fill this out and hit send. It opens an email to Randy with everything filled in. Attach your logo and you're done.</p>
-      <form class="card signup-form" id="signup-form" action="mailto:randy@denverbisonbaseball.com" method="post" enctype="text/plain">
+      <header class="section-head">
+        <h2>Claim your spot</h2>
+        <p class="sub">This opens an email to Randy with your answers filled in. Attach your logo if you have one, then send.</p>
+      </header>
+      <form class="signup-form" id="signup-form" action="mailto:randy@denverbisonbaseball.com" method="post" enctype="text/plain">
         <fieldset class="levels">
           <legend class="label">Level</legend>
           <label><input type="radio" name="level" value="$1,000 arm patch" required> <span>$1,000 arm patch</span></label>
-          <label><input type="radio" name="level" value="$350 dugout banner"> <span>$350 dugout banner</span></label>
+          <label><input type="radio" name="level" value="$350 Sponsor"> <span>$350 Sponsor</span></label>
           <label><input type="radio" name="level" value="$100 supporter"> <span>$100 supporter</span></label>
           <label><input type="radio" name="level" value="Something else"> <span>Something else</span></label>
         </fieldset>
@@ -177,24 +194,28 @@
           <label class="wide"><span>For your listing: what you do and where <span class="opt">optional</span></span><input name="listing" placeholder="Bar and grill, Highlands"></label>
           <label class="wide"><span>Anything else <span class="opt">optional</span></span><textarea name="notes" rows="3"></textarea></label>
         </div>
-        <button class="btn btn-copper" type="submit">Send to Randy</button>
-        <p class="note">Opens your email app. Attach your logo: SVG, PDF or a large PNG with a transparent background is best.</p>
+        <button class="btn btn-copper" type="submit">Email Randy</button>
+        <p class="note">Or write to <a href="mailto:randy@denverbisonbaseball.com">randy@denverbisonbaseball.com</a> directly.</p>
         <!-- PAYMENT: to show a pay link, replace PAYMENT-LINK with your Venmo, PayPal or Stripe link and delete the word hidden. -->
         <p class="note pay-line" hidden>Ready to pay? <a href="PAYMENT-LINK" rel="noopener">Pay online</a></p>
       </form>
     </div>
   </section>
 
-  <section class="band">
+  <section class="ad-pages">
     <div class="wrap">
-      <div class="wall" id="sponsor-wall" data-src="/data/sponsors.json">
-        <p class="label label-light center">2027 Sponsors</p>
-        <h3 class="wall-title center">Thank you.</h3>
-        <p class="sub center">The Denver businesses backing the Bison in 2027. Open spots are still available.</p>
-        <div class="wall-rows" id="sponsor-wall-rows">
-          <div class="wall-row"><p class="wall-tier">Arm patch <span>$1,000</span></p><ul class="slots slots-lg"><li class="slot"><span class="slot-top">Open</span><span class="slot-mid">Your logo here</span></li></ul></div>
-          <div class="wall-row"><p class="wall-tier">Dugout banner <span>$350</span></p><ul class="slots slots-md"><li class="slot is-filled"><a href="https://www.stoneysuptown.com/" rel="noopener"><span class="slot-top">2027 Sponsor</span><span class="slot-mid"><img src="/assets/sponsors/stoneys-logo.png" alt="Stoney's Uptown logo" loading="lazy"></span><span class="slot-fullname">Stoney&#39;s Uptown</span><span class="slot-cat">Uptown, near City Park</span></a><span class="slot-links"><a href="https://www.stoneysuptown.com/" rel="noopener">stoneysuptown.com</a><a href="https://www.instagram.com/stoneysuptown/" rel="noopener">@stoneysuptown</a></span></li><li class="slot is-filled"><a href="https://www.ridgurak.com/" rel="noopener"><span class="slot-top">2027 Sponsor</span><span class="slot-mid"><img src="/assets/sponsors/ridg-u-rak-logo.png" alt="Ridg-U-Rak logo" loading="lazy"></span><span class="slot-cat">Barbara &amp; David Minich</span></a></li></ul></div>
-          <div class="wall-row"><p class="wall-tier">Supporters <span>$100</span></p><ul class="slots slots-sm"><li class="slot is-filled"><a href="https://cafetresdnvr.com" rel="noopener"><span class="slot-top">2027 Supporter</span><span class="slot-mid"><img src="/assets/sponsors/cafe-tres-logo-blue.png" alt="Cafe Tres logo" loading="lazy" class="slot-logo-bg" style="background:#2251b8"></span><span class="slot-fullname">Cafe Tres</span><span class="slot-cat">2960 Champa St, Curtis Park</span></a><span class="slot-links"><a href="https://cafetresdnvr.com" rel="noopener">cafetresdnvr.com</a><a href="https://www.instagram.com/cafetresdnvr/" rel="noopener">@cafetresdnvr</a></span></li><li class="slot is-filled"><span class="slot-top">2027 Supporter</span><span class="slot-mid"><img src="/assets/sponsors/lynn-wallock-emblem.png" alt="Lynn Wallock logo" loading="lazy" class="slot-logo-lg"></span><span class="slot-fullname">Lynn Wallock</span><span class="slot-cat">Honorary member</span></li><li class="slot"><span class="slot-top">Open</span><span class="slot-mid">Your name here</span></li><li class="slot"><span class="slot-top">Open</span><span class="slot-mid">Your name here</span></li></ul></div>
+      <header class="section-head">
+        <p class="kicker">With thanks to</p>
+        <h2>Our sponsors</h2>
+        <p class="patronize">Patronize the businesses that back the Bison.</p>
+      </header>
+      <div class="backers" id="sponsor-wall" data-src="/data/sponsors.json">
+        <div id="sponsor-wall-rows" class="ads">
+          <article class="ad ad-banner"><a class="ad-body" href="https://www.stoneysuptown.com/" rel="noopener"><span class="ad-tier">Sponsor</span><span class="ad-logo"><img src="/assets/sponsors/stoneys-logo.png" alt="Stoney's Uptown logo" loading="lazy"></span><span class="ad-name">Stoney's Uptown</span><span class="ad-cat">Uptown, near City Park</span></a><span class="ad-links"><a href="https://www.stoneysuptown.com/" rel="noopener">stoneysuptown.com</a><a href="https://www.instagram.com/stoneysuptown/" rel="noopener">@stoneysuptown</a></span></article>
+          <article class="ad ad-banner"><a class="ad-body" href="https://www.ridgurak.com/" rel="noopener"><span class="ad-tier">Sponsor</span><span class="ad-logo"><img src="/assets/sponsors/ridg-u-rak-logo.png" alt="Ridg-U-Rak logo" loading="lazy"></span><span class="ad-cat">Barbara &amp; David Minich</span></a></article>
+          <article class="ad ad-supporter"><a class="ad-body" href="https://cafetresdnvr.com" rel="noopener"><span class="ad-tier">Supporter</span><span class="ad-logo"><img src="/assets/sponsors/cafe-tres-logo-blue.png" alt="Cafe Tres logo" loading="lazy" class="logo-bg" style="background:#2251b8"></span><span class="ad-name">Cafe Tres</span><span class="ad-cat">2960 Champa St, Curtis Park</span></a><span class="ad-links"><a href="https://cafetresdnvr.com" rel="noopener">cafetresdnvr.com</a><a href="https://www.instagram.com/cafetresdnvr/" rel="noopener">@cafetresdnvr</a></span></article>
+          <article class="ad ad-supporter"><div class="ad-body"><span class="ad-tier">Supporter</span><span class="ad-logo"><img src="/assets/sponsors/lynn-wallock-emblem.png" alt="Lynn Wallock logo" loading="lazy" class="logo-lg"></span><span class="ad-name">Lynn Wallock</span><span class="ad-cat">Honorary member</span></div></article>
+          <article class="ad ad-house"><div class="ad-body"><span class="ad-tier">This space available</span><span class="ad-name">Your business here</span><ul class="ad-rates"><li><span>Arm patch</span><span class="dots" aria-hidden="true"></span><span>$1,000</span></li><li><span>Sponsor</span><span class="dots" aria-hidden="true"></span><span>$350</span></li><li><span>Supporter</span><span class="dots" aria-hidden="true"></span><span>$100</span></li></ul><a class="ad-cta" href="#signup">Claim a spot</a></div></article>
         </div>
       </div>
 
@@ -206,10 +227,10 @@
     </div>
   </section>
 
-  <section class="band band-slate">
+  <section class="band paper faq">
     <div class="wrap faq-wrap">
-      <p class="label label-light">Questions</p>
-      <h2 class="h-light">Good to know.</h2>
+      <p class="kicker">Good to know</p>
+      <h2>Questions</h2>
       <details>
         <summary>Is it tax-deductible?</summary>
         <p>We're a private club, not a registered charity, so this isn't a charitable donation. Many businesses count sponsorship as advertising. Check with your accountant.</p>
@@ -232,32 +253,24 @@
       </details>
     </div>
   </section>
-
-  <section class="band">
-    <div class="wrap center">
-      <p class="label label-light">Ready?</p>
-      <h2 class="h-light">Back the Bison.</h2>
-      <div class="actions">
-        <a class="btn btn-copper" href="#signup">Claim a spot</a>
-        <a class="btn btn-line" href="/assets/bison-sponsor-sheet.pdf">Download sponsor sheet (PDF)</a>
-      </div>
-      <p class="sub email-line"><a href="mailto:randy@denverbisonbaseball.com?subject=Bison%20sponsorship">randy@denverbisonbaseball.com</a> &nbsp;·&nbsp; <a href="https://ig.me/m/denverbisonbaseball" rel="noopener">DM on Instagram</a></p>
-    </div>
-  </section>
-
 </main>
 
-<div class="stripes" aria-hidden="true"></div>
-
-<footer class="site-footer">
-  <img src="/assets/bison-patch-sm.webp" alt="" width="90" height="59" loading="lazy">
-  <p class="club small">Bison Baseball Club</p>
-  <p>Denver, Colorado. Denver NABA 25A. Est. 2027.</p>
-  <p><a href="mailto:randy@denverbisonbaseball.com">randy@denverbisonbaseball.com</a></p>
-  <p class="muted">Formerly the Benchwarmers.</p>
-  <p class="footer-links"><a href="/media/">Media kit</a></p>
+<footer class="back-cover" id="contact">
+  <div class="wrap colophon">
+    <div>
+      <strong>Questions? Ask Randy.</strong><br>
+      <a href="mailto:randy@denverbisonbaseball.com?subject=Bison%20sponsorship">randy@denverbisonbaseball.com</a>
+    </div>
+    <nav aria-label="Contact and links">
+      <a href="https://ig.me/m/denverbisonbaseball" rel="noopener">DM on Instagram</a>
+      <a href="/assets/bison-sponsor-sheet.pdf">Sponsor sheet (PDF)</a>
+      <a href="/">Home</a>
+      <a href="/media/">Media kit</a>
+    </nav>
+  </div>
 </footer>
 
+<script src="/assets/placement.js" defer></script>
 <script src="/assets/sponsor-wall.js" defer></script>
 <script src="/assets/photos.js" defer></script>
 <script src="/assets/sponsor-signup.js" defer></script>
