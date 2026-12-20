@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bison Baseball Club brand guidelines</title>
+<meta name="robots" content="noindex">
+<!-- Source for assets/media-kit/Bison-Brand-Guidelines.pdf. See README in this folder to rebuild. -->
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Open+Sans:ital,wdth,wght@0,75..100,400..800;1,75..100,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="brand.css">
+<style>
+  .hero { margin-top: .18in; height: 3.2in; display: grid; place-items: center; background: var(--paper-tan); }
+  .hero img { height: 2.6in; }
+  .versions { display: grid; grid-template-columns: repeat(4, 1fr); gap: .12in; }
+  .versions .tile { height: 1.62in; }
+  .versions .art img { height: .82in; }
+  .lockups { display: grid; grid-template-columns: 1fr 1fr; gap: .14in; margin-top: .14in; }
+  .lockups .tile { height: 1.45in; }
+  .lockups .art img { max-height: 1.1in; }
+  .space { display: grid; grid-template-columns: 3in 1fr; gap: .3in; align-items: start; margin-top: .1in; }
+  .zone { position: relative; padding: .38in; background: repeating-linear-gradient(45deg, #c86a2c1f 0 6px, transparent 6px 12px); outline: 1px dashed var(--copper); }
+  .zone img { display: block; width: 100%; }
+  .zone small { position: absolute; top: .06in; left: .08in; font-size: 7pt; color: var(--copper-ink); font-style: italic; }
+  .sizes { display: flex; align-items: flex-end; gap: .3in; margin-top: .12in; font-size: 7.5pt; text-align: center; color: var(--fine); }
+  .sizes img { display: block; margin: 0 auto .04in; }
+  .donts { display: grid; grid-template-columns: repeat(4, 1fr); gap: .12in; margin-top: .14in; }
+  .dont { position: relative; }
+  .dont .tile { height: 1.15in; overflow: hidden; }
+  .dont .art { padding: .1in; overflow: hidden; }
+  .dont .art img { height: .75in; }
+  .dont::after { content: "\2715"; position: absolute; top: .04in; right: .08in; color: var(--copper-ink); font-weight: 800; font-size: 11pt; }
+  .dont p { font-size: 7.5pt; margin-top: .05in; color: var(--fine); }
+  .busy { background: repeating-linear-gradient(135deg, var(--copper) 0 12px, var(--slate) 12px 24px, var(--paper-light) 24px 36px) !important; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: .35in; }
+  .swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: .08in; margin-top: .08in; }
+  .sw { border: 3px double var(--charcoal); background: var(--paper-light); }
+  .sw i { display: block; height: .36in; border-bottom: 1px solid var(--rule); }
+  .sw div { padding: .06in .08in .08in; font-size: 7.5pt; line-height: 1.45; }
+  .sw b { display: block; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 8pt; }
+  .sw em { display: block; color: var(--fine); margin-top: .03in; }
+  .tints { display: grid; grid-template-columns: repeat(5, 1fr); gap: .1in; margin-top: .08in; }
+  .tints .sw i { height: .24in; }
+  .type { display: grid; grid-template-columns: 1.7in 1fr; gap: .06in .25in; align-items: center; border-top: 3px double var(--charcoal); }
+  .type > * { padding: .05in 0; border-bottom: 1px solid var(--rule); margin: 0; }
+  .type dt span { display: block; font-size: 7.5pt; color: var(--fine); font-weight: 400; letter-spacing: 0; text-transform: none; }
+  .g1 { font: 400 22pt/1 "Graduate", serif; letter-spacing: .1em; text-transform: uppercase; }
+  .g2 { font: 400 20pt/1 "Graduate", serif; }
+  .o1 { font-weight: 800; font-stretch: 87.5%; letter-spacing: .14em; text-transform: uppercase; font-size: 11pt; }
+  .o2 { font-size: 10.5pt; } .o3 { font-size: 10.5pt; font-style: italic; color: var(--fine); }
+</style>
+</head>
+<body>
+
+<!-- 01 LOGO -->
+<section class="page">
+  <div class="bar"><span class="club"><img src="../../assets/bison-patch-sm.webp" alt=""><span>Bison Baseball Club &middot; Brand guidelines</span></span><span class="sect">01 &middot; Logo</span></div>
+  <div class="stripes"></div>
+  <div class="body">
+    <h1>The bison</h1>
+    <p class="lead">The bison is the club's primary mark: a cream bison with navy shading and a copper outline. It is stitched on the jersey sleeve and leads every page of the website.</p>
+    <div class="hero frame"><img src="logos/bison-logo-full-color.svg" alt=""></div>
+    <h2>Versions</h2>
+    <div class="versions">
+      <div class="tile"><div class="art"><img src="logos/bison-logo-full-color.svg" alt=""></div><div class="cap"><h3>Full color</h3><span>Primary. Use whenever you can.</span></div></div>
+      <div class="tile"><div class="art dark"><img src="logos/bison-logo-full-color.svg" alt=""></div><div class="cap"><h3>Full color on dark</h3><span>Same file. Works on charcoal.</span></div></div>
+      <div class="tile"><div class="art"><img src="logos/bison-logo-one-color-charcoal.svg" alt=""></div><div class="cap"><h3>One color charcoal</h3><span>Single-ink print, light paper.</span></div></div>
+      <div class="tile"><div class="art"><img src="logos/bison-logo-one-color-navy.svg" alt=""></div><div class="cap"><h3>One color navy</h3><span>Single-ink print, light paper.</span></div></div>
+      <div class="tile"><div class="art"><img src="logos/bison-logo-one-color-copper.svg" alt=""></div><div class="cap"><h3>One color copper</h3><span>Single-ink print, light paper.</span></div></div>
+      <div class="tile"><div class="art"><img src="logos/bison-logo-one-color-black.svg" alt=""></div><div class="cap"><h3>One color black</h3><span>Fax, stamps, newsprint.</span></div></div>
+      <div class="tile"><div class="art dark"><img src="logos/bison-logo-reversed-white.svg" alt=""></div><div class="cap"><h3>Reversed white</h3><span>Dark backgrounds and photos.</span></div></div>
+      <div class="tile"><div class="art slate"><img src="logos/bison-logo-reversed-cream.svg" alt=""></div><div class="cap"><h3>Reversed cream</h3><span>Navy or slate backgrounds.</span></div></div>
+    </div>
+    <p class="fine" style="margin-top:.14in">Flat vector files are for print, signage, merchandise and embroidery. The embroidered patch image (with stitch texture) is for screens and social only. Never print it large.</p>
+  </div>
+  <div class="bar foot">Questions: randy@denverbisonbaseball.com &middot; denverbisonbaseball.com/media</div>
+</section>
+
+<!-- 02 LOCKUPS AND SPACING -->
+<section class="page">
+  <div class="bar"><span class="club"><img src="../../assets/bison-patch-sm.webp" alt=""><span>Bison Baseball Club &middot; Brand guidelines</span></span><span class="sect">02 &middot; Lockups and spacing</span></div>
+  <div class="stripes"></div>
+  <div class="body">
+    <h1>Lockups</h1>
+    <p class="lead">Pair the bison with the arched BISON wordmark when the club name is not already on the page.</p>
+    <div class="lockups">
+      <div class="tile"><div class="art dark"><img src="logos/bison-lockup-stacked-for-dark.png" alt=""></div><div class="cap"><h3>Stacked, for dark</h3></div></div>
+      <div class="tile"><div class="art"><img src="logos/bison-lockup-stacked-for-light.png" alt=""></div><div class="cap"><h3>Stacked, for light</h3></div></div>
+      <div class="tile"><div class="art dark"><img src="logos/bison-lockup-horizontal-for-dark.png" alt=""></div><div class="cap"><h3>Horizontal, for dark</h3></div></div>
+      <div class="tile"><div class="art"><img src="logos/bison-lockup-horizontal-for-light.png" alt=""></div><div class="cap"><h3>Horizontal, for light</h3></div></div>
+    </div>
+    <h2>Clear space</h2>
+    <div class="space">
+      <div class="zone"><small>one quarter of the logo's height</small><img src="logos/bison-logo-full-color.svg" alt=""></div>
+      <div>
+        <p style="margin-top:0">Keep empty space around the logo equal to <b>one quarter of the logo's height</b> on every side. No text, edges or other logos inside that space.</p>
+        <h2>Minimum size</h2>
+        <p>Full color: <b>1 inch</b> wide in print, <b>120 px</b> on screen.<br>One color and reversed: <b>0.75 inch / 90 px</b>.</p>
+        <p>Below that the shading fills in. Use the one-color version for small embroidery.</p>
+        <div class="sizes"><span><img src="logos/bison-logo-full-color.svg" alt="" style="width:1in">1 in</span><span><img src="logos/bison-logo-one-color-charcoal.svg" alt="" style="width:.75in">0.75 in</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="bar foot">Questions: randy@denverbisonbaseball.com &middot; denverbisonbaseball.com/media</div>
+</section>
+
+<!-- 03 MISUSE AND VOICE -->
+<section class="page">
+  <div class="bar"><span class="club"><img src="../../assets/bison-patch-sm.webp" alt=""><span>Bison Baseball Club &middot; Brand guidelines</span></span><span class="sect">03 &middot; Logo misuse and voice</span></div>
+  <div class="stripes"></div>
+  <div class="body">
+    <h1>Don't</h1>
+    <p class="lead">Use the supplied files as they are. If a layout needs something the files don't cover, ask first.</p>
+    <div class="donts">
+      <div class="dont"><div class="tile"><div class="art"><img src="logos/bison-logo-full-color.svg" alt="" style="transform:scaleX(1.5)"></div></div><p>Don't stretch or squash it.</p></div>
+      <div class="dont"><div class="tile"><div class="art"><img src="logos/bison-logo-full-color.svg" alt="" style="transform:rotate(-18deg)"></div></div><p>Don't rotate or tilt it.</p></div>
+      <div class="dont"><div class="tile"><div class="art"><img src="logos/bison-logo-full-color.svg" alt="" style="filter:hue-rotate(160deg) saturate(1.6)"></div></div><p>Don't change the colors.</p></div>
+      <div class="dont"><div class="tile"><div class="art"><img src="logos/bison-logo-full-color.svg" alt="" style="filter:drop-shadow(6px 6px 4px rgba(0,0,0,.55))"></div></div><p>Don't add shadows, glows or bevels.</p></div>
+      <div class="dont"><div class="tile"><div class="art busy"><img src="logos/bison-logo-full-color.svg" alt=""></div></div><p>Don't place it on busy patterns or photos without a solid backing.</p></div>
+      <div class="dont"><div class="tile"><div class="art" style="background:var(--copper)"><img src="logos/bison-logo-full-color.svg" alt=""></div></div><p>Don't put the full-color logo on copper. Use reversed.</p></div>
+      <div class="dont"><div class="tile"><div class="art"><img src="logos/bison-logo-full-color.svg" alt="" style="transform:scaleX(-1)"></div></div><p>Don't flip it. The bison faces right.</p></div>
+      <div class="dont"><div class="tile"><div class="art" style="justify-items:start"><img src="logos/bison-logo-full-color.svg" alt="" style="clip-path:inset(0 45% 0 0)"></div></div><p>Don't crop it or redraw parts of it.</p></div>
+    </div>
+    <div class="cols" style="margin-top:.1in">
+      <div>
+        <h2>Voice</h2>
+        <ul class="ruled">
+          <li>Confident, dry, understated. Short lines, plain language.</li>
+          <li>No em dashes and no generic marketing language.</li>
+          <li>Say "Bison Baseball Club" in full the first time, then "the Bison".</li>
+          <li>Tag <b>@denverbisonbaseball</b> and use #DenverBaseball #NABA #AdultBaseball #BisonBaseball.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Naming</h2>
+        <ul class="ruled">
+          <li>Full name: Bison Baseball Club. Short: the Bison.</li>
+          <li>League: Denver NABA, 25A division.</li>
+          <li>Formerly the Benchwarmers. The club rebranded as the Bison for 2027.</li>
+          <li>Sponsorship levels: Arm patch ($1,000), Sponsor ($350), Supporter ($100).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="bar foot">Questions: randy@denverbisonbaseball.com &middot; denverbisonbaseball.com/media</div>
+</section>
+
+<!-- 04 COLOR AND TYPE -->
+<section class="page">
+  <div class="bar"><span class="club"><img src="../../assets/bison-patch-sm.webp" alt=""><span>Bison Baseball Club &middot; Brand guidelines</span></span><span class="sect">04 &middot; Color and type</span></div>
+  <div class="stripes"></div>
+  <div class="body">
+    <h1>Color</h1>
+    <p class="lead">The club looks like an old minor league program: cream and tan stock, charcoal ink and bars, copper for the accents. Copper is for outlines, stripes, rules and calls to action, never for long text.</p>
+    <div class="swatches">
+      <div class="sw"><i style="background:#1F282F"></i><div><b>Charcoal</b>HEX #1F282F &middot; RGB 31 40 47<br>CMYK 34 15 0 82*<em>Ink, top bar and footer, ad header bars.</em></div></div>
+      <div class="sw"><i style="background:#F5F1E8"></i><div><b>Cream</b>HEX #F5F1E8 &middot; RGB 245 241 232<br>CMYK 0 2 5 4*<em>Text on charcoal and slate. Jersey lettering.</em></div></div>
+      <div class="sw"><i style="background:#C86A2C"></i><div><b>Copper</b>HEX #C86A2C &middot; RGB 200 106 44<br>CMYK 0 47 78 22*<em>Accent only: outlines, stripes, rules, calls to action.</em></div></div>
+      <div class="sw"><i style="background:#4D596F"></i><div><b>Slate</b>HEX #4D596F &middot; RGB 77 89 111<br>CMYK 31 20 0 56*<em>Jersey body. Sign-up band, house ad.</em></div></div>
+      <div class="sw"><i style="background:#36475F"></i><div><b>Patch navy</b>HEX #36475F &middot; RGB 54 71 95<br>CMYK 43 25 0 63*<em>Logo shading. Captions, numbers, frames.</em></div></div>
+      <div class="sw"><i style="background:#F4D8B3"></i><div><b>Patch tan</b>HEX #F4D8B3 &middot; RGB 244 216 179<br>CMYK 0 11 27 4*<em>Logo body. Labels on charcoal.</em></div></div>
+    </div>
+    <h2>Paper and ink</h2>
+    <p class="fine" style="margin-top:0">On the website and printed pieces, cream and tan are used a step faded, like aged program stock. Use these for page backgrounds and the brand colors above for everything else.</p>
+    <div class="tints">
+      <div class="sw"><i style="background:#E3DBCA"></i><div><b>Paper</b>#E3DBCA<em>Page background.</em></div></div>
+      <div class="sw"><i style="background:#EAE3D6"></i><div><b>Paper light</b>#EAE3D6<em>Cards, ads, forms.</em></div></div>
+      <div class="sw"><i style="background:#D7C3A5"></i><div><b>Paper tan</b>#D7C3A5<em>Ticket, rate card, ad pages.</em></div></div>
+      <div class="sw"><i style="background:#974916"></i><div><b>Copper ink</b>#974916<em>Copper for small text and buttons.</em></div></div>
+      <div class="sw"><i style="background:#434D57"></i><div><b>Fine print</b>#434D57<em>Captions and notes.</em></div></div>
+    </div>
+    <h2>Type</h2>
+    <dl class="type">
+      <dt><h3>Graduate</h3><span>Headings, the arched BISON wordmark, numbers and prices. Headings in capitals with wide spacing.</span></dt><dd><span class="g1">Our sponsors</span> &nbsp; <span class="g2">$350 &middot; 24</span></dd>
+      <dt><h3>Open Sans ExtraBold</h3><span>Labels, navigation and buttons. Condensed, capitals, letterspaced.</span></dt><dd class="o1">Bison Baseball Club</dd>
+      <dt><h3>Open Sans</h3><span>Regular for body copy, italic for captions and asides.</span></dt><dd><span class="o2">Bison Baseball Club is an adult baseball team in Denver, Colorado.</span><br><span class="o3">Fig. 1. The 2027 jersey, front and back.</span></dd>
+    </dl>
+    <p class="fine" style="margin-top:.1in">* CMYK values are straight conversions from screen color. Ask your printer to match from the HEX values or a printed proof. No Pantone spot colors have been set. Both font families are free under the SIL Open Font License at fonts.google.com.</p>
+  </div>
+  <div class="bar foot">Questions: randy@denverbisonbaseball.com &middot; denverbisonbaseball.com/media</div>
+</section>
+</body>
+</html>
