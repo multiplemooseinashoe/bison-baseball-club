@@ -1,0 +1,38 @@
+/* Shared print styles for the brand guidelines and media kit overview PDFs. Letter size, no margins. */
+@page { size: letter; margin: 0; }
+:root {
+  --charcoal:#1F282F; --cream:#F5F1E8; --copper:#C86A2C; --copper-ink:#974916; --slate:#4D596F; --navy:#36475F; --tan:#F4D8B3;
+  --paper:#E3DBCA; --paper-light:#EAE3D6; --paper-tan:#D7C3A5; --fine:#434D57; --rule:#36475F59;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font: 400 10pt/1.45 "Open Sans", sans-serif; color: var(--charcoal); background: #888; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; margin: 0 auto; background: var(--paper); display: flex; flex-direction: column; overflow: hidden; page-break-after: always; break-after: page; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.bar { flex: none; display: flex; align-items: center; justify-content: space-between; gap: .2in; padding: .12in .55in; background: var(--charcoal); color: var(--cream); border-top: .05in solid var(--copper); }
+.bar .club { display: flex; align-items: center; gap: .1in; font-weight: 800; font-stretch: 87.5%; letter-spacing: .16em; text-transform: uppercase; font-size: 8.5pt; }
+.bar .club img { width: .5in; }
+.bar .sect { font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 8pt; color: var(--tan); }
+.bar.foot { border-top-width: .035in; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 7.5pt; justify-content: center; }
+.stripes { height: .18in; flex: none; background: linear-gradient(var(--copper) 0 .04in, var(--paper-light) .04in .06in, var(--slate) .06in .12in, var(--paper-light) .12in .14in, var(--copper) .14in .18in); }
+.body { flex: 1; padding: .3in .55in .2in; display: flex; flex-direction: column; }
+h1, h2 { font-family: "Graduate", serif; font-weight: 400; text-transform: uppercase; margin: 0; }
+h1 { font-size: 26pt; letter-spacing: .1em; line-height: 1.05; }
+h1::after { content: "\25C6"; display: flex; align-items: center; gap: .1in; width: 2.3in; margin-top: .08in; font-size: 6pt; color: var(--copper);
+  background: linear-gradient(var(--copper), var(--copper)) left 50% / calc(50% - .1in) 1px no-repeat, linear-gradient(var(--copper), var(--copper)) right 50% / calc(50% - .1in) 1px no-repeat; justify-content: center; }
+h2 { font-size: 13pt; letter-spacing: .14em; margin: .15in 0 .07in; padding-bottom: .04in; border-bottom: 1px solid var(--rule); }
+h3 { margin: 0; font-weight: 800; font-stretch: 87.5%; letter-spacing: .12em; text-transform: uppercase; font-size: 8pt; }
+p { margin: .06in 0 0; }
+.lead { font-size: 10.5pt; max-width: 6.4in; }
+.fine { font-size: 8pt; font-style: italic; color: var(--fine); }
+.frame { border: 3px solid var(--charcoal); outline: 1px solid var(--charcoal); outline-offset: -.07in; }
+.tile { border: 3px double var(--charcoal); background: var(--paper-light); display: flex; flex-direction: column; }
+.tile .art { flex: 1; display: grid; place-items: center; padding: .1in; }
+.tile .art img { max-width: 100%; max-height: 100%; }
+.tile .cap { padding: .06in .08in .07in; border-top: 1px solid var(--rule); background: var(--paper); }
+.tile .cap span { display: block; font-size: 7.5pt; color: var(--fine); }
+.dark { background: var(--charcoal); } .slate { background: var(--slate); } .navy { background: var(--navy); } .ptan { background: var(--paper-tan); }
+ul.ruled { list-style: none; padding: 0; margin: 0; border-top: 3px double var(--charcoal); }
+ul.ruled li { padding: .05in 0; border-bottom: 1px solid var(--rule); }
+@media screen { .page { margin: 20px auto; box-shadow: 0 4px 20px rgba(0,0,0,.4); } }
+@media print { body { background: none; } }
