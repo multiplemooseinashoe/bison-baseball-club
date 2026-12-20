@@ -1,9 +1,11 @@
 // Sponsor wall, set like the ads in a printed program. Sponsors live in data/sponsors.json, one list per level.
 // Each sponsor: { "name": "Business Name", "logo": "assets/sponsors/file.png", "url": "https://...",
 //                 "category": "Bar and grill, Highlands", "blurb": "One short line about the business.",
-//                 "instagram": "handle", "logo_bg": "#2251b8" }
+//                 "instagram": "handle", "logo_bg": "#2251b8", "logo_large": true, "show_name": false }
 // Only "name" is required. "instagram" adds website and @handle links under the ad.
 // "logo_bg" puts a colored tile behind a logo that is white on transparent.
+// "logo_large" shows a supporter logo bigger, for round crests that are hard to read small.
+// The name shows under the logo; "show_name": false hides it when the logo or category already says it.
 // Ads are sized by level: the arm patch runs full width, banners half, supporters small.
 // A null spots value keeps Sponsor and Supporter open regardless of the number of listings.
 (() => {
@@ -24,10 +26,12 @@
 
   const ad = level => sp => {
     const bg = safeColor(sp.logo_bg);
-    const logo = sp.logo ? `<span class="ad-logo"><img src="${esc(new URL(sp.logo, new URL("../", src)).href)}" alt="${esc(sp.name)} logo" loading="lazy"${bg ? ` class="logo-bg" style="background:${bg}"` : ""}></span>` : "";
+    const cls = bg ? ` class="logo-bg" style="background:${bg}"` : sp.logo_large ? ` class="logo-lg"` : "";
+    const logo = sp.logo ? `<span class="ad-logo"><img src="${esc(new URL(sp.logo, new URL("../", src)).href)}" alt="${esc(sp.name)} logo" loading="lazy"${cls}></span>` : "";
+    const name = sp.logo && sp.show_name === false ? "" : `<span class="ad-name">${esc(sp.name)}</span>`;
     const meta = sp.category ? `<span class="ad-cat">${esc(sp.category)}</span>` : "";
     const blurb = sp.blurb ? `<span class="ad-blurb">${esc(sp.blurb)}</span>` : "";
-    const inner = `<span class="ad-tier">${level.tier}</span>${logo}<span class="ad-name">${esc(sp.name)}</span>${meta}${blurb}`;
+    const inner = `<span class="ad-tier">${level.tier}</span>${logo}${name}${meta}${blurb}`;
     const url = safeUrl(sp.url);
     const ig = igHandle(sp.instagram);
     const links = ig ? `<span class="ad-links">${url ? `<a href="${esc(url)}" rel="noopener">${esc(new URL(url).hostname.replace(/^www\./, ""))}</a>` : ""}<a href="https://www.instagram.com/${ig}/" rel="noopener">@${ig}</a></span>` : "";
