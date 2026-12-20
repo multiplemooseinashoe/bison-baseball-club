@@ -4,6 +4,7 @@
 //                 "instagram": "handle", "logo_bg": "#2251b8", "logo_large": true }
 // Only "name" is required. "instagram" adds website and @handle links under the card.
 // "logo_bg" puts a colored tile behind a logo that is white on transparent.
+// The full name shows under the logo; "show_name": false hides it when the logo or category already says it.
 // "logo_large" shows a supporter logo bigger, for round crests that are hard to read small. Empty spots fill in as "Open" up to the counts below.
 (() => {
   const wall = document.getElementById("sponsor-wall");
@@ -24,9 +25,10 @@
   const filled = l => sp => {
     const bg = safeColor(sp.logo_bg);
     const logo = sp.logo ? `<img src="${esc(new URL(sp.logo, new URL("../", src)).href)}" alt="${esc(sp.name)} logo" loading="lazy"${bg ? ` class="slot-logo-bg" style="background:${bg}"` : sp.logo_large ? ` class="slot-logo-lg"` : ""}>` : `<span class="slot-name">${esc(sp.name)}</span>`;
+    const name = sp.show_name === false ? "" : `<span class="slot-fullname">${esc(sp.name)}</span>`;
     const meta = sp.category ? `<span class="slot-cat">${esc(sp.category)}</span>` : "";
     const blurb = sp.blurb ? `<span class="slot-blurb">${esc(sp.blurb)}</span>` : "";
-    const inner = `<span class="slot-top">${l.label}</span><span class="slot-mid">${logo}</span>${meta}${blurb}`;
+    const inner = `<span class="slot-top">${l.label}</span><span class="slot-mid">${logo}</span>${sp.logo ? name : ""}${meta}${blurb}`;
     const url = safeUrl(sp.url);
     const ig = igHandle(sp.instagram);
     const links = ig ? `<span class="slot-links">${url ? `<a href="${esc(url)}" rel="noopener">${esc(new URL(url).hostname.replace(/^www\./, ""))}</a>` : ""}<a href="https://www.instagram.com/${ig}/" rel="noopener">@${ig}</a></span>` : "";
