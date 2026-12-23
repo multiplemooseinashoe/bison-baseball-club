@@ -16,7 +16,9 @@
     const digits = Number.isInteger(v) ? 0 : 2;
     return "$" + v.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
   };
+  const removed = id => $(id).disabled; // a removed cost line keeps its number but counts as $0
   const val = id => {
+    if (removed(id)) return 0;
     let n = parseFloat($(id).value);
     if (!Number.isFinite(n) || n < 0) n = 0;
     if (WHOLE.has(id)) n = Math.floor(n);
@@ -62,6 +64,17 @@
   const show = (key, text) => document.querySelectorAll(`[data-out="${key}"]`).forEach(el => { el.textContent = text; });
   const bar = (key, share) => { document.querySelector(`[data-bar="${key}"]`).style.width = `${share * 100}%`; };
 
+  const sentence = text => text.charAt(0).toUpperCase() + text.slice(1);
+  const kept = items => items.filter(([id]) => !removed(id)).map(([, word]) => word);
+  function setRemoved(button, off) {
+    const row = button.closest(".row");
+    row.classList.toggle("is-removed", off);
+    row.querySelectorAll("input, .stepper button").forEach(el => { el.disabled = off; });
+    button.textContent = off ? "Put back" : "\u00d7";
+    button.title = off ? "" : "Remove";
+    button.setAttribute("aria-label", `${off ? "Put back" : "Remove"} ${button.dataset.name}`);
+  }
+
   let announce;
   function render() {
     const i = read();
@@ -85,6 +98,14 @@
     bar("covered", covered);
     show("coveredPct", `${covered < 1 ? Math.min(99, Math.round(covered * 100)) : 100}%`);
     show("coverNote", `${money(i.raised)} raised, ${r.surplus >= .005 ? `${money(r.surplus)} more than the season costs` : `${money(r.needed)} to go`}.`);
+
+    // Drop removed costs from the results. A line goes when everything in it is removed.
+    document.querySelectorAll("[data-item]").forEach(el => { el.hidden = el.dataset.item.split(" ").every(removed); });
+    show("leagueNote", sentence(kept([["leagueFee", "team fee"], ["assignorFee", "assignor"]]).join(" and ")));
+    show("equipmentNote", sentence(kept([["baseballs", "baseballs"], ["bannerCost", "dugout banner"]]).join(" and ")));
+    const uniform = kept([["jersey", "jersey"], ["hat", "hat"], ["socks", "socks"]]);
+    if (!removed("snapCount") || !removed("teeCount")) uniform.push("any extras");
+    show("uniformsNote", sentence(uniform.join(", ")));
 
     const free = r.perPlayer < .005;
     $("tally-note").textContent =
@@ -146,12 +167,18 @@
   });
   // Tidy blanks and bad entries once the visitor leaves the field.
   form.addEventListener("focusout", e => {
-    if (e.target.type === "number" && String(val(e.target.id)) !== e.target.value && Number(e.target.value || NaN) !== val(e.target.id)) {
+    if (e.target.type === "number" && !e.target.disabled && String(val(e.target.id)) !== e.target.value && Number(e.target.value || NaN) !== val(e.target.id)) {
       e.target.value = val(e.target.id);
       render();
     }
   });
   form.addEventListener("click", e => {
+    const x = e.target.closest("[data-remove]");
+    if (x) {
+      setRemoved(x, !removed(x.dataset.remove));
+      render();
+      return;
+    }
     const b = e.target.closest("[data-step]");
     if (!b) return;
     const input = b.parentElement.querySelector("input");
@@ -166,6 +193,7 @@
   }));
   $("reset-bison").addEventListener("click", () => {
     form.reset();
+    form.querySelectorAll("[data-remove]").forEach(x => setRemoved(x, false));
     other = 0;
     render();
   });

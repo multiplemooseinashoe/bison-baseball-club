@@ -107,33 +107,36 @@
 
           <fieldset>
             <legend>League and umpires</legend>
-            <div class="row"><label for="leagueFee">League team fee</label><span class="money"><input id="leagueFee" type="number" inputmode="decimal" min="0" step="any" value="3500"></span></div>
-            <div class="row"><label for="assignorFee">Assignor fee</label><span class="money"><input id="assignorFee" type="number" inputmode="decimal" min="0" step="any" value="150"></span></div>
-            <div class="row"><label for="umpFee">Umpires, per game</label><span class="money"><input id="umpFee" type="number" inputmode="decimal" min="0" step="any" value="100"></span></div>
+            <p class="hint">Don&rsquo;t pay for something here? Remove it with the &times;.</p>
+            <div class="row row-item"><label for="leagueFee">League team fee</label><span class="money"><input id="leagueFee" type="number" inputmode="decimal" min="0" step="any" value="3500"></span><button type="button" class="remove" data-remove="leagueFee" data-name="league team fee" aria-label="Remove league team fee" title="Remove">&times;</button></div>
+            <div class="row row-item"><label for="assignorFee">Assignor fee</label><span class="money"><input id="assignorFee" type="number" inputmode="decimal" min="0" step="any" value="150"></span><button type="button" class="remove" data-remove="assignorFee" data-name="assignor fee" aria-label="Remove assignor fee" title="Remove">&times;</button></div>
+            <div class="row row-item"><label for="umpFee">Umpires, per game</label><span class="money"><input id="umpFee" type="number" inputmode="decimal" min="0" step="any" value="100"></span><button type="button" class="remove" data-remove="umpFee" data-name="umpires" aria-label="Remove umpires" title="Remove">&times;</button></div>
           </fieldset>
 
           <fieldset>
             <legend>Equipment</legend>
-            <div class="row"><label for="baseballs">New baseballs</label><span class="money"><input id="baseballs" type="number" inputmode="decimal" min="0" step="any" value="165"></span></div>
-            <div class="row"><label for="bannerCost">Dugout banner production <small>Projected</small></label><span class="money"><input id="bannerCost" type="number" inputmode="decimal" min="0" step="any" value="100"></span></div>
+            <div class="row row-item"><label for="baseballs">New baseballs</label><span class="money"><input id="baseballs" type="number" inputmode="decimal" min="0" step="any" value="165"></span><button type="button" class="remove" data-remove="baseballs" data-name="new baseballs" aria-label="Remove new baseballs" title="Remove">&times;</button></div>
+            <div class="row row-item"><label for="bannerCost">Dugout banner production <small>Projected</small></label><span class="money"><input id="bannerCost" type="number" inputmode="decimal" min="0" step="any" value="100"></span><button type="button" class="remove" data-remove="bannerCost" data-name="dugout banner production" aria-label="Remove dugout banner production" title="Remove">&times;</button></div>
           </fieldset>
 
           <fieldset>
             <legend>Uniform, per player</legend>
-            <div class="row"><label for="jersey">Jersey <small>Tackle twill script, numbers, sleeve patch, sublimated name</small></label><span class="money"><input id="jersey" type="number" inputmode="decimal" min="0" step="any" value="68.50"></span></div>
-            <div class="row"><label for="hat">Flexfit hat</label><span class="money"><input id="hat" type="number" inputmode="decimal" min="0" step="any" value="19.20"></span></div>
-            <div class="row"><label for="socks">Socks</label><span class="money"><input id="socks" type="number" inputmode="decimal" min="0" step="any" value="15.25"></span></div>
+            <div class="row row-item"><label for="jersey">Jersey <small>Tackle twill script, numbers, sleeve patch, sublimated name</small></label><span class="money"><input id="jersey" type="number" inputmode="decimal" min="0" step="any" value="68.50"></span><button type="button" class="remove" data-remove="jersey" data-name="jersey" aria-label="Remove jersey" title="Remove">&times;</button></div>
+            <div class="row row-item"><label for="hat">Flexfit hat</label><span class="money"><input id="hat" type="number" inputmode="decimal" min="0" step="any" value="19.20"></span><button type="button" class="remove" data-remove="hat" data-name="Flexfit hat" aria-label="Remove Flexfit hat" title="Remove">&times;</button></div>
+            <div class="row row-item"><label for="socks">Socks</label><span class="money"><input id="socks" type="number" inputmode="decimal" min="0" step="any" value="15.25"></span><button type="button" class="remove" data-remove="socks" data-name="socks" aria-label="Remove socks" title="Remove">&times;</button></div>
             <p class="row row-total"><span>Base package</span><output data-out="base">$102.95</output></p>
             <p class="hint">Optional extras. Set how many the team is ordering.</p>
-            <div class="row row-tier">
+            <div class="row row-tier row-item">
               <label for="snapCount">Snapback</label>
               <span class="money"><input id="snapPrice" type="number" inputmode="decimal" min="0" step="any" value="19.20" aria-label="Snapback price"></span>
               <span class="stepper"><button type="button" data-step="-1" aria-label="One fewer snapback">&minus;</button><input id="snapCount" type="number" inputmode="numeric" min="0" step="1" value="0"><button type="button" data-step="1" aria-label="One more snapback">+</button></span>
+              <button type="button" class="remove" data-remove="snapCount" data-name="snapback" aria-label="Remove snapback" title="Remove">&times;</button>
             </div>
-            <div class="row row-tier">
+            <div class="row row-tier row-item">
               <label for="teeCount">T-shirt</label>
               <span class="money"><input id="teePrice" type="number" inputmode="decimal" min="0" step="any" value="25" aria-label="T-shirt price"></span>
               <span class="stepper"><button type="button" data-step="-1" aria-label="One fewer t-shirt">&minus;</button><input id="teeCount" type="number" inputmode="numeric" min="0" step="1" value="0"><button type="button" data-step="1" aria-label="One more t-shirt">+</button></span>
+              <button type="button" class="remove" data-remove="teeCount" data-name="t-shirt" aria-label="Remove t-shirt" title="Remove">&times;</button>
             </div>
             <p class="hint">Ours come from Billboard Uniforms in Charcoal Slate. Pants are not included. Players buy their own. Our projected order, with the snapbacks and t-shirts we know about, is $1,765.25.</p>
           </fieldset>
@@ -158,7 +161,7 @@
             <dl class="sums">
               <div><dt>Season operating cost</dt><dd data-out="operating">$5,615</dd></div>
               <div><dt>Uniforms</dt><dd data-out="uniformTeam">$1,544.25</dd></div>
-              <div><dt>Banner production</dt><dd data-out="bannerCost">$100</dd></div>
+              <div data-item="bannerCost"><dt>Banner production</dt><dd data-out="bannerCost">$100</dd></div>
               <div class="sum"><dt>All-in team cost</dt><dd data-out="allIn">$7,259.25</dd></div>
               <div><dt>Sponsorship raised</dt><dd data-out="raised">$0</dd></div>
               <div class="hot"><dt>Still needed for players to play free</dt><dd data-out="needed">$7,259.25</dd></div>
@@ -188,10 +191,10 @@
         <table class="split-key">
           <thead class="visually-hidden"><tr><th>Category</th><th>Cost</th><th>Share</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><i class="c-league"></i>League <small>Team fee and assignor</small></th><td data-out="league">$3,650</td><td data-out="leaguePct">50%</td></tr>
-            <tr><th scope="row"><i class="c-umps"></i>Umpires <small data-out="umpNote">18 games at $100</small></th><td data-out="umps">$1,800</td><td data-out="umpsPct">25%</td></tr>
-            <tr><th scope="row"><i class="c-uniforms"></i>Uniforms <small>Jersey, hat, socks, any extras</small></th><td data-out="uniforms">$1,544.25</td><td data-out="uniformsPct">21%</td></tr>
-            <tr><th scope="row"><i class="c-equipment"></i>Equipment <small>Baseballs and dugout banner</small></th><td data-out="equipment">$265</td><td data-out="equipmentPct">4%</td></tr>
+            <tr data-item="leagueFee assignorFee"><th scope="row"><i class="c-league"></i>League <small data-out="leagueNote">Team fee and assignor</small></th><td data-out="league">$3,650</td><td data-out="leaguePct">50%</td></tr>
+            <tr data-item="umpFee"><th scope="row"><i class="c-umps"></i>Umpires <small data-out="umpNote">18 games at $100</small></th><td data-out="umps">$1,800</td><td data-out="umpsPct">25%</td></tr>
+            <tr data-item="jersey hat socks snapCount teeCount"><th scope="row"><i class="c-uniforms"></i>Uniforms <small data-out="uniformsNote">Jersey, hat, socks, any extras</small></th><td data-out="uniforms">$1,544.25</td><td data-out="uniformsPct">21%</td></tr>
+            <tr data-item="baseballs bannerCost"><th scope="row"><i class="c-equipment"></i>Equipment <small data-out="equipmentNote">Baseballs and dugout banner</small></th><td data-out="equipment">$265</td><td data-out="equipmentPct">4%</td></tr>
           </tbody>
         </table>
         <p class="split-head"><span>What sponsors cover</span><b data-out="coveredPct">0%</b></p>
@@ -214,8 +217,8 @@
           <p class="deposit-amt" data-out="dep1">$50</p>
           <p class="deposit-due">Players pay by <time datetime="2027-01-02">Jan 2, 2027</time></p>
           <dl class="sums">
-            <div><dt>League payment 1, Jan 7</dt><dd data-out="pay1">$500</dd></div>
-            <div><dt>Baseballs</dt><dd data-out="baseballs">$165</dd></div>
+            <div data-item="leagueFee"><dt>League payment 1, Jan 7</dt><dd data-out="pay1">$500</dd></div>
+            <div data-item="baseballs"><dt>Baseballs</dt><dd data-out="baseballs">$165</dd></div>
             <div class="sum"><dt>Team target</dt><dd data-out="target1">$665</dd></div>
           </dl>
         </article>
@@ -224,8 +227,8 @@
           <p class="deposit-amt" data-out="dep2">$160</p>
           <p class="deposit-due">Players pay by <time datetime="2027-02-04">Feb 4, 2027</time></p>
           <dl class="sums">
-            <div><dt>League payment 2, Feb 11</dt><dd data-out="pay2">$1,500</dd></div>
-            <div><dt>Umpires, first half</dt><dd data-out="umpHalf">$900</dd></div>
+            <div data-item="leagueFee"><dt>League payment 2, Feb 11</dt><dd data-out="pay2">$1,500</dd></div>
+            <div data-item="umpFee"><dt>Umpires, first half</dt><dd data-out="umpHalf">$900</dd></div>
             <div class="sum"><dt>Team target</dt><dd data-out="target2">$2,400</dd></div>
           </dl>
         </article>
@@ -234,9 +237,9 @@
           <p class="deposit-amt"><s data-out="dep3Full" id="dep3-was" hidden>$165</s> <span data-out="dep3">$165</span></p>
           <p class="deposit-due">Players pay by <time datetime="2027-03-11">Mar 11, 2027</time></p>
           <dl class="sums">
-            <div><dt>League payment 3, Mar 18</dt><dd data-out="pay3">$1,500</dd></div>
-            <div><dt>Assignor fee</dt><dd data-out="assignorFee">$150</dd></div>
-            <div><dt>Umpires, second half</dt><dd data-out="umpHalf">$900</dd></div>
+            <div data-item="leagueFee"><dt>League payment 3, Mar 18</dt><dd data-out="pay3">$1,500</dd></div>
+            <div data-item="assignorFee"><dt>Assignor fee</dt><dd data-out="assignorFee">$150</dd></div>
+            <div data-item="umpFee"><dt>Umpires, second half</dt><dd data-out="umpHalf">$900</dd></div>
             <div class="sum"><dt>Team target</dt><dd data-out="target3">$2,550</dd></div>
           </dl>
         </article>

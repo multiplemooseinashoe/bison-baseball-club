@@ -618,8 +618,16 @@ h3 {
 .calc .row { display: grid; grid-template-columns: minmax(0, 1fr) 112px; gap: 4px 16px; align-items: center; margin: 0; padding: 8px 0; border-bottom: 1px solid var(--rule); font-weight: 600; }
 .calc .row small { display: block; font-size: 14px; font-weight: 400; font-style: italic; line-height: 1.35; color: var(--fine); }
 .calc .row-tier { grid-template-columns: minmax(0, 1fr) 100px 134px; }
-.calc .row-total { font-weight: 800; text-align: left; }
-.calc .row-total output { text-align: right; padding-right: 10px; }
+.calc .row-item { grid-template-columns: minmax(0, 1fr) 112px 44px; column-gap: 10px; }
+.calc .row-tier.row-item { grid-template-columns: minmax(0, 1fr) 90px 128px 44px; }
+.remove { min-width: 44px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--fine); font: 400 24px/1 var(--head); cursor: pointer; }
+.remove:hover { color: var(--copper-ink); }
+.calc .row.is-removed { grid-template-columns: minmax(0, 1fr) auto; }
+.is-removed label { text-decoration: line-through; color: var(--fine); }
+.is-removed label small, .is-removed .money, .is-removed .stepper { display: none !important; }
+.is-removed .remove { padding: 0 4px; font: 700 15px/1.2 var(--head); color: var(--charcoal); text-decoration: underline; text-decoration-color: var(--copper); text-decoration-thickness: 2px; text-underline-offset: .3em; }
+.calc .row-total { grid-template-columns: minmax(0, 1fr) auto; font-weight: 800; text-align: left; }
+.calc .row-total output { text-align: right; padding-right: 64px; white-space: nowrap; }
 .calc-form input[type="number"] {
   width: 100%; min-height: 44px; padding: 8px 10px; text-align: right; font: 600 16px/1.2 var(--head); font-variant-numeric: tabular-nums; color: var(--charcoal);
   background: #F0EBE1; border: 1px solid var(--charcoal); border-bottom-width: 2px; border-radius: 0; appearance: textfield; -moz-appearance: textfield;
@@ -705,6 +713,9 @@ h3 {
   .calc .row-tier { grid-template-columns: minmax(0, 1fr) 134px; }
   .calc .row-tier label { grid-column: 1 / -1; }
   .calc .row-tier .money { max-width: 130px; }
+  .calc .row-tier.row-item { grid-template-columns: minmax(0, 1fr) 134px 44px; }
+  .calc .row-tier.is-removed { grid-template-columns: minmax(0, 1fr) auto; }
+  .calc .row-tier.is-removed label { grid-column: auto; }
   .split-key small { display: block; margin-left: 26px; }
 }
 @media (prefers-reduced-motion: reduce) { .split-bar span { transition: none; } }
