@@ -30,33 +30,20 @@
     const umps = i.games * i.umpFee;
     const operating = i.leagueFee + i.assignorFee + umps + i.baseballs;
     const base = i.jersey + i.hat + i.socks;
-    const uniformTeam = i.roster * base + i.snapCount * i.snapPrice + i.teeCount * i.teePrice;
-    const uniformEach = uniformTeam / i.roster;
-    const allIn = operating + uniformTeam + i.bannerCost;
-    const dues = operating / i.roster;
-    const net = Math.max(0, i.raised - i.bannerCost);
-    const reduction = net / i.roster;
-    const duesAfter = Math.max(0, dues - reduction);
-    const uniformAfter = Math.max(0, uniformEach - Math.max(0, reduction - dues));
-
-    // Deposits: rounded dues split 50 / 160 / 165, to the nearest $5.
-    const duesRounded = Math.ceil(dues / 5 - 1e-9) * 5;
-    const share = part => Math.round(duesRounded * part / 375 / 5) * 5;
-    const dep1 = share(50), dep2 = share(160), dep3Full = duesRounded - dep1 - dep2;
-    const leftover = Math.max(0, reduction - dep3Full);
-    const toUniform = Math.min(leftover, uniformEach);
+    const uniforms = i.roster * base + i.snapCount * i.snapPrice + i.teeCount * i.teePrice;
+    const allIn = operating + uniforms + i.bannerCost;
+    const each = n => n / i.roster;
+    const league = i.leagueFee + i.assignorFee;
+    const equipment = i.baseballs + i.bannerCost;
+    const costEach = each(allIn);
+    const reduction = Math.min(costEach, each(i.raised)); // never below a $0 player payment
     return {
-      umps, operating, base, uniformTeam, allIn, dues, duesRounded, net, reduction, duesAfter, uniformAfter,
-      perPlayer: duesAfter + uniformAfter,
+      umps, operating, base, uniforms, allIn, league, equipment, costEach, reduction,
+      dues: each(operating), uniformEach: each(uniforms), bannerEach: each(i.bannerCost),
+      leagueEach: each(league), umpsEach: each(umps), uniformsEach: each(uniforms), equipmentEach: each(equipment),
+      perPlayer: Math.max(0, costEach - reduction),
       needed: Math.max(0, allIn - i.raised),
-      surplus: Math.max(0, i.raised - allIn),
-      dep1, dep2, dep3Full, dep3: Math.max(0, dep3Full - reduction),
-      leftover, toUniform, depUniformAfter: uniformEach - toUniform,
-      refund: Math.min(leftover - toUniform, dep1 + dep2),
-      // The league takes our $3,500 as $500, $1,500 and $1,500.
-      pay1: i.leagueFee / 7, pay2: i.leagueFee * 3 / 7, pay3: i.leagueFee * 3 / 7, umpHalf: umps / 2,
-      collected: duesRounded * i.roster,
-      league: i.leagueFee + i.assignorFee, uniforms: uniformTeam, equipment: i.baseballs + i.bannerCost
+      surplus: Math.max(0, i.raised - allIn)
     };
   }
 
@@ -80,13 +67,10 @@
     const i = read();
     const r = compute(i);
     const all = { ...i, ...r };
-    ["base", "perPlayer", "dues", "duesRounded", "reduction", "duesAfter", "uniformAfter", "dep1", "dep2", "dep3", "dep3Full",
-      "operating", "uniformTeam", "bannerCost", "allIn", "raised", "needed", "league", "umps", "uniforms", "equipment",
-      "pay1", "pay2", "pay3", "baseballs", "assignorFee", "umpHalf", "leftover", "toUniform", "depUniformAfter", "refund"
+    ["base", "perPlayer", "dues", "uniformEach", "bannerEach", "costEach", "reduction",
+      "operating", "uniforms", "bannerCost", "allIn", "raised", "needed", "league", "umps", "equipment",
+      "leagueEach", "umpsEach", "uniformsEach", "equipmentEach"
     ].forEach(key => show(key, money(all[key])));
-    show("target1", money(r.pay1 + i.baseballs));
-    show("target2", money(r.pay2 + r.umpHalf));
-    show("target3", money(r.pay3 + i.assignorFee + r.umpHalf));
 
     ["league", "umps", "uniforms", "equipment"].forEach(key => {
       const share = r.allIn ? r[key] / r.allIn : 0;
@@ -107,20 +91,12 @@
     if (!removed("snapCount") || !removed("teeCount")) uniform.push("any extras");
     show("uniformsNote", sentence(uniform.join(", ")));
 
-    const free = r.perPlayer < .005;
+    const sample = val("bannerPrice");
     $("tally-note").textContent =
-      free ? `Players play free.${r.surplus >= .005 ? ` ${money(r.surplus)} left over.` : ""}`
-      : r.duesAfter < .005 ? `Dues are covered. The next ${money(r.perPlayer * i.roster)} goes to uniforms.`
-      : i.raised === 0 && i.bannerCost > 0 ? "With no sponsors there\u2019s no banner to print, so its cost isn\u2019t in the player price."
-      : r.net === 0 && i.bannerCost > 0 ? `The first ${money(i.bannerCost)} pays for the dugout banner.`
-      : i.bannerCost > 0 ? `${money(i.raised)} raised, less ${money(i.bannerCost)} for the banner, is ${money(r.net)} split ${i.roster} ways.`
-      : `${money(r.net)} split ${i.roster} ways.`;
-
-    $("dep3-was").hidden = r.reduction < .005 || r.dep3Full === 0;
-    $("deposit-over").hidden = r.leftover < .005;
-    $("refund-row").hidden = r.refund < .005;
-    const buffer = r.collected - r.operating;
-    show("rounding", `${money(r.dep1)} + ${money(r.dep2)} + ${money(r.dep3Full)} = ${money(r.duesRounded)} a player. That collects ${money(r.collected)} against ${money(r.operating)} in costs, ${buffer < .005 ? "with nothing extra" : `a ${money(buffer)} buffer`}.`);
+      r.perPlayer < .005 ? `Players play free.${r.surplus >= .005 ? ` ${money(r.surplus)} left over.` : ""}`
+      : i.raised > 0 ? `${money(i.raised)} split ${i.roster} ways is ${money(r.reduction)} off each player.`
+      : sample > 0 ? `A ${money(sample)} sponsor would take ${money(Math.min(r.costEach, sample / i.roster))} off each player.`
+      : "";
 
     const counted = tierTotal();
     $("other-line").hidden = !(counted > 0 && other > 0);
@@ -129,7 +105,7 @@
     document.querySelectorAll("[data-preset]").forEach(b => {
       const isFree = b.dataset.preset === "free";
       const amount = isFree ? r.allIn : Number(b.dataset.preset);
-      b.querySelector("i").textContent = money(isFree ? r.allIn : compute({ ...i, raised: amount }).dep3);
+      b.querySelector("i").textContent = money(isFree ? r.allIn : compute({ ...i, raised: amount }).perPlayer);
       b.setAttribute("aria-pressed", String(Math.abs(cents(amount) - i.raised) < .005));
     });
 
@@ -140,7 +116,7 @@
 
     clearTimeout(announce);
     announce = setTimeout(() => {
-      $("cost-status").textContent = `Each player pays ${money(r.perPlayer)}. Deposit 3 is ${money(r.dep3)}. ${money(r.needed)} still needed for players to play free.`;
+      $("cost-status").textContent = `Each player pays ${money(r.perPlayer)}. Sponsors take off ${money(r.reduction)}. ${money(r.needed)} still needed for players to play free.`;
     }, 800);
   }
 

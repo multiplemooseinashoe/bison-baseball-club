@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What Does It Cost to Play Baseball? | Bison Baseball Club, Denver</title>
-<meta name="description" content="The real cost of running an amateur baseball team, using our 2027 season. League fees, umpires, uniforms and what sponsors take off each player's dues. Put in your own team's numbers.">
+<meta name="description" content="The real cost of running an amateur baseball team, using our 2027 season. League fees, umpires, uniforms and what sponsors take off each player's cost. Put in your own team's numbers.">
 <link rel="canonical" href="https://denverbisonbaseball.com/cost/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bison Baseball Club">
@@ -40,8 +40,8 @@
   <section class="wrap cost-intro">
     <p class="kicker">The Bison 2027 books, open</p>
     <h1 class="page-title">What does it cost to play baseball?</h1>
-    <p class="lead">For us, $477.28 a player before sponsors.</p>
-    <p>That&rsquo;s $374.33 in dues and $102.95 for a jersey, hat and socks. These are our real numbers for a 15-player team in Denver. Change any of them to match your team, or add a sponsor and see what each player saves.</p>
+    <p class="lead">For us, $483.95 a player before sponsors.</p>
+    <p>That&rsquo;s $374.33 in season dues, $102.95 for a jersey, hat and socks, and $6.67 toward the dugout banner. These are our real numbers for a 15-player team in Denver. Change any of them to match your team, or add a sponsor and see what each player saves.</p>
   </section>
   <div class="stripes" aria-hidden="true"></div>
 
@@ -54,11 +54,11 @@
       <div class="presets" role="group" aria-labelledby="presets-title">
         <h3 id="presets-title">Try a sponsorship total</h3>
         <div class="preset-row">
-          <button type="button" data-preset="0" data-mix="0,0,0"><b>No sponsors</b><span>Deposit 3: <i>$165</i></span></button>
-          <button type="button" data-preset="450" data-mix="0,1,1"><b>$450</b><span>Deposit 3: <i>$141.67</i></span></button>
-          <button type="button" data-preset="900" data-mix="0,2,2"><b>$900</b><span>Deposit 3: <i>$111.67</i></span></button>
-          <button type="button" data-preset="1550" data-mix="1,1,2"><b>$1,550</b><span>Deposit 3: <i>$68.33</i></span></button>
-          <button type="button" data-preset="1800" data-mix="1,2,1"><b>$1,800</b><span>Deposit 3: <i>$51.67</i></span></button>
+          <button type="button" data-preset="0" data-mix="0,0,0"><b>No sponsors</b><span><i>$483.95</i> a player</span></button>
+          <button type="button" data-preset="450" data-mix="0,1,1"><b>$450</b><span><i>$453.95</i> a player</span></button>
+          <button type="button" data-preset="900" data-mix="0,2,2"><b>$900</b><span><i>$423.95</i> a player</span></button>
+          <button type="button" data-preset="1550" data-mix="1,1,2"><b>$1,550</b><span><i>$380.62</i> a player</span></button>
+          <button type="button" data-preset="1800" data-mix="1,2,1"><b>$1,800</b><span><i>$363.95</i> a player</span></button>
           <button type="button" data-preset="free"><b>Players play free</b><span>Raise <i>$7,259.25</i></span></button>
         </div>
       </div>
@@ -147,32 +147,30 @@
         <div class="calc-side">
           <section class="tally" aria-labelledby="tally-title">
             <h3 id="tally-title">Each player pays</h3>
-            <p class="tally-big"><output data-out="perPlayer">$477.28</output></p>
-            <p class="tally-sub">Dues after sponsorship, plus uniform</p>
+            <p class="tally-big"><output data-out="perPlayer">$483.95</output></p>
             <dl class="sums">
-              <div><dt>Dues, exact</dt><dd data-out="dues">$374.33</dd></div>
-              <div><dt>Dues, rounded up to the next $5</dt><dd data-out="duesRounded">$375</dd></div>
+              <div><dt>Season dues</dt><dd data-out="dues">$374.33</dd></div>
+              <div data-item="jersey hat socks snapCount teeCount"><dt>Uniform</dt><dd data-out="uniformEach">$102.95</dd></div>
+              <div data-item="bannerCost"><dt>Banner production</dt><dd data-out="bannerEach">$6.67</dd></div>
+              <div class="sum"><dt>Cost per player</dt><dd data-out="costEach">$483.95</dd></div>
               <div class="hot"><dt>Sponsors take off</dt><dd data-out="reduction">$0</dd></div>
-              <div><dt>Dues after sponsorship</dt><dd data-out="duesAfter">$374.33</dd></div>
-              <div><dt>Uniform left to pay</dt><dd data-out="uniformAfter">$102.95</dd></div>
-              <div class="hot"><dt>New Deposit 3</dt><dd data-out="dep3">$165</dd></div>
             </dl>
-            <h3>The team needs</h3>
+            <h3>The whole team</h3>
             <dl class="sums">
               <div><dt>Season operating cost</dt><dd data-out="operating">$5,615</dd></div>
-              <div><dt>Uniforms</dt><dd data-out="uniformTeam">$1,544.25</dd></div>
+              <div data-item="jersey hat socks snapCount teeCount"><dt>Uniforms</dt><dd data-out="uniforms">$1,544.25</dd></div>
               <div data-item="bannerCost"><dt>Banner production</dt><dd data-out="bannerCost">$100</dd></div>
               <div class="sum"><dt>All-in team cost</dt><dd data-out="allIn">$7,259.25</dd></div>
               <div><dt>Sponsorship raised</dt><dd data-out="raised">$0</dd></div>
               <div class="hot"><dt>Still needed for players to play free</dt><dd data-out="needed">$7,259.25</dd></div>
             </dl>
-            <p class="tally-note" id="tally-note">With no sponsors there&rsquo;s no banner to print, so its cost isn&rsquo;t in the player price.</p>
+            <p class="tally-note" id="tally-note">A $350 sponsor would take $23.33 off each player.</p>
           </section>
         </div>
       </div>
       <div class="calc-strip" aria-hidden="true">
-        <span>Each player pays <b data-out="perPlayer">$477.28</b></span>
-        <span>Deposit 3 <b data-out="dep3">$165</b></span>
+        <span>Player pays <b data-out="perPlayer">$483.95</b></span>
+        <span>Sponsors take off <b data-out="reduction">$0</b></span>
       </div>
       <p class="visually-hidden" role="status" id="cost-status"></p>
     </div>
@@ -189,12 +187,12 @@
           <span class="c-league" data-bar="league"></span><span class="c-umps" data-bar="umps"></span><span class="c-uniforms" data-bar="uniforms"></span><span class="c-equipment" data-bar="equipment"></span>
         </div>
         <table class="split-key">
-          <thead class="visually-hidden"><tr><th>Category</th><th>Cost</th><th>Share</th></tr></thead>
+          <thead><tr><th><span class="visually-hidden">Category</span></th><th>Team</th><th>Per player</th><th>Share</th></tr></thead>
           <tbody>
-            <tr data-item="leagueFee assignorFee"><th scope="row"><i class="c-league"></i>League <small data-out="leagueNote">Team fee and assignor</small></th><td data-out="league">$3,650</td><td data-out="leaguePct">50%</td></tr>
-            <tr data-item="umpFee"><th scope="row"><i class="c-umps"></i>Umpires <small data-out="umpNote">18 games at $100</small></th><td data-out="umps">$1,800</td><td data-out="umpsPct">25%</td></tr>
-            <tr data-item="jersey hat socks snapCount teeCount"><th scope="row"><i class="c-uniforms"></i>Uniforms <small data-out="uniformsNote">Jersey, hat, socks, any extras</small></th><td data-out="uniforms">$1,544.25</td><td data-out="uniformsPct">21%</td></tr>
-            <tr data-item="baseballs bannerCost"><th scope="row"><i class="c-equipment"></i>Equipment <small data-out="equipmentNote">Baseballs and dugout banner</small></th><td data-out="equipment">$265</td><td data-out="equipmentPct">4%</td></tr>
+            <tr data-item="leagueFee assignorFee"><th scope="row"><i class="c-league"></i>League <small data-out="leagueNote">Team fee and assignor</small></th><td data-out="league">$3,650</td><td data-out="leagueEach">$243.33</td><td data-out="leaguePct">50%</td></tr>
+            <tr data-item="umpFee"><th scope="row"><i class="c-umps"></i>Umpires <small data-out="umpNote">18 games at $100</small></th><td data-out="umps">$1,800</td><td data-out="umpsEach">$120</td><td data-out="umpsPct">25%</td></tr>
+            <tr data-item="jersey hat socks snapCount teeCount"><th scope="row"><i class="c-uniforms"></i>Uniforms <small data-out="uniformsNote">Jersey, hat, socks, any extras</small></th><td data-out="uniforms">$1,544.25</td><td data-out="uniformsEach">$102.95</td><td data-out="uniformsPct">21%</td></tr>
+            <tr data-item="baseballs bannerCost"><th scope="row"><i class="c-equipment"></i>Equipment <small data-out="equipmentNote">Baseballs and dugout banner</small></th><td data-out="equipment">$265</td><td data-out="equipmentEach">$17.67</td><td data-out="equipmentPct">4%</td></tr>
           </tbody>
         </table>
         <p class="split-head"><span>What sponsors cover</span><b data-out="coveredPct">0%</b></p>
@@ -204,79 +202,25 @@
     </div>
   </section>
 
-  <section class="band paper" id="deposits">
-    <div class="wrap">
-      <header class="section-head">
-        <h2>Three deposits</h2>
-        <p class="patronize">Sponsor money only lowers the last one.</p>
-      </header>
-      <p class="deposit-lead">We collect dues in three parts, each due a few days ahead of the league payment it covers. The first two stay put. Whatever sponsors bring in comes off the third. Dates are ours for 2027. Amounts follow your numbers above.</p>
-      <div class="deposit-row">
-        <article class="deposit">
-          <h3>Deposit 1</h3>
-          <p class="deposit-amt" data-out="dep1">$50</p>
-          <p class="deposit-due">Players pay by <time datetime="2027-01-02">Jan 2, 2027</time></p>
-          <dl class="sums">
-            <div data-item="leagueFee"><dt>League payment 1, Jan 7</dt><dd data-out="pay1">$500</dd></div>
-            <div data-item="baseballs"><dt>Baseballs</dt><dd data-out="baseballs">$165</dd></div>
-            <div class="sum"><dt>Team target</dt><dd data-out="target1">$665</dd></div>
-          </dl>
-        </article>
-        <article class="deposit">
-          <h3>Deposit 2</h3>
-          <p class="deposit-amt" data-out="dep2">$160</p>
-          <p class="deposit-due">Players pay by <time datetime="2027-02-04">Feb 4, 2027</time></p>
-          <dl class="sums">
-            <div data-item="leagueFee"><dt>League payment 2, Feb 11</dt><dd data-out="pay2">$1,500</dd></div>
-            <div data-item="umpFee"><dt>Umpires, first half</dt><dd data-out="umpHalf">$900</dd></div>
-            <div class="sum"><dt>Team target</dt><dd data-out="target2">$2,400</dd></div>
-          </dl>
-        </article>
-        <article class="deposit deposit-last">
-          <h3>Deposit 3</h3>
-          <p class="deposit-amt"><s data-out="dep3Full" id="dep3-was" hidden>$165</s> <span data-out="dep3">$165</span></p>
-          <p class="deposit-due">Players pay by <time datetime="2027-03-11">Mar 11, 2027</time></p>
-          <dl class="sums">
-            <div data-item="leagueFee"><dt>League payment 3, Mar 18</dt><dd data-out="pay3">$1,500</dd></div>
-            <div data-item="assignorFee"><dt>Assignor fee</dt><dd data-out="assignorFee">$150</dd></div>
-            <div data-item="umpFee"><dt>Umpires, second half</dt><dd data-out="umpHalf">$900</dd></div>
-            <div class="sum"><dt>Team target</dt><dd data-out="target3">$2,550</dd></div>
-          </dl>
-        </article>
-      </div>
-      <div class="deposit-over" id="deposit-over" hidden>
-        <h3>Deposit 3 is covered</h3>
-        <dl class="sums">
-          <div><dt>Sponsor money left, per player</dt><dd data-out="leftover">$0</dd></div>
-          <div><dt>Goes to uniforms</dt><dd data-out="toUniform">$0</dd></div>
-          <div class="sum"><dt>Uniform left to pay</dt><dd data-out="depUniformAfter">$102.95</dd></div>
-          <div id="refund-row" hidden><dt>Then back to players for deposits 1 and 2</dt><dd data-out="refund">$0</dd></div>
-        </dl>
-        <p class="note">The calculator above counts sponsor money against all dues first, then uniforms. By deposit, it goes to Deposit 3, then uniforms, then the first two deposits. The player&rsquo;s total is the same either way, give or take the rounding.</p>
-      </div>
-      <p class="note rounding" data-out="rounding">$50 + $160 + $165 = $375 a player. That collects $5,625 against $5,615 in costs, a $10 buffer.</p>
-    </div>
-  </section>
-
   <section class="band paper faq">
     <div class="wrap faq-wrap">
       <p class="kicker">Show your work</p>
       <h2>The math</h2>
       <details>
-        <summary>How are dues figured?</summary>
-        <p>League fee + assignor fee + umpires + baseballs, divided by the roster. For us that&rsquo;s $3,500 + $150 + $1,800 + $165 = $5,615. Split 15 ways, it&rsquo;s $374.33. We round to $375.</p>
+        <summary>How is the cost per player figured?</summary>
+        <p>Add up everything the team pays for and divide by the roster. For us that&rsquo;s $5,615 to run the season, $1,544.25 in uniforms and $100 for the banner. The total is $7,259.25. Split 15 ways, it&rsquo;s $483.95.</p>
+      </details>
+      <details>
+        <summary>What&rsquo;s in season dues?</summary>
+        <p>League fee + assignor fee + umpires + baseballs. For us that&rsquo;s $3,500 + $150 + $1,800 + $165 = $5,615, or $374.33 a player. We round to $375.</p>
       </details>
       <details>
         <summary>What does a sponsor&rsquo;s money do?</summary>
-        <p>It pays for the dugout banner first. We project $100. The rest is split evenly across the roster and comes off dues. If we raise $1,550, that&rsquo;s $1,450 after the banner, or $96.67 off for each of 15 players.</p>
+        <p>It comes off the team&rsquo;s cost, split evenly across the roster. If we raise $1,550, that&rsquo;s $103.33 off for each of 15 players, and each pays $380.62.</p>
       </details>
       <details>
-        <summary>What if sponsors cover more than dues?</summary>
-        <p>The extra goes to uniforms. When dues and uniforms are both covered, players play free. For us that takes $7,259.25: $5,615 to run the season, $1,544.25 in uniforms and $100 for the banner.</p>
-      </details>
-      <details>
-        <summary>What if I change the league fee or the roster?</summary>
-        <p>The deposits follow. We split dues roughly 13%, 43% and 44%, to the nearest $5, and assume the league takes its fee in the same three shares it takes ours.</p>
+        <summary>When do players play free?</summary>
+        <p>When sponsorship covers the all-in team cost. For us that takes $7,259.25.</p>
       </details>
     </div>
   </section>
@@ -284,7 +228,7 @@
   <section class="ad-pages cost-cta">
     <div class="wrap center">
       <h2>Take some off the top</h2>
-      <p>On our 15-player roster, once the banner is paid for, a $350 sponsor takes $23.33 off every player&rsquo;s dues.</p>
+      <p>On our 15-player roster, a $350 sponsor takes $23.33 off every player&rsquo;s cost.</p>
       <a class="btn btn-copper" href="/sponsor/">Sponsor the Bison</a>
     </div>
   </section>

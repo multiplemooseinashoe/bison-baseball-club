@@ -48,7 +48,7 @@ Push to `main`. GitHub Pages serves the repo root (Settings > Pages > Deploy fro
 - `cost/index.html` is the team cost calculator at denverbisonbaseball.com/cost. It is linked from the sponsor section and the footer of the home page.
 - The Bison 2027 numbers are the `value="..."` on each field in `cost/index.html`. "Reset to Bison 2027" restores whatever is there. If you change one, also update the dollar amounts written in the intro, "The math" and the sponsor line at the bottom.
 - Visitors can remove any cost line with its × and put it back. A removed line counts as $0 and disappears from the results.
-- The formulas are in `compute()` in `assets/cost.js`. Deposits split the rounded dues $50 / $160 / $165 and scale if the costs change. Deposit dates are plain text in the page.
+- The formulas are in `compute()` in `assets/cost.js`. Cost per player is everything the team pays for divided by the roster. Sponsorship comes straight off that.
 
 ## Elements page
 - `elements/index.html` (denverbisonbaseball.com/elements) shows every color, type style and building block on one page, for admins. It is not linked, not in the sitemap and marked noindex. It uses the live `styles.css`, so it stays current.
