@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Does It Cost to Play Baseball? | Bison Baseball Club, Denver</title>
+<meta name="description" content="The real cost of running an amateur baseball team, using our 2027 season. League fees, umpires, uniforms and what sponsors take off each player's dues. Put in your own team's numbers.">
+<link rel="canonical" href="https://denverbisonbaseball.com/cost/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bison Baseball Club">
+<meta property="og:url" content="https://denverbisonbaseball.com/cost/">
+<meta property="og:title" content="What does it cost to play baseball?">
+<meta property="og:description" content="Our real 2027 numbers, and a calculator for yours.">
+<meta property="og:image" content="https://denverbisonbaseball.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F282F">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Open+Sans:ital,wdth,wght@0,75..100,400..800;1,75..100,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="funding cost">
+<header class="mast">
+  <div class="wrap">
+    <a href="/" class="town"><img src="/assets/bison-patch-sm.webp" alt="" width="56" height="37"><span>Bison Baseball Club</span></a>
+    <nav aria-label="Club">
+      <a href="/#season">Schedule</a>
+      <a href="/#roster">Roster</a>
+      <a href="#calculator" aria-current="page">Team costs</a>
+      <a href="/sponsor/">Sponsor us</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="wrap cost-intro">
+    <p class="kicker">The Bison 2027 books, open</p>
+    <h1 class="page-title">What does it cost to play baseball?</h1>
+    <p class="lead">For us, $477.28 a player before sponsors.</p>
+    <p>That&rsquo;s $374.33 in dues and $102.95 for a jersey, hat and socks. These are our real numbers for a 15-player team in Denver. Change any of them to match your team, or add a sponsor and see what each player saves.</p>
+  </section>
+  <div class="stripes" aria-hidden="true"></div>
+
+  <section class="band paper" id="calculator">
+    <div class="wrap">
+      <header class="section-head">
+        <h2>Run your numbers</h2>
+      </header>
+
+      <div class="presets" role="group" aria-labelledby="presets-title">
+        <h3 id="presets-title">Try a sponsorship total</h3>
+        <div class="preset-row">
+          <button type="button" data-preset="0" data-mix="0,0,0"><b>No sponsors</b><span>Deposit 3: <i>$165</i></span></button>
+          <button type="button" data-preset="450" data-mix="0,1,1"><b>$450</b><span>Deposit 3: <i>$141.67</i></span></button>
+          <button type="button" data-preset="900" data-mix="0,2,2"><b>$900</b><span>Deposit 3: <i>$111.67</i></span></button>
+          <button type="button" data-preset="1550" data-mix="1,1,2"><b>$1,550</b><span>Deposit 3: <i>$68.33</i></span></button>
+          <button type="button" data-preset="1800" data-mix="1,2,1"><b>$1,800</b><span>Deposit 3: <i>$51.67</i></span></button>
+          <button type="button" data-preset="free"><b>Players play free</b><span>Raise <i>$7,259.25</i></span></button>
+        </div>
+      </div>
+
+      <div class="calc">
+        <form class="calc-form" id="cost-form" autocomplete="off" aria-label="Team costs">
+          <fieldset>
+            <legend>Sponsorship</legend>
+            <div class="row row-slide">
+              <label for="raised">Total raised</label>
+              <span class="money"><input id="raised" type="number" inputmode="decimal" min="0" step="any" value="0"></span>
+              <input type="range" data-for="raised" min="0" max="7300" step="50" value="0" aria-label="Total raised, slider">
+            </div>
+            <p class="hint">Type a total, or count sponsors by level. The prices are ours. Change them to yours.</p>
+            <div class="row row-tier">
+              <label for="patchCount">Sewn-on arm patch</label>
+              <span class="money"><input id="patchPrice" type="number" inputmode="decimal" min="0" step="any" value="1000" aria-label="Arm patch price"></span>
+              <span class="stepper"><button type="button" data-step="-1" aria-label="One fewer arm patch">&minus;</button><input id="patchCount" type="number" inputmode="numeric" min="0" step="1" value="0"><button type="button" data-step="1" aria-label="One more arm patch">+</button></span>
+            </div>
+            <div class="row row-tier">
+              <label for="bannerCount">Dugout banner</label>
+              <span class="money"><input id="bannerPrice" type="number" inputmode="decimal" min="0" step="any" value="350" aria-label="Dugout banner price"></span>
+              <span class="stepper"><button type="button" data-step="-1" aria-label="One fewer dugout banner sponsor">&minus;</button><input id="bannerCount" type="number" inputmode="numeric" min="0" step="1" value="0"><button type="button" data-step="1" aria-label="One more dugout banner sponsor">+</button></span>
+            </div>
+            <div class="row row-tier">
+              <label for="supporterCount">Supporter</label>
+              <span class="money"><input id="supporterPrice" type="number" inputmode="decimal" min="0" step="any" value="100" aria-label="Supporter price"></span>
+              <span class="stepper"><button type="button" data-step="-1" aria-label="One fewer supporter">&minus;</button><input id="supporterCount" type="number" inputmode="numeric" min="0" step="1" value="0"><button type="button" data-step="1" aria-label="One more supporter">+</button></span>
+            </div>
+            <p class="hint" id="other-line" hidden></p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Team</legend>
+            <div class="row row-slide">
+              <label for="roster">Players on the roster</label>
+              <input id="roster" type="number" inputmode="numeric" min="1" step="1" value="15">
+              <input type="range" data-for="roster" min="9" max="30" step="1" value="15" aria-label="Players on the roster, slider">
+            </div>
+            <div class="row row-slide">
+              <label for="games">Games <small>16 regular season, plus 2 playoff games we&rsquo;re assuming</small></label>
+              <input id="games" type="number" inputmode="numeric" min="0" step="1" value="18">
+              <input type="range" data-for="games" min="0" max="40" step="1" value="18" aria-label="Games, slider">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>League and umpires</legend>
+            <div class="row"><label for="leagueFee">League team fee</label><span class="money"><input id="leagueFee" type="number" inputmode="decimal" min="0" step="any" value="3500"></span></div>
+            <div class="row"><label for="assignorFee">Assignor fee</label><span class="money"><input id="assignorFee" type="number" inputmode="decimal" min="0" step="any" value="150"></span></div>
+            <div class="row"><label for="umpFee">Umpires, per game</label><span class="money"><input id="umpFee" type="number" inputmode="decimal" min="0" step="any" value="100"></span></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Equipment</legend>
+            <div class="row"><label for="baseballs">New baseballs</label><span class="money"><input id="baseballs" type="number" inputmode="decimal" min="0" step="any" value="165"></span></div>
+            <div class="row"><label for="bannerCost">Dugout banner production <small>Projected</small></label><span class="money"><input id="bannerCost" type="number" inputmode="decimal" min="0" step="any" value="100"></span></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Uniform, per player</legend>
+            <div class="row"><label for="jersey">Jersey <small>Tackle twill script, numbers, sleeve patch, sublimated name</small></label><span class="money"><input id="jersey" type="number" inputmode="decimal" min="0" step="any" value="68.50"></span></div>
+            <div class="row"><label for="hat">Flexfit hat</label><span class="money"><input id="hat" type="number" inputmode="decimal" min="0" step="any" value="19.20"></span></div>
+            <div class="row"><label for="socks">Socks</label><span class="money"><input id="socks" type="number" inputmode="decimal" min="0" step="any" value="15.25"></span></div>
+            <p class="row row-total"><span>Base package</span><output data-out="base">$102.95</output></p>
+            <p class="hint">Optional extras. Set how many the team is ordering.</p>
+            <div class="row row-tier">
+              <label for="snapCount">Snapback</label>
+              <span class="money"><input id="snapPrice" type="number" inputmode="decimal" min="0" step="any" value="19.20" aria-label="Snapback price"></span>
+              <span class="stepper"><button type="button" data-step="-1" aria-label="One fewer snapback">&minus;</button><input id="snapCount" type="number" inputmode="numeric" min="0" step="1" value="0"><button type="button" data-step="1" aria-label="One more snapback">+</button></span>
+            </div>
+            <div class="row row-tier">
+              <label for="teeCount">T-shirt</label>
+              <span class="money"><input id="teePrice" type="number" inputmode="decimal" min="0" step="any" value="25" aria-label="T-shirt price"></span>
+              <span class="stepper"><button type="button" data-step="-1" aria-label="One fewer t-shirt">&minus;</button><input id="teeCount" type="number" inputmode="numeric" min="0" step="1" value="0"><button type="button" data-step="1" aria-label="One more t-shirt">+</button></span>
+            </div>
+            <p class="hint">Ours come from Billboard Uniforms in Charcoal Slate. Pants are not included. Players buy their own. Our projected order, with the snapbacks and t-shirts we know about, is $1,765.25.</p>
+          </fieldset>
+
+          <button class="btn btn-ink" type="button" id="reset-bison">Reset to Bison 2027</button>
+        </form>
+
+        <div class="calc-side">
+          <section class="tally" aria-labelledby="tally-title">
+            <h3 id="tally-title">Each player pays</h3>
+            <p class="tally-big"><output data-out="perPlayer">$477.28</output></p>
+            <p class="tally-sub">Dues after sponsorship, plus uniform</p>
+            <dl class="sums">
+              <div><dt>Dues, exact</dt><dd data-out="dues">$374.33</dd></div>
+              <div><dt>Dues, rounded up to the next $5</dt><dd data-out="duesRounded">$375</dd></div>
+              <div class="hot"><dt>Sponsors take off</dt><dd data-out="reduction">$0</dd></div>
+              <div><dt>Dues after sponsorship</dt><dd data-out="duesAfter">$374.33</dd></div>
+              <div><dt>Uniform left to pay</dt><dd data-out="uniformAfter">$102.95</dd></div>
+              <div class="hot"><dt>New Deposit 3</dt><dd data-out="dep3">$165</dd></div>
+            </dl>
+            <h3>The team needs</h3>
+            <dl class="sums">
+              <div><dt>Season operating cost</dt><dd data-out="operating">$5,615</dd></div>
+              <div><dt>Uniforms</dt><dd data-out="uniformTeam">$1,544.25</dd></div>
+              <div><dt>Banner production</dt><dd data-out="bannerCost">$100</dd></div>
+              <div class="sum"><dt>All-in team cost</dt><dd data-out="allIn">$7,259.25</dd></div>
+              <div><dt>Sponsorship raised</dt><dd data-out="raised">$0</dd></div>
+              <div class="hot"><dt>Still needed for players to play free</dt><dd data-out="needed">$7,259.25</dd></div>
+            </dl>
+            <p class="tally-note" id="tally-note">With no sponsors there&rsquo;s no banner to print, so its cost isn&rsquo;t in the player price.</p>
+          </section>
+        </div>
+      </div>
+      <div class="calc-strip" aria-hidden="true">
+        <span>Each player pays <b data-out="perPlayer">$477.28</b></span>
+        <span>Deposit 3 <b data-out="dep3">$165</b></span>
+      </div>
+      <p class="visually-hidden" role="status" id="cost-status"></p>
+    </div>
+  </section>
+
+  <section class="band paper" id="breakdown">
+    <div class="wrap">
+      <header class="section-head">
+        <h2>Where the money goes</h2>
+      </header>
+      <div class="split">
+        <p class="split-head"><span>What it costs</span><b data-out="allIn">$7,259.25</b></p>
+        <div class="split-bar" aria-hidden="true">
+          <span class="c-league" data-bar="league"></span><span class="c-umps" data-bar="umps"></span><span class="c-uniforms" data-bar="uniforms"></span><span class="c-equipment" data-bar="equipment"></span>
+        </div>
+        <table class="split-key">
+          <thead class="visually-hidden"><tr><th>Category</th><th>Cost</th><th>Share</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><i class="c-league"></i>League <small>Team fee and assignor</small></th><td data-out="league">$3,650</td><td data-out="leaguePct">50%</td></tr>
+            <tr><th scope="row"><i class="c-umps"></i>Umpires <small data-out="umpNote">18 games at $100</small></th><td data-out="umps">$1,800</td><td data-out="umpsPct">25%</td></tr>
+            <tr><th scope="row"><i class="c-uniforms"></i>Uniforms <small>Jersey, hat, socks, any extras</small></th><td data-out="uniforms">$1,544.25</td><td data-out="uniformsPct">21%</td></tr>
+            <tr><th scope="row"><i class="c-equipment"></i>Equipment <small>Baseballs and dugout banner</small></th><td data-out="equipment">$265</td><td data-out="equipmentPct">4%</td></tr>
+          </tbody>
+        </table>
+        <p class="split-head"><span>What sponsors cover</span><b data-out="coveredPct">0%</b></p>
+        <div class="split-bar split-cover" aria-hidden="true"><span class="c-umps" data-bar="covered"></span></div>
+        <p class="note" data-out="coverNote">$0 raised, $7,259.25 to go.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band paper" id="deposits">
+    <div class="wrap">
+      <header class="section-head">
+        <h2>Three deposits</h2>
+        <p class="patronize">Sponsor money only lowers the last one.</p>
+      </header>
+      <p class="deposit-lead">We collect dues in three parts, each due a few days ahead of the league payment it covers. The first two stay put. Whatever sponsors bring in comes off the third. Dates are ours for 2027. Amounts follow your numbers above.</p>
+      <div class="deposit-row">
+        <article class="deposit">
+          <h3>Deposit 1</h3>
+          <p class="deposit-amt" data-out="dep1">$50</p>
+          <p class="deposit-due">Players pay by <time datetime="2027-01-02">Jan 2, 2027</time></p>
+          <dl class="sums">
+            <div><dt>League payment 1, Jan 7</dt><dd data-out="pay1">$500</dd></div>
+            <div><dt>Baseballs</dt><dd data-out="baseballs">$165</dd></div>
+            <div class="sum"><dt>Team target</dt><dd data-out="target1">$665</dd></div>
+          </dl>
+        </article>
+        <article class="deposit">
+          <h3>Deposit 2</h3>
+          <p class="deposit-amt" data-out="dep2">$160</p>
+          <p class="deposit-due">Players pay by <time datetime="2027-02-04">Feb 4, 2027</time></p>
+          <dl class="sums">
+            <div><dt>League payment 2, Feb 11</dt><dd data-out="pay2">$1,500</dd></div>
+            <div><dt>Umpires, first half</dt><dd data-out="umpHalf">$900</dd></div>
+            <div class="sum"><dt>Team target</dt><dd data-out="target2">$2,400</dd></div>
+          </dl>
+        </article>
+        <article class="deposit deposit-last">
+          <h3>Deposit 3</h3>
+          <p class="deposit-amt"><s data-out="dep3Full" id="dep3-was" hidden>$165</s> <span data-out="dep3">$165</span></p>
+          <p class="deposit-due">Players pay by <time datetime="2027-03-11">Mar 11, 2027</time></p>
+          <dl class="sums">
+            <div><dt>League payment 3, Mar 18</dt><dd data-out="pay3">$1,500</dd></div>
+            <div><dt>Assignor fee</dt><dd data-out="assignorFee">$150</dd></div>
+            <div><dt>Umpires, second half</dt><dd data-out="umpHalf">$900</dd></div>
+            <div class="sum"><dt>Team target</dt><dd data-out="target3">$2,550</dd></div>
+          </dl>
+        </article>
+      </div>
+      <div class="deposit-over" id="deposit-over" hidden>
+        <h3>Deposit 3 is covered</h3>
+        <dl class="sums">
+          <div><dt>Sponsor money left, per player</dt><dd data-out="leftover">$0</dd></div>
+          <div><dt>Goes to uniforms</dt><dd data-out="toUniform">$0</dd></div>
+          <div class="sum"><dt>Uniform left to pay</dt><dd data-out="depUniformAfter">$102.95</dd></div>
+          <div id="refund-row" hidden><dt>Then back to players for deposits 1 and 2</dt><dd data-out="refund">$0</dd></div>
+        </dl>
+        <p class="note">The calculator above counts sponsor money against all dues first, then uniforms. By deposit, it goes to Deposit 3, then uniforms, then the first two deposits. The player&rsquo;s total is the same either way, give or take the rounding.</p>
+      </div>
+      <p class="note rounding" data-out="rounding">$50 + $160 + $165 = $375 a player. That collects $5,625 against $5,615 in costs, a $10 buffer.</p>
+    </div>
+  </section>
+
+  <section class="band paper faq">
+    <div class="wrap faq-wrap">
+      <p class="kicker">Show your work</p>
+      <h2>The math</h2>
+      <details>
+        <summary>How are dues figured?</summary>
+        <p>League fee + assignor fee + umpires + baseballs, divided by the roster. For us that&rsquo;s $3,500 + $150 + $1,800 + $165 = $5,615. Split 15 ways, it&rsquo;s $374.33. We round to $375.</p>
+      </details>
+      <details>
+        <summary>What does a sponsor&rsquo;s money do?</summary>
+        <p>It pays for the dugout banner first. We project $100. The rest is split evenly across the roster and comes off dues. If we raise $1,550, that&rsquo;s $1,450 after the banner, or $96.67 off for each of 15 players.</p>
+      </details>
+      <details>
+        <summary>What if sponsors cover more than dues?</summary>
+        <p>The extra goes to uniforms. When dues and uniforms are both covered, players play free. For us that takes $7,259.25: $5,615 to run the season, $1,544.25 in uniforms and $100 for the banner.</p>
+      </details>
+      <details>
+        <summary>What if I change the league fee or the roster?</summary>
+        <p>The deposits follow. We split dues roughly 13%, 43% and 44%, to the nearest $5, and assume the league takes its fee in the same three shares it takes ours.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="ad-pages cost-cta">
+    <div class="wrap center">
+      <h2>Take some off the top</h2>
+      <p>On our 15-player roster, once the banner is paid for, a $350 sponsor takes $23.33 off every player&rsquo;s dues.</p>
+      <a class="btn btn-copper" href="/sponsor/">Sponsor the Bison</a>
+    </div>
+  </section>
+</main>
+
+<footer class="back-cover" id="contact">
+  <div class="wrap colophon">
+    <img src="/assets/bison-patch-sm.webp" alt="" width="450" height="295" loading="lazy">
+    <div>
+      <strong>Bison Baseball Club</strong><br>
+      Denver, Colo. &middot; Denver NABA 25A &middot; Est. 2027<br>
+      <a href="mailto:randy@denverbisonbaseball.com">randy@denverbisonbaseball.com</a>
+    </div>
+    <nav aria-label="Club links">
+      <a href="/">Home</a>
+      <a href="https://www.instagram.com/denverbisonbaseball/" rel="noopener">Instagram</a>
+      <a href="/sponsor/">Sponsor the Bison</a>
+      <a href="/media/">Media kit</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/assets/cost.js" defer></script>
+</body>
+</html>
